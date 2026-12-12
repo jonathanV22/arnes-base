@@ -46,6 +46,28 @@ Una carpeta de prueba fuera de todo repositorio y sin git, con:
 | S8 | Dónde está el ajuste de entrenamiento con los datos (ruta en la app) | no probado | Antigravity | | — | | |
 | — | Skill testigo: "prueba testigo" da "SKILL OK" | no probado | Codex | | | | |
 | — | Skill testigo: "prueba testigo" da "SKILL OK" | no probado | Antigravity | | | | |
+| S9 | Agregar un servidor MCP remoto desde la configuración de la app, sin terminal ni editar archivos | no probado | Codex | | — | | |
+| S9 | Agregar un servidor MCP remoto desde la configuración de la app, sin terminal ni editar archivos | no probado | Antigravity | | — | | |
+| S10 | Pide permiso antes de usar una herramienta MCP (texto, y si es en cada uso o una vez) | no probado | Codex | | | | |
+| S10 | Pide permiso antes de usar una herramienta MCP (texto, y si es en cada uso o una vez) | no probado | Antigravity | | | | |
+
+S9 y S10 se agregaron el 2026-12-11, cuando apareció el pedido de trabajar con MCP; todavía no están en la sección 3 del plan. Se prueban con el servidor MCP oficial de Esri para su documentación de desarrolladores (`https://developers-mcp.arcgis.com/mcp`): remoto, gratuito, sin cuenta y de solo búsqueda. No son compuerta.
+
+## Pruebas extra (no son compuerta)
+
+Ideas de cinco metodologías, traducidas para quien no programa. Deciden qué entra en la F2.
+
+| M | Idea (origen) | Estado | Herramienta | Versión de la app | Modelo | Fecha | Evidencia |
+|---|---|---|---|---|---|---|---|
+| M1 | Criterios de sí o no acordados antes de hacer; un "ok" no cuenta (ATDD y BDD) | no probado | Codex | | | | |
+| M1 | ídem | no probado | Antigravity | | | | |
+| M2 | Encargo en "Cuando… debes…", "Si… entonces…" y "Fuera de alcance"; lo que falta queda PENDIENTE (SDD) | no probado | Codex | | | | |
+| M2 | ídem | no probado | Antigravity | | | | |
+| M3 | Preguntar solo lo que cambia el resultado; pasos anotados antes de hacer; retoma en la otra app (ODD) | no probado | Codex → Antigravity | | | | |
+| M4 | Glosario con las palabras de la persona, y la IA las usa (DDD) | no probado | Codex | | | | |
+| M4 | ídem | no probado | Antigravity | | | | |
+| M5 | Receta con salida buena y mala por paso, PARAR y límite de intentos (grafos) | no probado | Codex | | | | |
+| M5 | ídem | no probado | Antigravity | | | | |
 
 ## Compuerta
 
