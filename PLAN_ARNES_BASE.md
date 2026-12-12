@@ -1,14 +1,14 @@
 ---
 entity: plan_arnes_base
 type: plan
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 description: Plan del repositorio público arnes-base, que explica de forma agnóstica qué es un arnés de IA y guía a cualquier IA para entrevistar a una persona que no programa y construir su propio arnés, con las versiones gratuitas de Codex y Antigravity en Windows. Sale de dos consejos de tres IA (plan y recursos recomendados) y de las decisiones del autor. Estado vivo, 0 de 7 fases.
 ---
 
 # Plan — Repositorio `arnes-base`
 
 > [!identity] Qué es
-> Un repositorio público y plantilla que **enseña el concepto** de arnés y **guía a una IA** para que entreviste a una persona que no programa y le construya **su propio** arnés, a la medida de su forma de trabajar. No es el arnés de nadie: es el kit para hacer uno. Este plan se mudará a la raíz del repositorio cuando exista. ^que-es
+> Un repositorio público y plantilla que **enseña el concepto** de arnés y **guía a una IA** para que entreviste a una persona que no programa y le construya **su propio** arnés, a la medida de su forma de trabajar. No es el arnés de nadie: es el kit para hacer uno. Este plan vive en la raíz del repositorio desde el 2026-12-11. ^que-es
 
 > [!director] De dónde sale
 > De un consejo de tres IA (Claude, ChatGPT y Gemini) con ronda ciega, del 2026-12-11. Cada IA propuso un plan completo desde un lente distinto: piezas mínimas, entrevista y conversión, y uso real con versiones gratuitas. La síntesis registró 16 coincidencias, 8 desacuerdos y 19 aportes de una sola IA; el autor resolvió los desacuerdos. Un segundo consejo, el mismo día, juzgó 13 recursos externos (Obsidian y su ecosistema, agent-browser, Harness2, OpenViking, Gentleman-Programming): ninguno va el primer día, tres quedan para crecer y tres como lectura del autor. Lo que dijo cada IA fue un dato, no una orden. ^origen
@@ -31,7 +31,7 @@ description: Plan del repositorio público arnes-base, que explica de forma agn�
 > - **D3. Persona:** Windows; sin git ni terminal.
 > - **D4. Idioma:** español neutro.
 > - **D5. Ejemplo:** uno, ficticio: **coordinación de talleres pequeños**. No se parece al oficio real de la persona destinataria.
-> - **D6. Dónde vive el arnés propio:** la IA lo crea dentro de la base (`mi-arnes/`) y, una vez validado, la persona **lo mueve** a una carpeta propia (por ejemplo `Documentos\mi-arnes`) con 3 pasos guiados. Desde entonces abre solo esa carpeta. La base queda limpia y se puede reemplazar por una versión nueva sin tocar lo suyo. *Se confirma en la Fase 0.*
+> - **D6. Dónde vive el arnés propio** (ajustada el 2026-12-12 tras la F0; opción D): la IA lo construye dentro de la base (`mi-arnes/`), pero mientras está ahí su archivo de reglas se llama **`AGENTS-borrador.md`**, porque las dos apps aplican el `AGENTS.md` de una subcarpeta al trabajar en ella y mezclarían sus reglas con las de la base (S4 en la F0). Una vez validado, la persona lo mueve a una carpeta propia (por ejemplo `Documentos\mi-arnes`) con 3 pasos guiados, la abre y escribe la frase de `COMO-USAR` "Activa mi arnés": **la IA** renombra `AGENTS-borrador.md` a `AGENTS.md` (no la persona: Windows oculta las extensiones y se puede terminar con `AGENTS.md.md`). Desde entonces abre solo esa carpeta. La base queda limpia y se puede reemplazar por una versión nueva sin tocar lo suyo.
 > - **D7. Mecanismo de la base:** **guías que la IA lee por su ruta**, no skills, porque funcionan en cualquier IA. Las skills se enseñan como pieza para crecer.
 > - **D8. Sin bitácora el primer día:** `estado.md` lleva una sección corta, "Cambios a mis reglas" (fecha, qué cambió y por qué).
 > - **D9. Respaldo:** carpeta `respaldos/` con copias fechadas antes de cambiar o borrar un archivo importante, más OneDrive si la persona ya lo usa. Git, solo para crecer.
@@ -110,7 +110,7 @@ arnes-base/
 └── verificado.md                # Resultado de la Fase 0: qué se comprobó, en qué herramienta, versión y fecha
 ```
 
-**El arnés que se genera** (primero en `arnes-base/mi-arnes/`, después movido a una carpeta propia):
+**El arnés que se genera** (primero en `arnes-base/mi-arnes/`, con su `AGENTS.md` llamado `AGENTS-borrador.md`; después movido a una carpeta propia, donde la IA lo renombra; ver D6):
 
 ```text
 mi-arnes/
@@ -228,7 +228,7 @@ Dos IA distintas deben llegar a **lo mismo en contenido**, aunque lo redacten di
 
    Si un punto falla, se corrige; como máximo 2 intentos y después se avisa.
 6. **Mostrar** un resumen del alcance, los límites, la checklist y los pendientes, y esperar el "sí".
-7. **Mudar:** 3 pasos guiados en el Explorador de Windows para llevar `mi-arnes/` a una carpeta propia y abrir solo esa. Mientras `mi-arnes/` siga dentro, el `AGENTS.md` de la base lo avisa.
+7. **Mudar:** 3 pasos guiados en el Explorador de Windows para llevar `mi-arnes/` a una carpeta propia y abrir solo esa. Ahí la persona escribe "Activa mi arnés" y la IA renombra `AGENTS-borrador.md` a `AGENTS.md` y comprueba, en una conversación nueva, que la primera respuesta siga las reglas de la persona. Mientras `mi-arnes/` siga dentro, el `AGENTS.md` de la base lo avisa.
 8. **Primera tarea real:** una tarea pequeña elegida por la persona, revisada con su checklist. La evidencia de cada punto se anota en `estado.md`.
 
 ## 10. El ejemplo y el lenguaje
@@ -289,7 +289,7 @@ Lo que lo evita está en el plan: una tarea real y útil en la primera sesión (
 
 ## 16. Registro de ejecución
 
-- [ ] F0. Prueba de herramientas
+- [ ] F0. Prueba de herramientas — **F0 con hallazgos: decide el usuario** (2026-12-12). Corrida con cuentas Pro en las dos apps, así que S3 no se probó. Compuerta activada por S4 (las dos apps aplican el `AGENTS.md` de una subcarpeta) y S5 (ninguna bloquea escribir fuera de la carpeta abierta); el autor eligió la opción D para D6. Detalle en `verificado.md`.
 - [ ] F1. Guía, LEEME y `AGENTS.md` de la base
 - [ ] F2. Entrevista, constructor y plantillas
 - [ ] F3. Ejemplo
