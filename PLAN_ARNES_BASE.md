@@ -2,7 +2,7 @@
 entity: plan_arnes_base
 type: plan
 last_updated: 2026-12-12
-description: Plan del repositorio público arnes-base, que explica de forma agnóstica qué es un arnés de IA y guía a cualquier IA para entrevistar a una persona que no programa y construir su propio arnés, con las versiones gratuitas de Codex y Antigravity en Windows. Sale de dos consejos de tres IA (plan y recursos recomendados) y de las decisiones del autor. Estado vivo: F0 con hallazgos y F1 en curso (2026-12-12).
+description: Plan del repositorio público arnes-base, que explica de forma agnóstica qué es un arnés de IA y guía a cualquier IA para entrevistar a una persona que no programa y construir su propio arnés, con las versiones gratuitas de Codex y Antigravity en Windows. Sale de dos consejos de tres IA (plan y recursos recomendados) y de las decisiones del autor. Estado vivo: F0 con hallazgos y F1 hecha (2026-12-12).
 ---
 
 # Plan — Repositorio `arnes-base`
@@ -304,7 +304,7 @@ Lo que lo evita está en el plan: una tarea real y útil en la primera sesión (
 
 - [ ] F0. Prueba de herramientas — **F0 con hallazgos: decide el usuario** (2026-12-12). Corrida con cuentas Pro en las dos apps, así que S3 no se probó. Compuerta activada por S4 (las dos apps aplican el `AGENTS.md` de una subcarpeta) y S5 (ninguna bloquea escribir fuera de la carpeta abierta); el autor eligió la opción D para D6. Detalle en `verificado.md`.
   - Revisión del autor (2026-12-12): sigue con hallazgos; la prueba con planes gratuitos pasa a la F4 y la F5 (R11). Se aplicaron al plan D2 (licencia), D3, D5, D14, D16, D17, D18, la sección 3 (fuentes legales), las secciones 4, 6, 7, 10, 12 y 13, y los criterios de F1, F6 y F7. Ámbito nuevo «Público» en `INDICE_PLANES.md` del arnés.
-- [ ] F1. Guía, LEEME y `AGENTS.md` de la base — en curso (2026-12-12)
+- [x] F1. Guía, LEEME y `AGENTS.md` de la base (2026-12-12): `guia/1` a `guia/6` (534 a 599 palabras), `AGENTS.md` de 5.166 bytes, `LEEME.md`, `LICENCIA.md` y `REFERENCIAS-AUTOR.md`. Pasan todos los criterios (búsquedas en 0, ninguna carpeta `.agents`). Fuentes: Circular 711 y UNESCO verificadas; la etapa del proyecto de ley de IA queda como supuesto al 2026-12-12 (los sitios del Congreso rechazan la descarga automática). Para la F2: la carpeta mudada solo tiene `AGENTS-borrador.md`, que ninguna app lee sola; algo tiene que decirle a la IA qué hacer con "Activa mi arnés".
 - [ ] F2. Entrevista, constructor y plantillas
 - [ ] F3. Ejemplo
 - [ ] F4. Repetibilidad y cortes
