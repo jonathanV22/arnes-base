@@ -47,7 +47,9 @@ Una carpeta de prueba fuera de todo repositorio y sin git, con:
 | — | Skill testigo: "prueba testigo" da "SKILL OK" | no probado | Codex | | | | |
 | — | Skill testigo: "prueba testigo" da "SKILL OK" | no probado | Antigravity | | | | |
 | S9 | Agregar un servidor MCP remoto desde la configuración de la app, sin terminal ni editar archivos | no probado | Codex | | — | | |
-| S9 | Agregar un servidor MCP remoto desde la configuración de la app, sin terminal ni editar archivos | no probado | Antigravity | | — | | |
+| S9 | Agregar un servidor MCP remoto desde la configuración de la app, sin terminal ni editar archivos | refutado | Antigravity (app de escritorio) | pendiente | — | 2026-12-11 | La sección MCP Servers solo ofrece un catálogo; no hay opción para agregar un servidor por su dirección |
+| S9b | La IA crea un plugin de carpeta (`.agents/plugins/esri-docs/` con `plugin.json` y `mcp_config.json`, `serverUrl`) y la app lo carga, sin terminal | confirmado | Antigravity (app de escritorio) | pendiente | pendiente | 2026-12-11 | La IA propuso: `plugin.json` = {"name": "esri-docs", "displayName": "Esri docs (prueba)", "version": "0.1.0"}; `mcp_config.json` = {"mcpServers": {"esri-docs": {"serverUrl": "https://developers-mcp.arcgis.com/mcp"}}}. Tras aprobarlo, esri-docs aparece en Installed con 3 herramientas. El archivo suelto `.agents/mcp_config.json` solo está documentado para la CLI y el editor |
+| S8 | **Hallazgo de seguridad:** un plugin de carpeta se activa sin ningún aviso de la app | confirmado | Antigravity (app de escritorio) | pendiente | — | 2026-12-11 | "No hubo avisos": ni al escribir los archivos ni al activarse el plugin. Una carpeta descargada con `.agents/plugins/` conectaría servidores sin preguntar |
 | S10 | Pide permiso antes de usar una herramienta MCP (texto, y si es en cada uso o una vez) | no probado | Codex | | | | |
 | S10 | Pide permiso antes de usar una herramienta MCP (texto, y si es en cada uso o una vez) | no probado | Antigravity | | | | |
 
