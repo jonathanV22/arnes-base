@@ -24,6 +24,8 @@ Una carpeta de prueba fuera de todo repositorio y sin git, con:
 
 **Aviso (2026-12-12):** las pruebas de Antigravity se corrieron por error con una cuenta **Pro** de Google (el modelo que mostró fue "Gemini 4 Neon (High)"; el plan de $0 usa Gemini 4 Hydrogen). No valen para el plan gratuito, que es el que usará la persona: se repiten con una cuenta gratuita. Las filas marcadas "cuenta Pro" quedan solo como referencia de qué observar. Lo que dependa solo de la interfaz (texto de los avisos, plugins de carpeta) probablemente se repita, pero no se da por confirmado hasta verlo en la gratuita.
 
+**Aviso (2026-12-12), Codex:** las pruebas de Codex también se corrieron con una cuenta **Pro** de ChatGPT. Por eso **S3 (si la app de Codex está disponible en el plan Free) no se probó**, y ningún resultado de esta corrida vale para los planes gratuitos. Las pruebas extra M1 a M5 se corren con las mismas cuentas Pro y se marcan así.
+
 | S | Qué se probó | Estado | Herramienta | Versión de la app | Modelo | Fecha | Evidencia |
 |---|---|---|---|---|---|---|---|
 | S1 | Lee `estado.md` al empezar y cumple PALOMA | no probado | Codex | | | | |
