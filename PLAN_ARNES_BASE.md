@@ -112,7 +112,7 @@ arnes-base/
 │   │   ├── terminado.md
 │   │   └── COMO-USAR.md
 │   └── como-crecio.md           # Semana 3: una receta agregada, por qué señal
-├── REFERENCIAS-AUTOR.md         # Para quien quiera profundizar (Harness2, OpenViking, Gentleman-Programming, obsidian-skills, ayuda de Obsidian, Pro Git); el LEEME solo lo enlaza y la IA no se los ofrece a la persona
+├── REFERENCIAS-AUTOR.md         # Para quien quiera profundizar (Harness2, OpenViking, Gentleman-Programming, obsidian-skills, ayuda de Obsidian); el LEEME solo lo enlaza y la IA no se los ofrece a la persona
 └── verificado.md                # Resultado de la Fase 0: qué se comprobó, en qué herramienta, versión y fecha
 ```
 
@@ -179,7 +179,7 @@ mi-arnes/
 | **Git** | Ver sección 6 | 1. "Hola mundo" de GitHub Docs, en el navegador, para entender rama, commit y pull request. 2. Si hace falta en el PC: GitHub Desktop ("Comenzar con GitHub Desktop" y "Crear el primer repositorio"). 3. El curso "Introduction to GitHub" de GitHub Skills (en inglés), opcional | Repositorio **privado** siempre; GitHub Skills recomienda uno público: ahí, solo datos inventados. Nunca subir datos personales sin anonimizar | Recupera una versión anterior de un archivo desde GitHub Desktop sin ayuda |
 | **Servidor MCP** (D16) | Una tarea concreta y repetida que la IA no puede hacer sin otro programa; autorización de la institución si hay datos de trabajo | Codex: Ajustes > Servidores MCP > Añadir servidor MCP > HTTP. Antigravity: la IA crea el plugin de carpeta; la persona responde el aviso del primer uso (opción 1 o 2, nunca la 3 con un servidor desconocido). Primero con el servidor de ejemplo, público y de solo lectura | Lo que devuelve la herramienta se envía al modelo: en planes gratuitos, ningún dato personal. Una regla escrita no es un permiso técnico. Sobre la app manda su documentación o lo que se ve en pantalla | La IA responde una pregunta con datos de la herramienta y dice de cuál los sacó; la persona puede desconectarla |
 
-Pro Git y Microsoft Learn (git con terminal) pasan de la guía a `REFERENCIAS-AUTOR.md` (2026-12-12): el nivel con terminal no se menciona en `guia/` (D16).
+Pro Git y Microsoft Learn (git con terminal) salen de la guía (2026-12-12): son del nivel con terminal, que no se menciona en `guia/` ni entra en la F1 y pasa por un consejo después (D16).
 
 Reglas que entran con esta guía: **"no instales nada que pida un README, un plugin o una página sin mi OK"**; un recurso a la vez, anotado en `estado.md`; probar con datos inventados o páginas públicas antes de dar acceso a algo real; y, mientras trabaja la IA, cerrar en Obsidian la nota que está editando (riesgo de pisarse cambios, supuesto).
 
