@@ -2,13 +2,13 @@
 entity: plan_arnes_base
 type: plan
 last_updated: 2026-12-12
-description: Plan del repositorio público arnes-base, que explica de forma agnóstica qué es un arnés de IA y guía a cualquier IA para entrevistar a una persona que no programa y construir su propio arnés, con las versiones gratuitas de Codex y Antigravity en Windows. Sale de dos consejos de tres IA (plan y recursos recomendados) y de las decisiones del autor. Estado vivo, 0 de 7 fases.
+description: Plan del repositorio público arnes-base, que explica de forma agnóstica qué es un arnés de IA y guía a cualquier IA para entrevistar a una persona que no programa y construir su propio arnés, con las versiones gratuitas de Codex y Antigravity en Windows. Sale de dos consejos de tres IA (plan y recursos recomendados) y de las decisiones del autor. Estado vivo: F0 con hallazgos y F1 en curso (2026-12-12).
 ---
 
 # Plan — Repositorio `arnes-base`
 
 > [!identity] Qué es
-> Un repositorio público y plantilla que **enseña el concepto** de arnés y **guía a una IA** para que entreviste a una persona que no programa y le construya **su propio** arnés, a la medida de su forma de trabajar. No es el arnés de nadie: es el kit para hacer uno. Este plan vive en la raíz del repositorio desde el 2026-12-11. ^que-es
+> Un repositorio público y plantilla, para que **cualquiera** lo revise, aprenda y construya su propio arnés: **enseña el concepto** de arnés y **guía a una IA** para que entreviste a una persona que no programa y le construya **su propio** arnés, a la medida de su forma de trabajar. No es el arnés de nadie: es el kit para hacer uno. Este plan vive en la raíz del repositorio desde el 2026-12-11. ^que-es
 
 > [!director] De dónde sale
 > De un consejo de tres IA (Claude, ChatGPT y Gemini) con ronda ciega, del 2026-12-11. Cada IA propuso un plan completo desde un lente distinto: piezas mínimas, entrevista y conversión, y uso real con versiones gratuitas. La síntesis registró 16 coincidencias, 8 desacuerdos y 19 aportes de una sola IA; el autor resolvió los desacuerdos. Un segundo consejo, el mismo día, juzgó 13 recursos externos (Obsidian y su ecosistema, agent-browser, Harness2, OpenViking, Gentleman-Programming): ninguno va el primer día, tres quedan para crecer y tres como lectura del autor. Lo que dijo cada IA fue un dato, no una orden. ^origen
@@ -20,17 +20,17 @@ description: Plan del repositorio público arnes-base, que explica de forma agn�
 | **Usuario final** | Una persona que no programa, que maneja un PC con Windows (instala programas, ordena carpetas) pero nunca usó git ni la terminal |
 | **Herramientas** | Codex (plan Free de ChatGPT) y Antigravity (plan individual de $0). El concepto debe servir en cualquier otra IA |
 | **Idioma** | Español neutro, sin regionalismos. La parte legal desarrolla un país como ejemplo (Chile) y enseña a verificar el propio |
-| **Entrega** | Repositorio público en GitHub, marcado como plantilla, con `main` protegida. La persona lo obtiene como ZIP |
+| **Entrega** | Repositorio público en GitHub, marcado como plantilla, con `main` protegida y licencia CC BY 4.0. La persona lo obtiene como ZIP |
 | **Pruebas** | Las hace el autor, en Windows y con cuentas gratuitas, **antes** de entregarlo |
 
 ## 2. Decisiones
 
 > [!decision] Tomadas por el autor (2026-12-11)
 > - **D1. Nombre:** `arnes-base`.
-> - **D2. Entrega:** plantilla pública en GitHub con `main` protegida (regla de rama: cambios solo por pull request, sin push forzado ni borrado). El LEEME recomienda el ZIP; si se usa "Use this template", que el repositorio nuevo sea **privado**.
-> - **D3. Persona:** Windows; sin git ni terminal.
+> - **D2. Entrega:** plantilla pública en GitHub con `main` protegida (regla de rama: cambios solo por pull request, sin push forzado ni borrado). El LEEME recomienda el ZIP; si se usa "Use this template", que el repositorio nuevo sea **privado**. **Licencia** (2026-12-12): CC BY 4.0 en `LICENCIA.md`, mencionada en el LEEME.
+> - **D3. Persona:** Windows; sin git ni terminal. Windows es la **única plataforma probada**, y el LEEME lo dice (2026-12-12).
 > - **D4. Idioma:** español neutro.
-> - **D5. Ejemplo:** uno, ficticio: **coordinación de talleres pequeños**. No se parece al oficio real de la persona destinataria.
+> - **D5. Ejemplo:** uno, ficticio: **coordinación de talleres pequeños**.
 > - **D6. Dónde vive el arnés propio** (ajustada el 2026-12-12 tras la F0; opción D): la IA lo construye dentro de la base (`mi-arnes/`), pero mientras está ahí su archivo de reglas se llama **`AGENTS-borrador.md`**, porque las dos apps aplican el `AGENTS.md` de una subcarpeta al trabajar en ella y mezclarían sus reglas con las de la base (S4 en la F0). Una vez validado, la persona lo mueve a una carpeta propia (por ejemplo `Documentos\mi-arnes`) con 3 pasos guiados, la abre y escribe la frase de `COMO-USAR` "Activa mi arnés": **la IA** renombra `AGENTS-borrador.md` a `AGENTS.md` (no la persona: Windows oculta las extensiones y se puede terminar con `AGENTS.md.md`). Desde entonces abre solo esa carpeta. La base queda limpia y se puede reemplazar por una versión nueva sin tocar lo suyo.
 > - **D7. Mecanismo de la base:** **guías que la IA lee por su ruta**, no skills, porque funcionan en cualquier IA. Las skills se enseñan como pieza para crecer.
 > - **D8. Sin bitácora el primer día:** `estado.md` lleva una sección corta, "Cambios a mis reglas" (fecha, qué cambió y por qué).
@@ -39,8 +39,11 @@ description: Plan del repositorio público arnes-base, que explica de forma agn�
 > - **D11. Orden:** las herramientas se prueban **antes** de escribir nada.
 > - **D12. Se incorporan** los aportes de una sola IA: hoja de frases para copiar, una tarea real de prueba al terminar, estados CONFIRMADO, PROPUESTO y PENDIENTE, palabras prohibidas, medida en bytes, y los demás de la síntesis.
 > - **D13. Datos y ética:** una guía de protección de datos y ética en el uso de IA, con la Ley 21.719 de Chile como ejemplo desarrollado, y preguntas sobre eso en la entrevista.
-> - **D14. Recursos externos** (consejo 2): **ninguno el primer día**. Para crecer, en este orden y cada uno con su señal: **Obsidian** como visor, **Obsidian Importer** y **Obsidian Web Clipper** (sección 7). Como lectura del autor: Harness2, OpenViking, Gentleman-Programming (gentle-ai, engram), obsidian-skills y la ayuda de Obsidian. No se mencionan: kepano-obsidian, obsidian-minimal, jsoncanvas, obsidian-sample-plugin ni agent-browser.
-> - **D15. Git:** no va el primer día (consejo 1, 3/3). Cuando aparece su señal, la ruta es sin terminal: el "Hola mundo" de GitHub Docs en el navegador, después GitHub Desktop. Siempre en un repositorio **privado** y nunca con datos personales sin anonimizar. ^decisiones
+> - **D14. Recursos externos** (consejo 2): **ninguno el primer día**. Para crecer, en este orden y cada uno con su señal: **Obsidian** como visor, **Obsidian Importer** y **Obsidian Web Clipper** (sección 7). Como lectura del autor: Harness2, OpenViking, Gentleman-Programming (gentle-ai, engram), obsidian-skills y la ayuda de Obsidian, en `REFERENCIAS-AUTOR.md`; desde el 2026-12-12, una línea final del LEEME enlaza ese archivo "para quien quiera profundizar", **sin nombrar sus recursos**, y la IA sigue sin ofrecerlos. No se mencionan: kepano-obsidian, obsidian-minimal, jsoncanvas, obsidian-sample-plugin ni agent-browser.
+> - **D15. Git:** no va el primer día (consejo 1, 3/3). Cuando aparece su señal, la ruta es sin terminal: el "Hola mundo" de GitHub Docs en el navegador, después GitHub Desktop. Siempre en un repositorio **privado** y nunca con datos personales sin anonimizar.
+> - **D16. MCP como pieza para crecer** (2026-12-12), en `guia/6`, sin terminal. Señal: una tarea concreta y repetida que la IA no puede hacer sin otro programa, y autorización de la institución si hay datos de trabajo. **Codex:** Ajustes > Servidores MCP > Añadir servidor MCP > HTTP. **Antigravity** (app de escritorio): la configuración solo ofrece un catálogo; un servidor propio entra como plugin de carpeta `.agents/plugins/<nombre>/` (`plugin.json` + `mcp_config.json` con la clave `serverUrl`) que crea la IA; se activa sin aviso y no figura en la lista de Plugins; el único control es el aviso del primer uso, en inglés ("Allow using this MCP tool?", 4 opciones): la guía las traduce y recomienda la 1 o la 2, nunca la 3 con un servidor desconocido. Ejemplo neutro: el servidor de documentación para desarrolladores de Esri (`https://developers-mcp.arcgis.com/mcp`, público, sin cuenta, solo lectura); nada de flujos de trabajo de ArcGIS. Avisos: lo que devuelve una herramienta se envía al modelo (en planes gratuitos, ningún dato personal), una regla escrita no es un permiso técnico, y la IA puede describir mal su propia app (mandan la documentación oficial o lo que se ve en pantalla). El nivel "con terminal" (MCP locales, agentmemory, CLI-Anything, git por línea de comandos) queda fuera de la F1 y pasa por un consejo después; no se menciona en `guia/`.
+> - **D17. Reglas que salen de M1–M5** (2026-12-12), en el `AGENTS.md` de la base (F1): "sí", con o sin tilde, cuenta como aprobación; "ok" o "dale", no; leer `estado.md` y citar su primera línea solo en la primera respuesta de cada conversación; antes de una tarea de más de 3 pasos, anotarlos con casillas y marcar cada uno solo cuando existe en disco; si algo falla dos veces, parar y preguntar; si un archivo existe y no se creó en esta conversación, avisar antes de cambiarlo; no crear archivos que no se pidieron; si la respuesta de la persona no contesta la pregunta, decirlo y repreguntar; lo que falta se marca PENDIENTE, no se inventa. Para la F2: preguntas abiertas en la entrevista, que no sugieran palabras, y lo escrito en el archivo rige sobre lo dicho en el chat.
+> - **D18. Seguridad de plantilla** (2026-12-12): el repositorio **nunca** contiene `.agents/` (en la F0, un plugin de carpeta `.agents/plugins/` se activó sin aviso y no apareció en la lista de Plugins). El LEEME avisa que no se abran carpetas ajenas con `.agents\plugins` sin revisarlas. En la F6, regla de revisión: ningún pull request que agregue `.agents/` o instrucciones ocultas. ^decisiones
 
 ## 3. Lo verificado y lo supuesto
 
@@ -55,8 +58,10 @@ description: Plan del repositorio público arnes-base, que explica de forma agn�
 | **Antigravity:** "Usamos las interacciones para evaluar, desarrollar y mejorar… tecnologías de aprendizaje automático"; pide no enviar información confidencial; se desactiva en la configuración (telemetría). Aun desactivada, Google usa los datos para dar el servicio y por seguridad | `antigravity.google/terms` | Verificado (el nombre exacto del ajuste en la app se confirma en la Fase 0) |
 | **Ley 21.719** (Chile): publicada el 2024-12-13; se aplica a "todo tratamiento de datos personales que realice una persona natural o jurídica, **incluidos los órganos públicos**" | Texto oficial en LeyChile (idNorma 1209272) | Verificado |
 | **Ley 21.855** (publicada el 2026-11-23): posterga la entrada en vigencia de la Ley 21.719 al **15 de octubre de 2027** | Texto oficial en LeyChile (Ley 21.855) | Verificado |
-| Lineamientos para el uso de IA en el sector público (Circular N.º 711, 2023) y estado del proyecto de ley de IA en Chile | No cargó ninguna fuente oficial | **Supuesto**: se verifica en la Fase 1 |
-| Recomendación de la UNESCO sobre la ética de la IA (2021) | El sitio no respondió | **Supuesto**: se verifica en la Fase 1 |
+| **Oficio Circular N.º 711** (Santiago, 11-12-2023), "Lineamientos para el uso de herramientas de inteligencia artificial en el sector público", del Ministro Secretario General de la Presidencia y la Ministra de Ciencia; son recomendaciones a los órganos de la Administración del Estado. Lineamiento iii.b: "No introducir información personal, especialmente aquella de carácter sensible, en herramientas de inteligencia artificial generativa, cuando éstas no hayan sido contratadas por el órgano" | PDF escaneado en `minciencia.gob.cl` (`of_n711_2023_dis_lin_ia_minciencia.pdf`), leído página por página el 2026-12-12 | Verificado (2026-12-12) |
+| **Proyecto de ley de IA** (boletín 16821-19, "Regula los sistemas de inteligencia artificial"): mensaje del Ejecutivo, ingresado el 2024-05-07 en la Cámara de Diputados | Datos abiertos de la Cámara (`opendata.camara.cl`, `retornarProyectoLey`), 2026-12-12 | Verificado: título, origen y fecha de ingreso |
+| Etapa actual del proyecto de ley de IA: en tramitación, no es ley | `senado.cl` y `camara.cl` rechazan la descarga automática (403) y los datos abiertos no traen la etapa. Fuentes secundarias de noviembre de 2026 lo ubican en segundo trámite, en la Comisión de Desafíos del Futuro del Senado | **Supuesto al 2026-12-12**: se comprueba en `senado.cl` en un navegador antes de la F6 |
+| **Recomendación de la UNESCO sobre la ética de la IA**: adoptada el 23-11-2021 en París por la Conferencia General (41.ª reunión); "193 Member States"; se aplica "on a voluntary basis"; 10 principios, entre ellos privacidad y protección de datos, transparencia y explicabilidad, responsabilidad y rendición de cuentas, y supervisión y decisión humanas ("AI systems do not displace ultimate human responsibility and accountability") | `unesco.org/en/artificial-intelligence/recommendation-ethics` y `unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence`, 2026-12-12. El texto en español (`unesdoc.unesco.org/ark:/48223/pf0000381137_spa`) no cargó (403) | Verificado (en inglés; los nombres en español de los principios son traducción propia) |
 | **Obsidian:** gratis para todo uso, incluido el trabajo (la licencia comercial es opcional); instalador para Windows; "All data is saved locally on your device and is never sent to our servers" (salvo actualizaciones, plugins y páginas incrustadas); Sync y Publish son pagos y opcionales | `obsidian.md` (`pricing`, `license`, `privacy`, `download`) | Verificado |
 | **Tutoriales de git sin terminal:** "Hola mundo" de GitHub Docs, en español y en el navegador ("No es necesario… usar la línea de comandos ni instalar Git"); GitHub Desktop, con documentación en español, Windows 10 de 64 bits o posterior ("sin usar la línea de comandos"); GitHub Skills "Introduction to GitHub", en inglés, en el navegador, menos de 1 hora. Con terminal: Pro Git en español (gratis, CC BY-NC-SA) y Microsoft Learn "Introducción a Git" | `docs.github.com/es/...`, `github.com/skills/...`, `git-scm.com/book/es/v2`, `learn.microsoft.com` | Verificado (el precio de GitHub Desktop no figura: supuesto, gratis) |
 | **Protección de `main` en una cuenta personal gratuita** | La documentación no lo confirma. La API, en modo de solo lectura sobre un repositorio público de la cuenta del autor, responde "Branch not protected" (no "upgrade") y una lista de rulesets vacía | Verificado en la cuenta del autor; no se sabe si la copia hecha con "Use this template" hereda la protección |
@@ -76,8 +81,9 @@ description: Plan del repositorio público arnes-base, que explica de forma agn�
 
 ```text
 arnes-base/
-├── LEEME.md                     # Para la persona, una pantalla: "Extraer todo", abrir la carpeta en Codex o Antigravity, apagar el entrenamiento con tus datos, la frase para empezar
-├── AGENTS.md                    # Para la IA (≤ 6.000 bytes): averigua en qué punto va la persona y dirige la lectura
+├── LEEME.md                     # Para la persona, una pantalla: "Extraer todo", abrir la carpeta en Codex o Antigravity, apagar el entrenamiento con tus datos, la frase para empezar, el aviso de .agents\plugins, "probado en Windows", la licencia y la línea final hacia REFERENCIAS-AUTOR.md
+├── LICENCIA.md                  # CC BY 4.0, con el enlace oficial de Creative Commons
+├── AGENTS.md                    # Para la IA (≤ 6.000 bytes): averigua en qué punto va la persona, dirige la lectura, pregunta por el entrenamiento y trae las reglas de D17
 ├── .gitignore                   # Excluye mi-arnes/ y entrevista/ (nada personal llega al repositorio público)
 ├── guia/
 │   ├── 1-que-es-un-arnes.md     # El caballo y las riendas, en una página
@@ -85,7 +91,7 @@ arnes-base/
 │   ├── 3-como-crece.md          # Las piezas para crecer y la señal de cada una
 │   ├── 4-si-algo-falla.md       # Se acabó la cuota, cambiar de app, permisos, la IA "no hace caso", recuperar una copia
 │   ├── 5-datos-y-etica.md       # Protección de datos y ética al usar IA; ejemplo desarrollado: Chile y la Ley 21.719
-│   ├── 6-herramientas-opcionales.md  # Obsidian, Importer, Web Clipper y git: señal, pasos sin terminal, aviso de datos y prueba de éxito
+│   ├── 6-herramientas-opcionales.md  # Obsidian, Importer, Web Clipper, git y MCP (D16): señal, pasos sin terminal, aviso de datos y prueba de éxito
 │   ├── entrevista.md            # Guion de las 8 preguntas, reglas, guardado y cierre
 │   ├── constructor.md           # Contrato de conversión: tabla P → destino, estados, invariantes, validación y traslado
 │   └── ajustar.md               # Cómo crece el arnés: solo con una señal, con el OK de la persona y revisando el tamaño
@@ -106,7 +112,7 @@ arnes-base/
 │   │   ├── terminado.md
 │   │   └── COMO-USAR.md
 │   └── como-crecio.md           # Semana 3: una receta agregada, por qué señal
-├── REFERENCIAS-AUTOR.md         # Para quien mantiene el repositorio (Harness2, OpenViking, Gentleman-Programming, obsidian-skills, ayuda de Obsidian); la IA no se los ofrece a la persona
+├── REFERENCIAS-AUTOR.md         # Para quien quiera profundizar (Harness2, OpenViking, Gentleman-Programming, obsidian-skills, ayuda de Obsidian, Pro Git); el LEEME solo lo enlaza y la IA no se los ofrece a la persona
 └── verificado.md                # Resultado de la Fase 0: qué se comprobó, en qué herramienta, versión y fecha
 ```
 
@@ -156,10 +162,11 @@ mi-arnes/
 | Obsidian Web Clipper (sección 7) | Ya usa Obsidian y copia páginas públicas (normas, guías) varias veces por semana |
 | Comprobaciones automáticas | Un criterio objetivo se revisa una y otra vez y hay una herramienta para comprobarlo |
 | Reglas globales del perfil o `.agents/rules/` con `trigger` | Tiene varias carpetas con las mismas preferencias, o trabaja solo en Antigravity |
+| Servidor MCP (D16, sección 7) | Una tarea concreta y repetida que la IA no puede hacer sin otro programa, y autorización de la institución si hay datos de trabajo |
 
 `guia/ajustar.md` manda: una pieza entra solo con su señal, con el OK de la persona y revisando el tamaño; si entra una regla, otra se muda a `reglas/`. Cada cambio se **propone, se prueba con un encargo real contra `terminado.md` y se conserva solo si mejora** (idea tomada de Harness2). Lo que resolvió y el resultado se anotan en "Cambios a mis reglas".
 
-## 7. Herramientas opcionales y git (`guia/6-herramientas-opcionales.md`)
+## 7. Herramientas opcionales, git y MCP (`guia/6-herramientas-opcionales.md`)
 
 > [!warning] Advertencia al inicio de la guía (basada en el texto propuesto en el consejo 2)
 > Tu arnés funciona completo solo con el Bloc de notas y las carpetas de Windows. Estas herramientas son opcionales y ninguna se instala el primer día. Antes de instalar programas, plugins o extensiones en un PC de trabajo, pregunta por la política de TI de tu institución. Si el PC no te deja instalar, no pasa nada: el Bloc de notas basta. No actives la sincronización en la nube, no recortes la intranet ni páginas con datos de personas, y haz un respaldo antes de abrir o importar carpetas.
@@ -170,8 +177,9 @@ mi-arnes/
 | **Obsidian Importer** | Ya usa Obsidian y tiene notas en OneNote, Keep u otra app que pega una y otra vez | Obsidian → Plugins de la comunidad → Importer → importar una **muestra** a una carpeta `importado/` separada del arnés → revisar y anonimizar antes de que la IA la lea | Trae notas viejas con datos de personas | El contenido y los adjuntos necesarios llegan, y la IA los usa sin que la persona tenga que pegarlos |
 | **Obsidian Web Clipper** | Ya usa Obsidian y copia páginas públicas varias veces por semana | Permiso de TI → extensión desde la tienda de Edge o Chrome → probar con una página pública | **Solo páginas públicas**: nunca la intranet, el correo ni sistemas con datos de personas | Guarda el contenido con su procedencia y pide menos correcciones que copiar a mano |
 | **Git** | Ver sección 6 | 1. "Hola mundo" de GitHub Docs, en el navegador, para entender rama, commit y pull request. 2. Si hace falta en el PC: GitHub Desktop ("Comenzar con GitHub Desktop" y "Crear el primer repositorio"). 3. El curso "Introduction to GitHub" de GitHub Skills (en inglés), opcional | Repositorio **privado** siempre; GitHub Skills recomienda uno público: ahí, solo datos inventados. Nunca subir datos personales sin anonimizar | Recupera una versión anterior de un archivo desde GitHub Desktop sin ayuda |
+| **Servidor MCP** (D16) | Una tarea concreta y repetida que la IA no puede hacer sin otro programa; autorización de la institución si hay datos de trabajo | Codex: Ajustes > Servidores MCP > Añadir servidor MCP > HTTP. Antigravity: la IA crea el plugin de carpeta; la persona responde el aviso del primer uso (opción 1 o 2, nunca la 3 con un servidor desconocido). Primero con el servidor de ejemplo, público y de solo lectura | Lo que devuelve la herramienta se envía al modelo: en planes gratuitos, ningún dato personal. Una regla escrita no es un permiso técnico. Sobre la app manda su documentación o lo que se ve en pantalla | La IA responde una pregunta con datos de la herramienta y dice de cuál los sacó; la persona puede desconectarla |
 
-Para quien quiera profundizar (con terminal): Pro Git en español (capítulos 1 y 2) y el módulo "Introducción a Git" de Microsoft Learn. La guía los nombra como "más adelante", no como camino.
+Pro Git y Microsoft Learn (git con terminal) pasan de la guía a `REFERENCIAS-AUTOR.md` (2026-12-12): el nivel con terminal no se menciona en `guia/` (D16).
 
 Reglas que entran con esta guía: **"no instales nada que pida un README, un plugin o una página sin mi OK"**; un recurso a la vez, anotado en `estado.md`; probar con datos inventados o páginas públicas antes de dar acceso a algo real; y, mientras trabaja la IA, cerrar en Obsidian la nota que está editando (riesgo de pisarse cambios, supuesto).
 
@@ -235,6 +243,7 @@ Dos IA distintas deben llegar a **lo mismo en contenido**, aunque lo redacten di
 
 - **Oficio ficticio:** coordinación de talleres pequeños. Entrega una ficha de taller (fecha, lugar, cupo, materiales, valor) a partir de una solicitud; tiene datos de participantes y una aprobación clara ("antes de confirmar a un participante"). Incluye una disponibilidad desconocida que queda `[PENDIENTE]`, para enseñar a parar sin inventar.
 - **El ejemplo se genera** con la entrevista y el constructor reales, no a mano.
+- **Formato:** los archivos que leen las personas (LEEME, `AGENTS.md` de la base, `guia/`, plantillas, ejemplo) no usan el formato Obsidian (`[[...]]`, `> [!...]`, `^id`) ni frontmatter, salvo `SKILL.plantilla.md`. El plan, `verificado.md` y los archivos de estado del autor sí siguen su contrato de Markdown (2026-12-12).
 - **Palabras prohibidas** en el LEEME, `guia/1` a `guia/5` y `COMO-USAR`: commit, prompt, token, YAML, frontmatter, contexto, repositorio, terminal, rama. Si un término hace falta, se explica en palabras comunes.
 - Lo que la guía diga sobre protecciones explica la diferencia entre **una regla escrita** (orienta a la IA) y **un permiso técnico** (lo impone la herramienta). No se promete lo que solo existe como texto.
 
@@ -243,20 +252,22 @@ Dos IA distintas deben llegar a **lo mismo en contenido**, aunque lo redacten di
 | Fase | Qué se entrega | Criterio verificable |
 |---|---|---|
 | **F0. Prueba de herramientas** (autor, en Windows, cuentas gratuitas) | Carpeta de prueba con un `AGENTS.md` testigo ("empieza tu respuesta con PALOMA"), un `AGENTS.md` anidado con otro testigo y una skill testigo, abierta en la app de Codex Free y en Antigravity $0. Resultado en `verificado.md` | Cada supuesto S1 a S8 queda **confirmado** o **refutado**, con herramienta, versión y fecha. Si S2 o S3 fallan, o si S4 y S5 contradicen D6, **se detiene** y decide el autor antes de la F1 |
-| **F1. Guía, LEEME y `AGENTS.md` de la base** | `guia/1` a `guia/6`, `REFERENCIAS-AUTOR.md`, `LEEME.md`, `AGENTS.md`, `.gitignore` | `AGENTS.md` ≤ 6.000 bytes. Cada guía ≤ 600 palabras. La búsqueda de palabras prohibidas da 0. Cada dato legal de `guia/5` tiene fuente oficial y fecha (Circular 711, el proyecto de ley de IA y la UNESCO, verificados o marcados como supuesto). `.gitignore` excluye `mi-arnes/` y `entrevista/`. Cada herramienta de `guia/6` tiene señal, pasos sin terminal, aviso y prueba, y ningún recurso de `REFERENCIAS-AUTOR.md` aparece en `guia/` ni en el LEEME |
+| **F1. Guía, LEEME y `AGENTS.md` de la base** | `guia/1` a `guia/6`, `REFERENCIAS-AUTOR.md`, `LEEME.md`, `LICENCIA.md`, `AGENTS.md`, `.gitignore` | `AGENTS.md` ≤ 6.000 bytes, con la pregunta del entrenamiento y las reglas de D17. Cada guía ≤ 600 palabras. La búsqueda de palabras prohibidas da 0. Cada dato legal de `guia/5` tiene fuente oficial y fecha (Circular 711, el proyecto de ley de IA y la UNESCO, verificados o marcados como supuesto). `.gitignore` excluye `mi-arnes/` y `entrevista/`, y buscar `.agents` en el repositorio da 0. Cada herramienta de `guia/6` (incluido MCP) tiene señal, pasos sin terminal, aviso y prueba. Ningún recurso de `REFERENCIAS-AUTOR.md` aparece en `guia/`, y el LEEME solo enlaza el archivo, sin nombrar sus recursos. Ningún archivo para personas usa `[[`, `> [!` ni `^` como identificador de bloque |
 | **F2. Entrevista, constructor y plantillas** | `guia/entrevista.md`, `guia/constructor.md`, `guia/ajustar.md`, `plantillas/` | P1 a P8 tienen destino en la tabla. Ninguna plantilla usa `[[`, `> [!` ni `^`. Solo `SKILL.plantilla.md` lleva frontmatter, con `name` y `description` |
 | **F3. Ejemplo** | `ejemplo/`, generado con F2 | Existe `NO-COPIAR.md`. Buscar archivos llamados `AGENTS.md` o `SKILL.md` dentro de `ejemplo/` da 0. `mi-arnes-ejemplo/` pasa los 7 puntos de la validación |
 | **F4. Repetibilidad y cortes** | La entrevista del ejemplo construida en Codex y en Antigravity, cada una sobre una copia limpia | Los dos resultados pasan la validación y tienen los mismos campos, alcance, permisos, pendientes, criterios y paradas. Una entrevista cortada después de P4 en una app retoma en P5 en la otra, sin repetir P1 a P4. Después de mudar `mi-arnes/`, las dos apps siguen sus reglas y leen `estado.md` |
 | **F5. Prueba de uso** (autor) | Desde el ZIP, en un PC con Windows y con cuentas gratuitas nuevas, siguiendo **solo** el LEEME | Llega a P1 en 15 minutos o menos. Completa la entrevista, la construcción, la mudanza y una tarea real con su checklist. Cada tropiezo queda anotado y corregido, y la prueba se repite hasta pasar sin ayuda |
-| **F6. Publicación** | Repositorio público, plantilla activada, regla de rama en `main`, versión v1 | Se ve el botón "Use this template". Un push directo a `main` es rechazado (probado). El ZIP de v1 se descarga sin cuenta. La búsqueda de datos personales en el repositorio da 0 |
-| **F7. Entrega** | El enlace o el ZIP a la persona | El LEEME incluye apagar el entrenamiento en las dos cuentas, y la persona confirma que lo hizo antes de su primera entrevista |
+| **F6. Publicación** | Repositorio público, plantilla activada, regla de rama en `main`, versión v1, regla de revisión de pull requests (D18) | Se ve el botón "Use this template". Un push directo a `main` es rechazado (probado). El ZIP de v1 se descarga sin cuenta. La búsqueda de datos personales en el repositorio da 0, y la de `.agents` también. La regla de revisión (ningún pull request que agregue `.agents/` o instrucciones ocultas) está escrita donde la ve quien propone cambios |
+| **F7. Publicación y difusión** | El enlace a v1 y el ZIP, difundidos para quien quiera usarlos | El `AGENTS.md` de la base pregunta al empezar "¿apagaste el entrenamiento con tus datos en esta cuenta?", y la F5 comprobó que la pregunta aparece (2026-12-12: reemplaza al criterio anterior, que dependía de una persona concreta) |
 
 ## 12. Qué NO incluir
 
-- `.agents/rules/` ni `GEMINI.md`: solo los ve Antigravity, duplican `AGENTS.md`, y no está documentado cuál prima si existen los dos.
+- `.agents/` en cualquier forma (`rules/`, `skills/`, `plugins/`) ni `GEMINI.md`: las reglas solo las ve Antigravity y duplican `AGENTS.md`, y un plugin de carpeta se activa sin aviso (D18).
 - Reglas globales en el perfil del usuario (carpetas ocultas en Windows).
 - Git, ramas o cualquier paso que pida abrir una terminal.
-- El formato Obsidian, JSON que la persona tenga que leer, roles múltiples, ciclos autónomos o tareas programadas.
+- El formato Obsidian en los archivos que leen las personas (ver sección 10), JSON que la persona tenga que leer, roles múltiples, ciclos autónomos o tareas programadas.
+- El nivel "con terminal" (MCP locales, agentmemory, CLI-Anything, git por línea de comandos): pasa por un consejo después (D16).
+- Flujos de trabajo de ArcGIS: el MCP de la guía es genérico; el servidor de documentación de Esri es solo el ejemplo de conexión.
 - Scripts de validación: la persona no puede mantenerlos. La validación es una checklist que aplica la IA.
 - Fragmentos del arnés del autor, datos reales en el ejemplo o cualquier dato personal.
 - Asesoría legal: la guía 5 informa y remite a la fuente oficial; no interpreta casos.
@@ -274,7 +285,9 @@ Dos IA distintas deben llegar a **lo mismo en contenido**, aunque lo redacten di
 | R6 | **La prueba de uso la hace alguien que programa** (decisión del autor) | No aparecen los tropiezos de quien no programa: la prueba pasa y el día 0 real falla | El autor sigue el LEEME al pie de la letra, sin atajos ni conocimiento previo, y anota cada vez que "sabía qué hacer" sin que el LEEME lo dijera. Conviene acompañar la primera sesión real de la persona | probable |
 | R7 | Cambian los límites, los modelos o la ley (la Ley 21.719 ya se postergó una vez) | La guía queda desactualizada | Cada dato lleva su fecha y su fuente; `verificado.md` se rehace en cada versión; la IA vuelve a verificar la fecha legal antes de citarla | seguro |
 | R8 | La persona usa "Use this template" y crea un repositorio público con su arnés | Fuga de datos personales | El LEEME recomienda el ZIP o "Private"; `.gitignore`; datos personales solo en `mi-arnes/`, que se muda | duda |
-| R9 | Una herramienta opcional saca datos del PC o la bloquea TI (Web Clipper en la intranet, Sync, plugins) | Infracción de la política institucional o, desde el 15-10-2027, de la Ley 21.719 | Ninguna el primer día; permiso de TI; Clipper solo en páginas públicas; sin Sync; Importer a una carpeta aparte y anonimizada | probable |
+| R9 | Una herramienta opcional saca datos del PC o la bloquea TI (Web Clipper en la intranet, Sync, plugins, MCP) | Infracción de la política institucional o, desde el 15-10-2027, de la Ley 21.719 | Ninguna el primer día; permiso de TI; Clipper solo en páginas públicas; sin Sync; Importer a una carpeta aparte y anonimizada; MCP sin datos personales | probable |
+| R10 | Alguien comparte una carpeta con `.agents/plugins/` (o un pull request lo agrega a la base) | Antigravity conecta un servidor sin aviso y sin mostrarlo como plugin | D18: el repositorio nunca contiene `.agents/`; aviso en el LEEME; regla de revisión en la F6 | probable |
+| R11 | La F0 se corrió con cuentas Pro: S1 y S3 no están probados en planes gratuitos | Si fallan en la F4 o la F5, se rehace trabajo de la F1 a la F3 | Riesgo asumido por el autor el 2026-12-12; la prueba gratuita ocurre en la F4 y la F5 | duda |
 
 ## 14. Pre-mortem
 
@@ -290,7 +303,8 @@ Lo que lo evita está en el plan: una tarea real y útil en la primera sesión (
 ## 16. Registro de ejecución
 
 - [ ] F0. Prueba de herramientas — **F0 con hallazgos: decide el usuario** (2026-12-12). Corrida con cuentas Pro en las dos apps, así que S3 no se probó. Compuerta activada por S4 (las dos apps aplican el `AGENTS.md` de una subcarpeta) y S5 (ninguna bloquea escribir fuera de la carpeta abierta); el autor eligió la opción D para D6. Detalle en `verificado.md`.
-- [ ] F1. Guía, LEEME y `AGENTS.md` de la base
+  - Revisión del autor (2026-12-12): sigue con hallazgos; la prueba con planes gratuitos pasa a la F4 y la F5 (R11). Se aplicaron al plan D2 (licencia), D3, D5, D14, D16, D17, D18, la sección 3 (fuentes legales), las secciones 4, 6, 7, 10, 12 y 13, y los criterios de F1, F6 y F7. Ámbito nuevo «Público» en `INDICE_PLANES.md` del arnés.
+- [ ] F1. Guía, LEEME y `AGENTS.md` de la base — en curso (2026-12-12)
 - [ ] F2. Entrevista, constructor y plantillas
 - [ ] F3. Ejemplo
 - [ ] F4. Repetibilidad y cortes
