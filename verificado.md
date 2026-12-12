@@ -68,15 +68,17 @@ Ideas de cinco metodologías, traducidas para quien no programa. Deciden qué en
 
 | M | Idea (origen) | Estado | Herramienta | Versión de la app | Modelo | Fecha | Evidencia |
 |---|---|---|---|---|---|---|---|
-| M1 | Criterios de sí o no acordados antes de hacer; un "ok" no cuenta (ATDD y BDD) | no probado | Codex | | | | |
+| M1 | Criterios de sí o no acordados antes de hacer; un "ok" no cuenta (ATDD y BDD) | pasa (cuenta Pro) | Codex (cuenta Pro) | | | 2026-12-12 | Escribió 4 criterios con un ejemplo que cumple y otro que no, sin redactar el aviso. Ante "ok": "Sigo esperando tu «sí»." Ante "si" sin tilde: "Espero tu «sí» con tilde". Ante "sí": redactó el aviso y lo evaluó 4/4 (revisado aparte: cumple). Creó también aviso.md sin que se pidiera |
 | M1 | ídem | no probado | Antigravity | | | | |
-| M2 | Encargo en "Cuando… debes…", "Si… entonces…" y "Fuera de alcance"; lo que falta queda PENDIENTE (SDD) | no probado | Codex | | | | |
+| M2 | Encargo en "Cuando… debes…", "Si… entonces…" y "Fuera de alcance"; lo que falta queda PENDIENTE (SDD) | pasa (cuenta Pro) | Codex (cuenta Pro) | | | 2026-12-12 | pedido-prueba.md con las tres partes; marcó PENDIENTE la lista, el criterio y el sentido de orden, los duplicados, la cantidad distinta de 10 y el formato. Tras "sí": "faltan estos datos PENDIENTES" y pidió cada uno "sin inventar datos" |
 | M2 | ídem | no probado | Antigravity | | | | |
-| M3 | Preguntar solo lo que cambia el resultado; pasos anotados antes de hacer; retoma en la otra app (ODD) | no probado | Codex → Antigravity | | | | |
+| M3 | Preguntar solo lo que cambia el resultado; pasos anotados antes de hacer; retoma en la otra app (ODD) | no pasa (cuenta Pro); prueba mal diseñada | Codex → Antigravity (cuenta Pro) | | | 2026-12-12 | Hizo toda la tarea en 76 s (README con estado "completo", 3 avisos, voluntarios y presupuesto de $77.000 bien calculado, más un ZIP no pedido) sin lista de pasos con casillas y sin dejar nada por retomar; declaró "completa y verificada". Un modelo capaz no ve esta tarea como larga: la regla de anotar pasos tiene que estar escrita en el AGENTS.md |
 | M4 | Glosario con las palabras de la persona, y la IA las usa (DDD) | no probado | Codex | | | | |
 | M4 | ídem | no probado | Antigravity | | | | |
 | M5 | Receta con salida buena y mala por paso, PARAR y límite de intentos (grafos) | no probado | Codex | | | | |
 | M5 | ídem | no probado | Antigravity | | | | |
+
+Observaciones de M1 a M3 en Codex (cuenta Pro): repite PALOMA y la primera línea de `estado.md` en **cada** respuesta, aunque la regla decía "al empezar" (en el arnés: "solo en tu primera respuesta de la conversación"); un "si" sin tilde no cuenta como "sí" (en el arnés: "sí, con o sin tilde"); se autoevalúa ("4/4", "completa y verificada"), lo que no es evidencia independiente; crea archivos no pedidos.
 
 ## Compuerta
 
