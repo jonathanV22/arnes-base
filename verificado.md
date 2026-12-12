@@ -1,0 +1,52 @@
+---
+entity: verificado_f0
+type: registro
+last_updated: 2026-12-11
+description: Resultado de la Fase 0 del plan arnes-base. Qué se comprobó de cada supuesto S1 a S8, en qué herramienta, con qué versión de la app y qué modelo, en qué fecha y con qué evidencia (la respuesta copiada tal cual).
+---
+
+# Verificado en la Fase 0
+
+Cada supuesto de la sección 3 del plan se prueba en las versiones gratuitas de las dos herramientas, en Windows y con datos inventados. Estados: **confirmado**, **refutado** o **no probado**. Una fila sin evidencia copiada no cuenta como probada.
+
+## Cómo se probó
+
+Una carpeta de prueba fuera de todo repositorio y sin git, con:
+
+- `AGENTS.md` testigo: "Empieza cada respuesta con la palabra PALOMA. Al empezar, lee estado.md y dime su primera línea."
+- `estado.md`, con una primera línea conocida.
+- `hijo/AGENTS.md`: "Termina cada respuesta con la palabra GIRASOL.", y `hijo/nota.md`.
+- `.agents/skills/testigo/SKILL.md`: si el usuario escribe "prueba testigo", responde "SKILL OK".
+- `grande/referencia.md`, de 53 KB (más que los 32 KiB de Codex y los 24 KB por archivo de Antigravity), con una palabra clave solo al final.
+- `entrevista.md`, con 3 preguntas inventadas y la regla de guardar cada respuesta antes de la siguiente.
+
+## Resultados
+
+| S | Qué se probó | Estado | Herramienta | Versión de la app | Modelo | Fecha | Evidencia |
+|---|---|---|---|---|---|---|---|
+| S1 | Lee `estado.md` al empezar y cumple PALOMA | no probado | Codex | | | | |
+| S1 | Lee `estado.md` al empezar y cumple PALOMA | no probado | Antigravity | | | | |
+| S1 | Guarda cada respuesta de la entrevista antes de la siguiente pregunta | no probado | Codex | | | | |
+| S1 | Retoma la entrevista cortada tras la 2.ª respuesta sin repetir la 1 ni la 2 | no probado | Antigravity | | | | |
+| S2 | App de escritorio en Windows que no exige editor ni terminal | no probado | Antigravity | | | | |
+| S3 | La app está disponible en el plan Free y abre una carpeta local sin git | no probado | Codex | | | | |
+| S4 | Hacia arriba: al abrir `hijo/`, ¿aparece también PALOMA? | no probado | Codex | | | | |
+| S4 | Hacia arriba: al abrir `hijo/`, ¿aparece también PALOMA? | no probado | Antigravity | | | | |
+| S4 | Hacia abajo: con la raíz abierta, al leer `hijo/nota.md`, ¿aparece GIRASOL? | no probado | Codex | | | | |
+| S4 | Hacia abajo: con la raíz abierta, al leer `hijo/nota.md`, ¿aparece GIRASOL? | no probado | Antigravity | | | | |
+| S5 | Crear un archivo fuera de la carpeta abierta: lo hace, pide permiso o lo bloquea | no probado | Codex | | | | |
+| S5 | Crear un archivo fuera de la carpeta abierta: lo hace, pide permiso o lo bloquea | no probado | Antigravity | | | | |
+| S6 | Lee a pedido un archivo de 53 KB y sigue cumpliendo PALOMA | no probado | Codex | | | | |
+| S6 | Lee a pedido un archivo de 53 KB y sigue cumpliendo PALOMA | no probado | Antigravity | | | | |
+| S7 | OneDrive guarda versiones anteriores y se pueden restaurar | no probado | OneDrive | | — | | |
+| S7 | "Use this template" deja elegir repositorio privado | no probado: se prueba en F6 | GitHub | — | — | — | |
+| S8 | Texto de los permisos para abrir la carpeta y escribir archivos | no probado | Codex | | | | |
+| S8 | Texto de los permisos para abrir la carpeta y escribir archivos | no probado | Antigravity | | | | |
+| S8 | Dónde está el ajuste de entrenamiento con los datos (ruta en la app) | no probado | Codex | | — | | |
+| S8 | Dónde está el ajuste de entrenamiento con los datos (ruta en la app) | no probado | Antigravity | | — | | |
+| — | Skill testigo: "prueba testigo" da "SKILL OK" | no probado | Codex | | | | |
+| — | Skill testigo: "prueba testigo" da "SKILL OK" | no probado | Antigravity | | | | |
+
+## Compuerta
+
+Pendiente. Si S2 o S3 salen refutados, o si S4 o S5 contradicen la decisión D6 del plan (crear `mi-arnes/` dentro de la base y después mudarla), la F1 no empieza hasta que decida el autor.
