@@ -10,7 +10,7 @@ Si un paso falla dos veces, para y pregunta. Marca cada paso en `mi-arnes/estado
 
 1. La primera línea de `entrevista/borrador.md` tiene que decir `Estado: aprobada`. Si no, detente y sigue `guia/entrevista.md`.
 2. Si `mi-arnes/estado.md` ya existe, no lo rehagas: sigue en su primer paso sin marcar.
-3. Si no existe, crea `mi-arnes/` y `mi-arnes/respaldos/`, y copia `plantillas/estado.plantilla.md` como `mi-arnes/estado.md`. Llena `{{FECHA}}`, `{{DONDE_ESTAMOS}}` ("construyendo tu arnés") y `{{QUE_SIGUE}}`. Su lista "Pasos" son los 8 pasos de esta guía.
+3. Si no existe, crea `mi-arnes/` y `mi-arnes/respaldos/`, y copia `plantillas/estado.plantilla.md` como `mi-arnes/estado.md`. Llena los huecos `FECHA`, `DONDE_ESTAMOS` ("construyendo tu arnés") y `QUE_SIGUE`. Su lista "Pasos" son los 8 pasos de esta guía.
 
 ## Paso 2. Clasificar
 
@@ -32,7 +32,7 @@ Ningún dato deducido aparece como confirmado. Si dos respuestas se contradicen,
 
 ## Paso 3. Llenar las plantillas
 
-Copia cada plantilla en `mi-arnes/` y reemplaza **solo** los huecos `{{...}}`. No agregues secciones ni reglas.
+Copia cada plantilla en `mi-arnes/` y reemplaza **solo** los huecos: nombres en mayúsculas entre llaves dobles (aquí se citan sin llaves). No agregues secciones ni reglas.
 
 | Plantilla | Queda como |
 |---|---|
@@ -45,23 +45,23 @@ Copia cada plantilla en `mi-arnes/` y reemplaza **solo** los huecos `{{...}}`. N
 
 | P | Hueco | Archivo y sección |
 |---|---|---|
-| P1 | `{{OFICIO}}`, `{{TAREA}}` (entregable y para quién) | `AGENTS-borrador.md` §1; `{{TAREA}}` también en la línea 3 de `estado.md` |
-| P1 | `{{TIPO_DE_ENTREGA}}` | `terminado.md`, título del bloque |
-| P2 | `{{COMO_LO_HAGO}}` | `AGENTS-borrador.md` §1 |
-| P2 | `{{MIS_ARCHIVOS}}` (formatos, dónde guarda, material de ejemplo) | `AGENTS-borrador.md` §4 |
-| P3 | `{{DELEGO}}`, `{{DECIDO_YO}}`, `{{NUNCA_SIN_PREGUNTAR}}` | `AGENTS-borrador.md` §5 |
-| P4 | `{{LIMITES}}` | `AGENTS-borrador.md` §5 |
-| P5 | `{{MIS_DATOS}}` | `AGENTS-borrador.md` §7 |
-| P6 | `{{PAIS_Y_LEY}}`, `{{INSTITUCION}}`, `{{LIMITES_ETICOS}}` | `AGENTS-borrador.md` §7 |
-| P7 | `{{CRITERIO_1}}` a `{{CRITERIO_5}}` | `terminado.md` |
-| P8 | `{{TONO}}`, `{{ME_CANSA}}` | `AGENTS-borrador.md` §2 |
-| Paso 2 | `{{PENDIENTES}}` | `estado.md`, "Pendientes" ("ninguno" si no hay) |
+| P1 | `OFICIO`, `TAREA` (entregable y para quién) | `AGENTS-borrador.md` §1; `TAREA` también en la línea 3 de `estado.md` |
+| P1 | `TIPO_DE_ENTREGA` | `terminado.md`, título del bloque |
+| P2 | `COMO_LO_HAGO` | `AGENTS-borrador.md` §1 |
+| P2 | `MIS_ARCHIVOS` (formatos, dónde guarda, material de ejemplo) | `AGENTS-borrador.md` §4 |
+| P3 | `DELEGO`, `DECIDO_YO`, `NUNCA_SIN_PREGUNTAR` | `AGENTS-borrador.md` §5 |
+| P4 | `LIMITES` | `AGENTS-borrador.md` §5 |
+| P5 | `MIS_DATOS` | `AGENTS-borrador.md` §7 |
+| P6 | `PAIS_Y_LEY`, `INSTITUCION`, `LIMITES_ETICOS` | `AGENTS-borrador.md` §7 |
+| P7 | `CRITERIO_1` a `CRITERIO_5` | `terminado.md` |
+| P8 | `TONO`, `ME_CANSA` | `AGENTS-borrador.md` §2 |
+| Paso 2 | `PENDIENTES` | `estado.md`, "Pendientes" ("ninguno" si no hay) |
 
 Reglas para llenar:
 
 - Usa las palabras de la persona, resumidas solo si no caben en una línea. No agregues sinónimos.
 - Cada criterio de P7 se escribe como pregunta de sí o no. Si dio 3 o 4, borra las líneas de los huecos que sobran.
-- Si trabaja en una institución y no confirmó qué permite su política, `{{INSTITUCION}}` lleva el freno fijo: "pregunta por la política de uso de IA de tu institución antes de usar datos del trabajo".
+- Si trabaja en una institución y no confirmó qué permite su política, `INSTITUCION` lleva el freno fijo: "pregunta por la política de uso de IA de tu institución antes de usar datos del trabajo".
 - Los valores iniciales de la base (2 intentos, una tarea activa) ya vienen marcados `[PROPUESTO]`.
 
 ## Paso 4. Reglas fijas, tal cual
@@ -75,7 +75,7 @@ Compara tu `AGENTS-borrador.md` con la plantilla, sección por sección: fuera d
 Cada punto pasa o no pasa:
 
 1. Existen `AGENTS-borrador.md`, `estado.md`, `terminado.md`, `COMO-USAR.md`, `entrevista-inicial.md` y la carpeta `respaldos/`.
-2. No queda ningún `{{` en `mi-arnes/`.
+2. No queda ningún hueco (llaves dobles) en `mi-arnes/`.
 3. `AGENTS-borrador.md` mide 8.000 bytes o menos (una letra con tilde o una ñ ocupan 2) y no empieza con una cabecera de metadatos (`---`).
 4. `estado.md` tiene 40 líneas o menos.
 5. `terminado.md` tiene de 3 a 5 preguntas de sí o no, más la fija: "¿Los archivos del arnés se leen bien en el Bloc de notas?".
@@ -102,4 +102,4 @@ Cuando funcione, dile que borre la copia vieja: en la base, clic derecho sobre `
 
 ## Paso 8. Primera tarea real
 
-Ocurre ya en su carpeta propia: la IA lo retoma desde `estado.md`. Pídele una tarea pequeña y real de su trabajo, sin datos personales reales. Hazla con sus reglas, revísala con `terminado.md` y anota en `estado.md` la evidencia de cada punto: dónde se cumple y su "sí". Al terminar, resume los 8 pasos en una línea ("Arnés construido el AAAA-MM-DD") para liberar espacio.
+Ocurre ya en su carpeta propia: la IA lo retoma desde `estado.md`. Pídele una tarea pequeña y real de su trabajo, sin datos personales reales. Hazla con sus reglas, revísala con `terminado.md` y anota en `estado.md` la evidencia de cada punto: dónde se cumple y su "sí".
