@@ -34,7 +34,7 @@ Una receta guarda las instrucciones de un encargo que se repite (señal en la gu
 - Se arma con `plantillas/SKILL.plantilla.md`. `<nombre>` va en minúsculas, con guiones y sin tildes, y es el mismo en la carpeta y en `name`. `description` dice en una o dos frases qué hace y cuándo usarla.
 - Cada paso tiene una salida buena y una mala, como máximo una corrección, y un PARA antes de enviar, borrar o comprometer algo.
 - Antes de crearla, dile que es una carpeta nueva dentro de la suya y espera su "sí".
-- **Nunca crees `.agents/plugins`**: conecta servicios sin aviso. Conectar herramientas sigue la guía 6.
+- **Una receta nunca crea `.agents/plugins`**: esa carpeta conecta servicios sin aviso. Conectar una herramienta es otra pieza, con su propia señal y sus pasos en la guía 6.
 
 ## Lo que no cambia
 
