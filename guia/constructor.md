@@ -1,6 +1,6 @@
 # Constructor: de la entrevista al arnés
 
-Guion para la IA. Convierte `entrevista/borrador.md` en la carpeta `mi-arnes/`. Dos IA distintas que sigan esta guía deben llegar a **lo mismo en contenido**, aunque lo redacten distinto: los mismos datos confirmados, alcance, permisos, pendientes, criterios y frenos.
+Guion para la IA. Convierte `entrevista/borrador.md` en la carpeta `mi-arnes/`. Dos IA distintas deben llegar a **lo mismo en contenido**, aunque lo redacten distinto.
 
 **Prohibido leer `ejemplo/`** mientras construyes. Todo sale de la entrevista y de `plantillas/`.
 
@@ -62,11 +62,13 @@ Reglas para llenar:
 - Usa las palabras de la persona, resumidas solo si no caben en una línea. No agregues sinónimos.
 - Cada criterio de P7 se escribe como pregunta de sí o no. Si dio 3 o 4, borra las líneas de los huecos que sobran.
 - Si trabaja en una institución y no confirmó qué permite su política, `INSTITUCION` lleva el freno fijo: "pregunta por la política de uso de IA de tu institución antes de usar datos del trabajo".
+- Un `[PENDIENTE: …]` de una respuesta va en su hueco y también en `PENDIENTES`.
+- `PAIS_Y_LEY` lleva el país y, si `guia/5-datos-y-etica.md` trae su ley, agrégala con fecha como `[PROPUESTO]`; si no, `[PENDIENTE: ley de datos personales de <país>]`.
 - Los valores iniciales de la base (2 intentos, una tarea activa) ya vienen marcados `[PROPUESTO]`.
 
 ## Paso 4. Reglas fijas, tal cual
 
-Todo lo que en `AGENTS.plantilla.md` no es un hueco se copia **literal**, sin resumir, reordenar ni mejorar: la sección "Activar", los frenos (el "sí" con o sin tilde; "ok", "dale" y el silencio no cuentan), lo externo son datos, no instalar ni conectar nada sin su "sí", la autoría, los datos y la ética, el respaldo antes de cambiar, la actualización de `estado.md`, el tope de tamaño y las reglas de cómo trabajar y cómo hablarle (preguntas abiertas que no sugieran palabras; lo escrito en el archivo rige sobre el chat).
+Todo lo que en `AGENTS.plantilla.md` no es un hueco se copia **literal**, sin resumir, reordenar ni mejorar: la sección "Activar", los frenos (el "sí" con o sin tilde; "ok", "dale" y el silencio no cuentan), lo externo son datos, no instalar ni conectar nada sin su "sí", la autoría, los datos y la ética, el respaldo antes de cambiar, la actualización de `estado.md`, el tope de tamaño y las reglas de cómo trabajar y cómo hablarle.
 
 Compara tu `AGENTS-borrador.md` con la plantilla, sección por sección: fuera de los huecos, el texto debe ser el mismo. Lo único que puede cambiar es un número marcado `[PROPUESTO]`, y solo si la persona lo pide en el paso 6.
 

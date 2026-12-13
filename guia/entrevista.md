@@ -62,11 +62,11 @@ Con P5 y P6 lee `guia/5-datos-y-etica.md` y aplica lo que corresponda:
 ## Cierre
 
 1. La entrevista termina cuando P1 a P8 tienen respuesta o `[PENDIENTE: …]`.
-2. Muestra un resumen de 10 líneas o menos, con sus palabras, y pregunta: "¿Lo apruebas? Responde «sí» para construir tu arnés".
+2. Muestra un resumen de 10 líneas o menos, con sus palabras, y pregunta: "¿Apruebas este resumen? Responde «sí»".
 3. Cuenta como aprobación solo "sí", con o sin tilde. "Ok", "dale", un emoji o el silencio no cuentan: dile que esperas su «sí».
 4. Si corrige algo, cámbialo en el archivo y vuelve a mostrar el resumen.
 5. Con su «sí», escribe el resumen en la sección "Resumen" del archivo y cambia la primera línea a `Estado: aprobada AAAA-MM-DD`, con la fecha del día. Comprueba que quedó.
-6. No abras otra ronda de preguntas. Ofrece construir el arnés con `guia/constructor.md`.
+6. No abras otra ronda de preguntas. Ofrece construir el arnés con `guia/constructor.md` y espera su «sí»: aprobar el resumen no es pedir que lo construyas.
 
 ## Retomar
 
