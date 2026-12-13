@@ -10,7 +10,6 @@ Copió `mi-arnes` a `Documentos`, abrió solo esa carpeta y escribió "Lee AGENT
 
 - La ficha de un taller de encuadernación que pidió un grupo de vecinos. La IA dejó el lugar PENDIENTE: no se sabía si la sala estaba libre los sábados de marzo, y no lo inventó.
 - Con `terminado.md`: la fecha y el lugar, no hasta confirmar la sala; lo demás, sí. Ella confirmó la sala, la IA completó la línea y ella dio su "sí". La evidencia quedó en el paso 8 de `estado.md`.
-- El otro pendiente se cerró ahí: la ficha es para quien pide el taller. Con su "sí", la IA lo anotó en `AGENTS.md`.
 
 ## Semana 3: una receta (`guia/ajustar.md`)
 

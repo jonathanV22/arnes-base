@@ -45,7 +45,7 @@ Copia cada plantilla en `mi-arnes/` y reemplaza **solo** los huecos: nombres en 
 
 | P | Hueco | Archivo y sección |
 |---|---|---|
-| P1 | `OFICIO`, `TAREA` (entregable y para quién) | `AGENTS-borrador.md` §1; `TAREA` también en la línea 3 de `estado.md` |
+| P1 | `OFICIO`, `TAREA` (el entregable) | `AGENTS-borrador.md` §1; `TAREA` también en la línea 3 de `estado.md` |
 | P1 | `TIPO_DE_ENTREGA` | `terminado.md`, título del bloque |
 | P2 | `COMO_LO_HAGO` | `AGENTS-borrador.md` §1 |
 | P2 | `MIS_ARCHIVOS` (formatos, dónde guarda, material de ejemplo) | `AGENTS-borrador.md` §4 |

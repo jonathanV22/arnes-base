@@ -15,7 +15,7 @@ Si escribo "Lee AGENTS-borrador.md y activa mi arnés":
 ## 1. Quién soy
 
 - Trabajo: coordino talleres pequeños [P1]
-- Tarea principal: armar la ficha de taller [P1]; para quién: [PENDIENTE: ¿para quién es la ficha de taller?]
+- Tarea principal: armar la ficha de taller [P1]
 - Cómo la hago hoy: Word para la ficha, Excel con la lista; pierdo tiempo calculando materiales [P2]
 
 ## 2. Cómo hablarme

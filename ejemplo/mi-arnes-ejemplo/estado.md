@@ -1,6 +1,6 @@
 Estado al 2026-12-12: arnés aprobado, todavía dentro de la base
 Sigue: mudar la carpeta a Documentos y activarla (paso 7)
-Tarea principal: armar la ficha de taller [P1]; para quién: [PENDIENTE: ¿para quién es la ficha de taller?]
+Tarea principal: armar la ficha de taller [P1]
 
 ## Pasos
 
@@ -16,7 +16,6 @@ Tarea principal: armar la ficha de taller [P1]; para quién: [PENDIENTE: ¿para 
 ## Pendientes
 
 - ¿La sala está libre los sábados de marzo? [P4]
-- ¿Para quién es la ficha de taller? [P1]
 
 ## Cambios a mis reglas
 
