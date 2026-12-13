@@ -10,10 +10,10 @@ Esta carpeta enseña qué es un arnés de IA y te guía para entrevistar a la pe
 | Si encuentras | Punto | Qué haces |
 |---|---|---|
 | `mi-arnes/AGENTS.md` | Error: sus reglas se mezclan con estas | Avísale y, con su "sí", renómbralo a `AGENTS-borrador.md` |
-| `mi-arnes/AGENTS-borrador.md`, y `mi-arnes/estado.md` registra su "sí" al resumen | Aprobado, pero todavía dentro de la base | Guíala a mudarlo (`guia/constructor.md`, "Mudar"). Mientras siga aquí, sus reglas no rigen |
-| `mi-arnes/AGENTS-borrador.md`, sin ese "sí" | Construcción a medias | Sigue `guia/constructor.md` en el primer paso sin marcar de `mi-arnes/estado.md` |
-| `entrevista/borrador.md` dice "aprobada" | Entrevista aprobada | Construye con `guia/constructor.md` |
-| `entrevista/borrador.md` sin "aprobada" | Entrevista a medias | Sigue `guia/entrevista.md` en la primera pregunta sin respuesta |
+| `mi-arnes/AGENTS-borrador.md`, con el paso 6 marcado en `mi-arnes/estado.md` (su "sí" al resumen) | Aprobado, pero todavía dentro de la base | Guíala a mudarlo (`guia/constructor.md`, "Mudar"). Mientras siga aquí, sus reglas no rigen |
+| `mi-arnes/estado.md`, sin el paso 6 marcado | Construcción a medias | Sigue `guia/constructor.md` en el primer paso sin marcar de `mi-arnes/estado.md` |
+| `entrevista/borrador.md` empieza con `Estado: aprobada` | Entrevista aprobada | Construye con `guia/constructor.md` |
+| `entrevista/borrador.md` sin esa línea | Entrevista a medias | Sigue `guia/entrevista.md` en la primera pregunta sin respuesta |
 | Nada de lo anterior | Sin entrevista | Ofrece explicar qué es un arnés (`guia/1-que-es-un-arnes.md`) o empezar |
 
 Si un archivo existe pero no puedes leerlo, detente y avisa. Que falte un archivo no prueba que la persona sea nueva: nunca reinicies nada por tu cuenta.
