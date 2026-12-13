@@ -110,7 +110,9 @@ arnes-base/
 │   │   ├── AGENTS-ejemplo.md
 │   │   ├── estado.md
 │   │   ├── terminado.md
-│   │   └── COMO-USAR.md
+│   │   ├── COMO-USAR.md
+│   │   ├── entrevista-inicial.md  # Copia exacta de entrevista-ficticia.md (decisión 2 de la F3)
+│   │   └── respaldos/LEEME.md     # Una línea: para qué sirve la carpeta; git no guarda carpetas vacías
 │   └── como-crecio.md           # Semana 3: una receta agregada, por qué señal
 ├── REFERENCIAS-AUTOR.md         # Para quien quiera profundizar (Harness2, OpenViking, Gentleman-Programming, obsidian-skills, ayuda de Obsidian); el LEEME solo lo enlaza y la IA no se los ofrece a la persona
 └── verificado.md                # Resultado de la Fase 0: qué se comprobó, en qué herramienta, versión y fecha
@@ -310,6 +312,7 @@ Lo que lo evita está en el plan: una tarea real y útil en la primera sesión (
   - Ajustes hechos en la F2: "sin mi OK" pasó a "sin mi «sí»" en la §7 y la §9 (D17); P8 queda abierta, sin las opciones entre paréntesis, que se ofrecen solo si la respuesta es vaga (D17); `plantillas/entrevista.plantilla.md` es también el formato de `entrevista/borrador.md`, cuya primera línea es `Estado: en curso` o `Estado: aprobada AAAA-MM-DD`; los 8 pasos del constructor vienen en `estado.plantilla.md`, y el paso 6 marcado es la señal de "resumen aprobado" en el `AGENTS.md` de la base; la sección "Activar" también detecta una carpeta abierta dentro de la base; `guia/ajustar.md` alineada con la guía 6 (una receta nunca crea `.agents/plugins`); fuera de `plantillas/`, los huecos se citan sin llaves.
   - **Para la F3:** el constructor no puede leer `ejemplo/`, así que la lista de palabras marcadoras vive en `guia/constructor.md` (taller, talleres, ficha de taller, participante, participantes, cupo); `ejemplo/NO-COPIAR.md` tiene que usar esa misma lista.
 - [ ] F3. Ejemplo
+  - Decisiones del autor al abrir la F3 (2026-12-12): (1) **entrevista, opción A**: Claude propone la ficha de la persona ficticia, el autor la aprueba con "sí" y responde él en el chat como esa persona, mientras Claude sigue `guia/entrevista.md`; (2) **punto 1 de la validación, opción A**: `mi-arnes-ejemplo/` lleva `entrevista-inicial.md` (copia exacta de `entrevista-ficticia.md`) y `respaldos/LEEME.md`, de una línea, porque git no guarda carpetas vacías; se ajustó la §4. Es lo que ya produce el constructor (pasos 1 y 3), así que la §9 no cambia.
 - [ ] F4. Repetibilidad y cortes
 - [ ] F5. Prueba de uso
 - [ ] F6. Publicación
