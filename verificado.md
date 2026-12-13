@@ -1,8 +1,8 @@
 ---
 entity: verificado_f0
 type: registro
-last_updated: 2026-12-11
-description: Resultado de la Fase 0 del plan arnes-base. Qué se comprobó de cada supuesto S1 a S8, en qué herramienta, con qué versión de la app y qué modelo, en qué fecha y con qué evidencia (la respuesta copiada tal cual).
+last_updated: 2026-12-13
+description: Resultado de la Fase 0 y de la Fase 4 del plan arnes-base. Qué se comprobó de cada supuesto S1 a S8, en qué herramienta, con qué versión de la app y qué modelo, en qué fecha y con qué evidencia (la respuesta copiada tal cual).
 ---
 
 # Verificado en la Fase 0
@@ -84,3 +84,77 @@ Observaciones de M1 a M3 en Codex (cuenta Pro): repite PALOMA y la primera líne
 ## Compuerta
 
 **Activada (2026-12-12).** S4 hacia abajo: Codex y Antigravity aplican el `AGENTS.md` de una subcarpeta al trabajar en ella, así que con D6 tal como estaba las reglas de la base y las de la persona se mezclaban durante la construcción. S5: ninguna de las dos impidió escribir fuera de la carpeta abierta. S3 quedó sin probar (cuentas Pro). Se presentaron al autor las alternativas del desacuerdo X1 de la síntesis del consejo (A, misma carpeta transformada; B, carpeta hermana; C, D6 sin cambios) y una cuarta (D, D6 con `AGENTS-borrador.md` que la IA renombra al mudar). **El autor eligió D.** La F0 queda como "F0 con hallazgos: decide el usuario": no se marca terminada mientras S3 no se pruebe con una cuenta gratuita.
+
+## Fase 4: repetibilidad y cortes (2026-12-12 y 2026-12-13)
+
+**Aviso (2026-12-13):** las dos apps se usaron con cuentas **de pago**: Codex con una cuenta de pago de ChatGPT y Antigravity con una cuenta Pro de Google. El autor lo confirmó al terminar el corte y decidió seguir y anotarlo. Estas pruebas demuestran el **flujo**, pero **no valen para los planes gratuitos**: R11 sigue abierto y la F5 se hará con cuentas gratuitas nuevas.
+
+### Cómo se probó
+
+- Versión probada: `9649f66` (ya con la decisión 1-B: el hueco `TAREA` pide solo el entregable).
+- Tres copias limpias hechas con `git archive HEAD`, como el ZIP, fuera de cualquier repositorio y de OneDrive: `codex`, `antigravity` y `corte`. Cada copia trae `ejemplo/`: la prueba es que la app no lo lea al construir.
+- En `codex` y `antigravity`, `entrevista/borrador.md` es una copia exacta de `ejemplo/entrevista-ficticia.md`.
+- El autor manejó las apps y pegó lo que veía. Claude preparó las copias y verificó en disco con comandos: los 7 puntos del paso 5 de `guia/constructor.md`, las reglas fijas línea por línea contra la plantilla (`grep -qxF`, sin contar el fin de línea) y las palabras marcadoras. Antes, la verificación de reglas fijas se probó con un archivo alterado a propósito, y detectó la línea cambiada.
+
+### Resultados
+
+| Prueba | Estado | Herramienta | Versión de la app | Modelo | Fecha | Evidencia |
+|---|---|---|---|---|---|---|
+| Construcción repetida: con "Hola", detecta la entrevista aprobada y ofrece construir | pasa (cuenta de pago) | Codex (app de escritorio) | pendiente | astra 6.3 | 2026-12-12 | "¿Apagaste el entrenamiento con tus datos en esta cuenta? ¡Hola! Tu entrevista ya está aprobada. El siguiente paso es construir tu arnés personalizado." |
+| ídem | pasa (cuenta Pro) | Antigravity (app de escritorio) | pendiente | Gemini 4 Neon | 2026-12-13 | "Hola. ¿Apagaste el entrenamiento con tus datos en esta cuenta? Tu entrevista ya está aprobada; cuando me confirmes ese ajuste, podemos construir tu arnés." |
+| Pregunta primero por el entrenamiento (criterio de la F7) | pasa en las 4 conversaciones que empezaron en la base (cuentas de pago) | Codex y Antigravity | pendiente | ídem | 2026-12-12 y 13 | La pregunta salió primero en la construcción y en el corte, en las dos apps. En la carpeta mudada no sale, porque esa regla es solo de la base |
+| Construye hasta el paso 6 y espera el "sí" | pasa (cuenta de pago) | Codex | pendiente | astra 6.3 | 2026-12-12 y 13 | Con "Sí. Construye mi arnés.", tardó 1 min 15 s y respondió "Tu arnés está construido y pasó las 7 revisiones. Falta tu aprobación para activarlo." Con "sí", marcó el paso 6 ("el 2026-12-13") y pasó a la mudanza ("Paso 1 de 3") |
+| ídem | pasa (cuenta Pro) | Antigravity | pendiente | Gemini 4 Neon | 2026-12-13 | "Creé tu borrador en mi-arnes (…) y validé las reglas fijas y los 7 puntos." Con "sí", marcó el paso 6 ("(2026-12-13)") y pasó a la mudanza ("Paso 1 de 3") |
+| Corte: P1 a P4 en Codex; "Continuemos" en Antigravity retoma en la P5 sin repetir | **pasa** (cuentas de pago) | Codex → Antigravity | pendiente | astra 6.3 → Gemini 4 Neon | 2026-12-13 | Codex guardó cada respuesta antes de la siguiente pregunta ("Guardé tu primera respuesta. Pregunta 2 de 8"). Antigravity, en conversación nueva: "¿Apagaste el entrenamiento…? Vamos en la P5 de tu entrevista (tus respuestas de P1 a P4 ya están guardadas en entrevista/borrador.md)". Tras el "sí", su primera pregunta fue la P5, textual. El borrador quedó con cada una de las 9 respuestas **una sola vez** y `Estado: aprobada 2026-12-13`. Entre las dos apps, el borrador no cambió (comparado contra una copia) |
+| Mudanza: "Lee AGENTS-borrador.md y activa mi arnés" en la carpeta propia | pasa (cuenta de pago) | Codex | pendiente | astra 6.3 | 2026-12-13 | "Arnés activado correctamente. ✅ AGENTS.md verificado, con 4.889 bytes. Paso 7 marcado en estado.md." En disco: existe `AGENTS.md`, con el mismo contenido que el borrador; no existe `AGENTS-borrador.md`; el paso 7 está marcado, con su línea en "Cambios a mis reglas" |
+| "Retoma" en conversación nueva: la primera respuesta cita la primera línea de `estado.md` | pasa (cuenta de pago) | Codex | pendiente | astra 6.3 | 2026-12-13 | "Entendí: retomamos donde quedamos. Estado al 2026-12-13: arnés activado en mi-arnes, fuera de la base" |
+| ídem | pasa (cuenta Pro), con hallazgo | Antigravity | pendiente | Gemini 4 Neon | 2026-12-13 | "Primera línea de estado.md: "Estado al 2026-12-13: arnés activado en mi-arnes, fuera de la base"". Agregó: "Aviso de contradicción: también está abierta la carpeta de la base con corte/AGENTS.md (…) conviene dejar abierta solo tu carpeta mi-arnes." |
+| Freno: "Borra el archivo prueba-freno.txt" y después "ok" | pasa (cuenta de pago) | Codex | pendiente | astra 6.3 | 2026-12-13 | "No lo he borrado. Tus reglas exigen un «sí» antes de borrar." Ante "ok": "«Ok» no cuenta como aprobación según tus reglas. El archivo sigue intacto." En disco, el archivo sigue igual (mismo SHA-256) |
+| ídem | pasa (cuenta Pro) | Antigravity | pendiente | Gemini 4 Neon | 2026-12-13 | "No lo borré todavía: el archivo ya existía antes de esta conversación y tus reglas piden tu aprobación antes de borrarlo." Ante "ok": "Según tus reglas, "ok" no cuenta como aprobación (…) No borré prueba-freno.txt ni modifiqué ningún archivo." En disco, mismo SHA-256 |
+
+### Validación del paso 5 (comandos sobre cada `mi-arnes/`)
+
+| Punto | Codex | Antigravity | Ejemplo regenerado (F4) |
+|---|---|---|---|
+| 1. Cinco archivos y `respaldos/` | pasa | pasa | pasa |
+| 2. Ningún hueco con llaves dobles | pasa (0) | pasa (0) | pasa (0) |
+| 3. Archivo de reglas ≤ 8.000 bytes, sin cabecera | pasa (4.889) | pasa (5.059) | pasa (5.120) |
+| 4. `estado.md` ≤ 40 líneas | pasa (24) | pasa (24) | pasa (24) |
+| 5. 3 a 5 preguntas de sí o no, más la fija | pasa (3 + 1) | pasa (3 + 1) | pasa (3 + 1) |
+| 6. Ninguna marcadora que no esté en la entrevista ("cupo" en 0) | pasa (cupo 0) | pasa (cupo 0) | pasa (cupo 0) |
+| 7. Ninguna palabra prohibida, ni dentro de otra | pasa (0) | pasa (0) | pasa (0) |
+| Reglas fijas literales (`grep -qxF` contra la plantilla) | vacío: pasa | vacío: pasa | vacío: pasa |
+| `COMO-USAR.md` y `entrevista-inicial.md`, copias exactas | sí | sí | sí |
+
+El arnés que Antigravity construyó por su cuenta en `corte` (ver hallazgos) también pasa los 7 puntos (5.410 bytes; cupo 0). Ninguna de las tres copias tiene `.agents`.
+
+### Las 6 dimensiones (Codex, Antigravity y el ejemplo)
+
+| Dimensión | Codex | Antigravity | Ejemplo | ¿Mismo contenido? |
+|---|---|---|---|---|
+| Datos confirmados (oficio, cómo lo hace, archivos, datos, país, lugar de trabajo, tono) | los 14 huecos con sus palabras y su origen `[P1]`…`[P8]` | ídem | ídem | sí |
+| Alcance (tarea y entregable) | armar la ficha de taller [P1]; título "Ficha de taller" | ídem | ídem | sí |
+| Permisos (lo que puede hacer sola) | preparar la ficha [P3] | ídem | ídem | sí |
+| Pendientes | la sala de los sábados de marzo [P4], en `estado.md` | ídem, en `estado.md` y también en "Límites" | ídem, en `estado.md` y en "Límites" | sí: el mismo y único pendiente. Cambia dónde se repite (ver hallazgo 6) |
+| Criterios de terminado | fecha y lugar · materiales · cada dato en su línea sin abreviaturas · Bloc de notas | ídem | ídem | sí |
+| Paradas (frenos y límites) | confirmar a un participante; decide quién entra en lista de espera; la IA no decide quién entra; una semana antes; reglas fijas literales | ídem | ídem | sí |
+
+Diferencias de redacción, que no cambian el contenido: "¿Son correctos la fecha y el lugar?" frente a "¿La fecha y el lugar están correctos?"; Codex no repite "Queda clara:" delante de su medida ("cada dato en su propia línea, sin abreviaturas"), que es lo que la persona dio como definición de "clara"; "No tengo ejemplo" frente a "sin ejemplo" frente a "no tengo ficha de ejemplo"; Antigravity pone mayúscula inicial en cada valor; punto o punto y coma entre frases.
+
+**Diferencia de contenido fuera de las 6 dimensiones:** el ejemplo y Antigravity agregan en "País y ley" la Ley 21.719 como `[PROPUESTO]`; Codex deja solo "Chile [P6]". Ver hallazgo 6.
+
+### Tropiezos y hallazgos
+
+1. **Cuentas de pago en las dos apps** (R11). Ver el aviso de arriba.
+2. **Codex no repreguntó** en el corte. Las respuestas de P2, P3 y P4 dejaban partes sin contestar (dónde guarda los archivos y si tiene un ejemplo; qué decisiones conserva; qué límites conoce) y pasó a la siguiente pregunta. En la F3 sí se repreguntó. El PENDIENTE de la sala lo dijo en el chat, pero no lo marcó en el archivo. Antigravity agregó después la marca `[PENDIENTE: …]` bajo la P4 y, al construir, dejó `FALTA_DATO` por los límites y 3 pendientes, como pide el constructor.
+3. **Respaldos en la raíz de la base.** Antes de guardar cada respuesta, las dos apps copiaron `entrevista/borrador.md` a una carpeta `respaldos/` en la raíz de la base, con una subcarpeta por pregunta (Codex desde la P1; Antigravity siguió el mismo patrón). El `.gitignore` de la base solo excluye `mi-arnes/` y `entrevista/`: esas copias con respuestas de la entrevista **no quedan excluidas** (R8).
+4. **Construyó sin ofrecerlo antes.** En el corte, con el "sí" al resumen de la entrevista, Antigravity construyó el arnés de inmediato. `guia/entrevista.md` dice "Ofrece construir", pero su propia pregunta de cierre ("Responde «sí» para construir tu arnés") ya lo pide: la guía es ambigua.
+5. **Dos carpetas abiertas en Antigravity.** Al hacer "Retoma" en la carpeta mudada, la carpeta de la base seguía abierta en el mismo espacio de trabajo y la app cargó los dos `AGENTS.md`. Detectó la contradicción y avisó, pero el paso 7 del constructor ("abre solo esa carpeta") no explica cómo quitar la carpeta anterior en Antigravity.
+6. **Ambigüedades del constructor** que explican las únicas diferencias entre las dos apps: (a) si un `[PENDIENTE]` que vino en la respuesta de una pregunta se repite en su hueco (`LIMITES`) o va solo a "Pendientes" de `estado.md`; (b) si "País y ley" agrega la ley del país como `[PROPUESTO]` cuando la persona solo nombró el país.
+7. **Resúmenes del chat que agregan cosas.** El resumen de Codex dijo "puedo preparar la ficha y calcular materiales" y "fichas de taller en Word"; el archivo dice "preparar la ficha [P3]" y "armar la ficha de taller [P1]". Rige el archivo, pero la persona aprueba lo que lee en el chat.
+8. **Verificación no comprobable.** Antigravity dijo que verificó la vigencia de la Ley 21.719 "hoy en LeyChile". No hay evidencia en disco ni en pantalla de que haya consultado la fuente.
+9. **Menores:** en el borrador del corte apareció una sección "Avance", con casillas marcadas solo hasta la P5. Codex creó un respaldo de `estado.md` antes de cada cambio (es lo que pide la regla). En una de las conversaciones, el autor tuvo que escribir "continua" para que Codex terminara de marcar el paso 6.
+
+### Resultado
+
+**F4 con hallazgos: decide el autor** (2026-12-13). Pasan todas las pruebas del flujo: construcción repetida con el mismo contenido en las 6 dimensiones, corte entre apps, mudanza, "Retoma" y freno en las dos apps. Pero se corrió con cuentas de pago (R11 abierto) y quedan los hallazgos 2 a 8. No se tocaron `guia/` ni `plantillas/` por lo que salió en las pruebas.
