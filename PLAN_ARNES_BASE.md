@@ -2,7 +2,7 @@
 entity: plan_arnes_base
 type: plan
 last_updated: 2026-12-12
-description: Plan del repositorio público arnes-base, que explica de forma agnóstica qué es un arnés de IA y guía a cualquier IA para entrevistar a una persona que no programa y construir su propio arnés, con las versiones gratuitas de Codex y Antigravity en Windows. Sale de dos consejos de tres IA (plan y recursos recomendados) y de las decisiones del autor. Estado vivo: F0 con hallazgos y F1 hecha (2026-12-12).
+description: Plan del repositorio público arnes-base, que explica de forma agnóstica qué es un arnés de IA y guía a cualquier IA para entrevistar a una persona que no programa y construir su propio arnés, con las versiones gratuitas de Codex y Antigravity en Windows. Sale de dos consejos de tres IA (plan y recursos recomendados) y de las decisiones del autor. Estado vivo: F0 con hallazgos, F1 hecha y F2 en curso (2026-12-12).
 ---
 
 # Plan — Repositorio `arnes-base`
@@ -27,11 +27,11 @@ description: Plan del repositorio público arnes-base, que explica de forma agn�
 
 > [!decision] Tomadas por el autor (2026-12-11)
 > - **D1. Nombre:** `arnes-base`.
-> - **D2. Entrega:** plantilla pública en GitHub con `main` protegida (regla de rama: cambios solo por pull request, sin push forzado ni borrado). El LEEME recomienda el ZIP; si se usa "Use this template", que el repositorio nuevo sea **privado**. **Licencia** (2026-12-12): CC BY 4.0 en `LICENCIA.md`, mencionada en el LEEME.
+> - **D2. Entrega:** plantilla pública en GitHub con `main` protegida (regla de rama: cambios solo por pull request, sin push forzado ni borrado). El LEEME recomienda el ZIP; si se usa "Use this template", que el repositorio nuevo sea **privado**. **Licencia** (2026-12-12): CC BY 4.0 en `LICENCIA.md`, mencionada en el LEEME. **Crédito** (2026-12-12, F2): el usuario de GitHub del autor, `jonathanV22`, que ya figura en la dirección del repositorio; ningún dato privado (correo, rutas del PC).
 > - **D3. Persona:** Windows; sin git ni terminal. Windows es la **única plataforma probada**, y el LEEME lo dice (2026-12-12).
 > - **D4. Idioma:** español neutro.
 > - **D5. Ejemplo:** uno, ficticio: **coordinación de talleres pequeños**.
-> - **D6. Dónde vive el arnés propio** (ajustada el 2026-12-12 tras la F0; opción D): la IA lo construye dentro de la base (`mi-arnes/`), pero mientras está ahí su archivo de reglas se llama **`AGENTS-borrador.md`**, porque las dos apps aplican el `AGENTS.md` de una subcarpeta al trabajar en ella y mezclarían sus reglas con las de la base (S4 en la F0). Una vez validado, la persona lo mueve a una carpeta propia (por ejemplo `Documentos\mi-arnes`) con 3 pasos guiados, la abre y escribe la frase de `COMO-USAR` "Activa mi arnés": **la IA** renombra `AGENTS-borrador.md` a `AGENTS.md` (no la persona: Windows oculta las extensiones y se puede terminar con `AGENTS.md.md`). Desde entonces abre solo esa carpeta. La base queda limpia y se puede reemplazar por una versión nueva sin tocar lo suyo.
+> - **D6. Dónde vive el arnés propio** (ajustada el 2026-12-12 tras la F0; opción D): la IA lo construye dentro de la base (`mi-arnes/`), pero mientras está ahí su archivo de reglas se llama **`AGENTS-borrador.md`**, porque las dos apps aplican el `AGENTS.md` de una subcarpeta al trabajar en ella y mezclarían sus reglas con las de la base (S4 en la F0). Una vez validado, la persona lo mueve a una carpeta propia (por ejemplo `Documentos\mi-arnes`) con 3 pasos guiados, la abre y escribe la frase de `COMO-USAR` **"Lee AGENTS-borrador.md y activa mi arnés"**, que nombra el archivo porque ninguna app lo lee solo. La primera sección de `AGENTS.plantilla.md` dice qué hacer con esa frase: **la IA** renombra `AGENTS-borrador.md` a `AGENTS.md` solo si la carpeta abierta no es la base (no la persona: Windows oculta las extensiones y se puede terminar con `AGENTS.md.md`) y lo comprueba en una conversación nueva; si el archivo ya se llama `AGENTS.md`, la IA salta esa sección (decisión A del autor, 2026-12-12, en la F2). Desde entonces abre solo esa carpeta. La base queda limpia y se puede reemplazar por una versión nueva sin tocar lo suyo.
 > - **D7. Mecanismo de la base:** **guías que la IA lee por su ruta**, no skills, porque funcionan en cualquier IA. Las skills se enseñan como pieza para crecer.
 > - **D8. Sin bitácora el primer día:** `estado.md` lleva una sección corta, "Cambios a mis reglas" (fecha, qué cambió y por qué).
 > - **D9. Respaldo:** carpeta `respaldos/` con copias fechadas antes de cambiar o borrar un archivo importante, más OneDrive si la persona ya lo usa. Git, solo para crecer.
@@ -236,7 +236,7 @@ Dos IA distintas deben llegar a **lo mismo en contenido**, aunque lo redacten di
 
    Si un punto falla, se corrige; como máximo 2 intentos y después se avisa.
 6. **Mostrar** un resumen del alcance, los límites, la checklist y los pendientes, y esperar el "sí".
-7. **Mudar:** 3 pasos guiados en el Explorador de Windows para llevar `mi-arnes/` a una carpeta propia y abrir solo esa. Ahí la persona escribe "Activa mi arnés" y la IA renombra `AGENTS-borrador.md` a `AGENTS.md` y comprueba, en una conversación nueva, que la primera respuesta siga las reglas de la persona. Mientras `mi-arnes/` siga dentro, el `AGENTS.md` de la base lo avisa.
+7. **Mudar:** 3 pasos guiados en el Explorador de Windows para llevar `mi-arnes/` a una carpeta propia y abrir solo esa. Ahí la persona escribe "Lee AGENTS-borrador.md y activa mi arnés"; siguiendo la primera sección de ese archivo, la IA comprueba que la carpeta abierta no es la base, renombra `AGENTS-borrador.md` a `AGENTS.md` y comprueba, en una conversación nueva, que la primera respuesta siga las reglas de la persona. Mientras `mi-arnes/` siga dentro, el `AGENTS.md` de la base lo avisa.
 8. **Primera tarea real:** una tarea pequeña elegida por la persona, revisada con su checklist. La evidencia de cada punto se anota en `estado.md`.
 
 ## 10. El ejemplo y el lenguaje
@@ -258,7 +258,7 @@ Dos IA distintas deben llegar a **lo mismo en contenido**, aunque lo redacten di
 | **F4. Repetibilidad y cortes** | La entrevista del ejemplo construida en Codex y en Antigravity, cada una sobre una copia limpia | Los dos resultados pasan la validación y tienen los mismos campos, alcance, permisos, pendientes, criterios y paradas. Una entrevista cortada después de P4 en una app retoma en P5 en la otra, sin repetir P1 a P4. Después de mudar `mi-arnes/`, las dos apps siguen sus reglas y leen `estado.md` |
 | **F5. Prueba de uso** (autor) | Desde el ZIP, en un PC con Windows y con cuentas gratuitas nuevas, siguiendo **solo** el LEEME | Llega a P1 en 15 minutos o menos. Completa la entrevista, la construcción, la mudanza y una tarea real con su checklist. Cada tropiezo queda anotado y corregido, y la prueba se repite hasta pasar sin ayuda |
 | **F6. Publicación** | Repositorio público, plantilla activada, regla de rama en `main`, versión v1, regla de revisión de pull requests (D18) | Se ve el botón "Use this template". Un push directo a `main` es rechazado (probado). El ZIP de v1 se descarga sin cuenta. La búsqueda de datos personales en el repositorio da 0, y la de `.agents` también. La regla de revisión (ningún pull request que agregue `.agents/` o instrucciones ocultas) está escrita donde la ve quien propone cambios |
-| **F7. Publicación y difusión** | El enlace a v1 y el ZIP, difundidos para quien quiera usarlos | El `AGENTS.md` de la base pregunta al empezar "¿apagaste el entrenamiento con tus datos en esta cuenta?", y la F5 comprobó que la pregunta aparece (2026-12-12: reemplaza al criterio anterior, que dependía de una persona concreta) |
+| **F7. Difusión** | El enlace a v1 y el ZIP, difundidos para quien quiera usarlos | El `AGENTS.md` de la base pregunta al empezar "¿apagaste el entrenamiento con tus datos en esta cuenta?", y la F5 comprobó que la pregunta aparece (2026-12-12: reemplaza al criterio anterior, que dependía de una persona concreta) |
 
 ## 12. Qué NO incluir
 
@@ -306,8 +306,9 @@ Lo que lo evita está en el plan: una tarea real y útil en la primera sesión (
   - Revisión del autor (2026-12-12): sigue con hallazgos; la prueba con planes gratuitos pasa a la F4 y la F5 (R11). Se aplicaron al plan D2 (licencia), D3, D5, D14, D16, D17, D18, la sección 3 (fuentes legales), las secciones 4, 6, 7, 10, 12 y 13, y los criterios de F1, F6 y F7. Ámbito nuevo «Público» en `INDICE_PLANES.md` del arnés.
 - [x] F1. Guía, LEEME y `AGENTS.md` de la base (2026-12-12): `guia/1` a `guia/6` (534 a 599 palabras), `AGENTS.md` de 5.166 bytes, `LEEME.md`, `LICENCIA.md` y `REFERENCIAS-AUTOR.md`. Pasan todos los criterios (búsquedas en 0, ninguna carpeta `.agents`). Fuentes: Circular 711 y UNESCO verificadas; la etapa del proyecto de ley de IA queda como supuesto al 2026-12-12 (los sitios del Congreso rechazan la descarga automática). Para la F2: la carpeta mudada solo tiene `AGENTS-borrador.md`, que ninguna app lee sola; algo tiene que decirle a la IA qué hacer con "Activa mi arnés".
 - [ ] F2. Entrevista, constructor y plantillas
+  - Decisiones del autor al abrir la F2 (2026-12-12): (1) **activación, opción A**: la frase de `COMO-USAR` nombra el archivo ("Lee AGENTS-borrador.md y activa mi arnés") y la primera sección de `AGENTS.plantilla.md` dice qué hacer; se ajustaron D6, el paso 7 de la §9, la frase del `AGENTS.md` de la base y la de `guia/2` (contradicción resuelta); (2) **F7 se llama "Difusión"** (también en este registro, que decía "Entrega"); (3) **crédito de la licencia**: `jonathanV22`, en D2 y `LICENCIA.md`.
 - [ ] F3. Ejemplo
 - [ ] F4. Repetibilidad y cortes
 - [ ] F5. Prueba de uso
 - [ ] F6. Publicación
-- [ ] F7. Entrega
+- [ ] F7. Difusión

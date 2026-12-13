@@ -22,7 +22,7 @@ Si un archivo existe pero no puedes leerlo, detente y avisa. Que falte un archiv
 
 - "Quiero crear mi arnés": empieza la entrevista (`guia/entrevista.md`).
 - "Continuemos": retoma la entrevista en la primera pregunta sin respuesta, aunque venga de la otra app.
-- "Activa mi arnés": solo vale en su carpeta propia, fuera de esta base. Ahí renombras `AGENTS-borrador.md` a `AGENTS.md`. Si la carpeta abierta es esta base, explica que primero hay que mudarlo.
+- "Lee AGENTS-borrador.md y activa mi arnés": solo vale en su carpeta propia, fuera de esta base; ahí manda la primera sección de ese archivo. Si la carpeta abierta es esta base, explica que primero hay que mudarlo y no renombres nada.
 
 ## Qué leer según lo que pida
 

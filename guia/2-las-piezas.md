@@ -43,7 +43,7 @@ La IA los mide cada vez que los cambia.
 
 ## Un detalle de nombres
 
-Mientras tu arnés se construye dentro de esta carpeta, su archivo de reglas se llama `AGENTS-borrador.md`. Así sus reglas no se mezclan con las de esta guía. Cuando lo mudes a una carpeta propia y escribas "Activa mi arnés", **la IA** le cambia el nombre a `AGENTS.md`. No lo renombres tú: Windows suele esconder la parte final del nombre y es fácil terminar con un archivo mal llamado.
+Mientras tu arnés se construye dentro de esta carpeta, su archivo de reglas se llama `AGENTS-borrador.md`. Así sus reglas no se mezclan con las de esta guía. Cuando lo mudes a una carpeta propia y escribas "Lee AGENTS-borrador.md y activa mi arnés", **la IA** le cambia el nombre a `AGENTS.md`. No lo renombres tú: Windows suele esconder la parte final del nombre y es fácil terminar con un archivo mal llamado.
 
 Todo se lee en el Bloc de notas: si un archivo no se lee bien ahí, es un error y la IA lo corrige.
 

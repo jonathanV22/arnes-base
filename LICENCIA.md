@@ -9,4 +9,6 @@ Puedes copiarla, redistribuirla, adaptarla y construir sobre ella, para cualquie
 
 Si hay diferencias entre este resumen y el texto legal, rige el texto legal.
 
-Forma sugerida de dar crédito: "Basado en arnes-base, licencia CC BY 4.0", con un enlace a la página de origen.
+Autor: jonathanV22 (usuario de GitHub).
+
+Forma sugerida de dar crédito: "Basado en arnes-base, de jonathanV22, licencia CC BY 4.0", con un enlace a la página de origen.
