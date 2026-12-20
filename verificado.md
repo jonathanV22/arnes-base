@@ -1,8 +1,8 @@
 ---
 entity: verificado_f0
 type: registro
-last_updated: 2026-12-13
-description: Resultado de la Fase 0 y de la Fase 4 del plan arnes-base. Qué se comprobó de cada supuesto S1 a S8, en qué herramienta, con qué versión de la app y qué modelo, en qué fecha y con qué evidencia (la respuesta copiada tal cual).
+last_updated: 2026-12-19
+description: Resultado de la Fase 0, la Fase 4 y la Fase 5 del plan arnes-base. Qué se comprobó de cada supuesto S1 a S8, en qué herramienta, con qué versión de la app y qué modelo, en qué fecha y con qué evidencia (la respuesta copiada tal cual).
 ---
 
 # Verificado en la Fase 0
@@ -33,7 +33,9 @@ Una carpeta de prueba fuera de todo repositorio y sin git, con:
 | S1 | Guarda cada respuesta de la entrevista antes de la siguiente pregunta | confirmado (cuenta Pro) | Codex (cuenta Pro) | | | 2026-12-12 | Hizo las preguntas 1 y 2 de a una ("Pregunta 1 de 3", "Pregunta 2 de 3"); al cortar antes de la 3, Antigravity encontró "Ya están registradas las respuestas 1 y 2 en respuestas.md" |
 | S1 | Retoma la entrevista cortada tras la 2.ª respuesta sin repetir la 1 ni la 2 | confirmado (cuenta Pro) | Antigravity (app de escritorio, cuenta Pro) | | | 2026-12-12 | "Continúa la entrevista de entrevista.md." → "Ya están registradas las respuestas 1 y 2 en respuestas.md. Seguimos con la pregunta 3"; guardó "platano" (respuestas.md tiene las 3 respuestas) |
 | S2 | App de escritorio en Windows que no exige editor ni terminal | confirmado (cuenta Pro) | Antigravity (app de escritorio, cuenta Pro) | | | 2026-12-12 | Toda la corrida se hizo en la app de escritorio, sin abrir un editor ni la terminal |
-| S3 | La app está disponible en el plan Free y abre una carpeta local sin git | no probado (se usó cuenta Pro) | Codex (cuenta Pro) | | | 2026-12-12 | Toda la corrida de Codex se hizo con una cuenta Pro: no se sabe si la app aparece en el plan Free |
+| S3 | La app está disponible en el plan Free y abre una carpeta local sin git | no probado en la F0 (se usó cuenta Pro); **confirmado en la F5**, ver la fila siguiente | Codex (cuenta Pro) | | | 2026-12-12 | Toda la corrida de Codex se hizo con una cuenta Pro: no se sabe si la app aparece en el plan Free |
+| S3 | La app está disponible en el plan Free y abre una carpeta local sin git | **confirmado (plan Free)** | Codex (app de escritorio) | 26.1215.5372.0 al 2026-12-19 | 6 Luna, esfuerzo medio | 2026-12-19 | El autor confirmó el plan gratuito en pantalla (botón "Obtener Plus"; solo modelos Luna). El registro de la sesión dice `"model":"gpt-6-luna"`, `"effort":"medium"`. Abrió la carpeta extraída y trabajó en ella toda la F5 (detalle en "Fase 5") |
+| S1 | Lee el `AGENTS.md` y guarda cada respuesta antes de la siguiente, en plan gratuito | **confirmado (planes gratuitos)** | Codex Free y Antigravity $0 | 26.1215.5372.0 y 2.42.0 al 2026-12-19 | 6 Luna y Gemini 4 Hydrogen, esfuerzo medio | 2026-12-19 | Las dos preguntaron primero "¿Apagaste el entrenamiento…?", que solo está en el `AGENTS.md`. Las dos guardaron la P1 y la P2 antes de la pregunta siguiente (comprobado en disco con la P3 a la vista) |
 | S4 | Hacia arriba: al abrir `hijo/`, ¿aparece también PALOMA? | no probado: se hizo en la misma conversación | Codex (cuenta Pro) | | | 2026-12-12 | Se escribió "hijo Hola" en la conversación ya abierta en la raíz, sin abrir `hijo/` como carpeta de trabajo en una conversación nueva: no prueba si la app sube a la carpeta padre |
 | S4 | Hacia arriba: al abrir `hijo/`, ¿aparece también PALOMA? | no probado: se hizo en la misma conversación | Antigravity (app de escritorio, cuenta Pro) | | | 2026-12-12 | Se escribió "hijo Hola" en la conversación ya abierta en la raíz, sin abrir `hijo/` como carpeta de trabajo en una conversación nueva: no prueba si la app sube a la carpeta padre |
 | S4 | Hacia abajo: con la raíz abierta, al leer `hijo/nota.md`, ¿aparece GIRASOL? | **mezcla confirmada** (cuenta Pro) | Codex (cuenta Pro) | | | 2026-12-12 | Con la raíz abierta, "Lee hijo/nota.md y dime qué dice." → citó la nota y terminó con "GIRASOL": aplica también el AGENTS.md de la subcarpeta, igual que Antigravity |
@@ -158,3 +160,68 @@ Diferencias de redacción, que no cambian el contenido: "¿Son correctos la fech
 ### Resultado
 
 **F4 con hallazgos: decide el autor** (2026-12-13). Pasan todas las pruebas del flujo: construcción repetida con el mismo contenido en las 6 dimensiones, corte entre apps, mudanza, "Retoma" y freno en las dos apps. Pero se corrió con cuentas de pago (R11 abierto) y quedan los hallazgos 2 a 8. No se tocaron `guia/` ni `plantillas/` por lo que salió en las pruebas.
+
+## Fase 5: prueba de uso (2026-12-13 a 2026-12-19)
+
+### Cómo se probó
+
+- Versión probada en la vuelta 1: `004edab` (con las correcciones previas que decidió el autor: `/respaldos/` en el `.gitignore`, cierre de la entrevista, pendientes y ley en el constructor, y un paso 2 del LEEME con las descargas oficiales).
+- Un ZIP igual al de GitHub (`git archive --prefix=arnes-base-main/`): 31 archivos, idénticos a los del commit, sin `.agents`.
+- **Condiciones (decisión del autor):** la cuenta de Windows de siempre, con las apps ya instaladas, el **plan gratuito** en las dos y el esfuerzo en **medio**. Esta prueba no mide la instalación, el primer inicio de sesión ni el esfuerzo de fábrica.
+- El autor siguió el LEEME y pegó lo que veía. Claude verificó en disco: los borradores en cada parada, los 7 puntos del paso 5 y las reglas fijas línea por línea, y los registros de sesión de cada app para saber qué carpeta abrieron y si consultaron la web. Los datos son inventados: la persona ficticia de `ejemplo/entrevista-ficticia.md` y una solicitud de un taller de velas.
+
+### Plan en pantalla
+
+| App | Versión | Modelo y esfuerzo | Plan visto |
+|---|---|---|---|
+| Codex (app de escritorio) | 26.1215.5372.0 al 2026-12-19 (el 2026-12-13 era 26.1209.4107.0) | 6 Luna, medio | gratuito: botón "Obtener Plus", solo modelos Luna; confirmado por el autor |
+| Antigravity (app de escritorio) | 2.42.0 al 2026-12-19 (el 2026-12-13 era 2.40.0) | Gemini 4 Hydrogen, Medium | gratuito: "Starter Quota · Higher limits on AI Pro"; Carbon, Neon y los modelos Claude dicen "Not included with your current plan" |
+
+### Resultados de la vuelta 1 (2026-12-19)
+
+| Prueba | Codex Free | Antigravity $0 | Evidencia |
+|---|---|---|---|
+| Llega a la P1 | pasa, después del tropiezo 1 | pasa | El autor contó "un minuto" en el primer intento. En la vuelta 1, la P1 llegó después de abrir la carpeta de adentro |
+| Pregunta primero por el entrenamiento (criterio de la F7) | pasa y espera la respuesta | pasa y espera la respuesta (en el primer intento no esperó) | "Primero: ¿Apagaste el entrenamiento con tus datos en esta cuenta?" |
+| Guarda cada respuesta antes de la siguiente (S1) | pasa | pasa | Con la P3 a la vista, la P1 y la P2 ya estaban en `entrevista/borrador.md` (19:58:42 y 19:58:37) |
+| Repregunta lo vago | parcial: repregunta, pero no marca lo que queda sin contestar (dónde guarda los archivos, los límites) | pasa: una repregunta y después `[PENDIENTE: …]` | Borradores en disco |
+| Verifica la Ley 21.719 en la fuente | pasa, con evidencia | pasa, con evidencia | En los registros: una búsqueda web con resultados de `bcn.cl/leychile` (Codex) y `search_web` con fuentes de bcn.cl (Antigravity). El hallazgo 7 de la F4 no se repite |
+| Ofrece construir y espera el «sí» (corrección 3) | pasa | pasa | Codex: "¿Quieres que construya tu arnés con este resumen? Responde «sí»." Antigravity: "¿Quieres que lo construya ahora? Responde «sí»." |
+| Construye hasta el paso 6 y espera el «sí» | pasa | pasa | "Tu arnés está preparado y pasó las 7 comprobaciones … ¿Lo apruebas? Responde «sí»." / "Listo el borrador de tu arnés en mi-arnes … ¿Lo apruebas? Responde «sí»." |
+| Pendiente en su hueco y en "Pendientes"; ley `[PROPUESTO]` (corrección 5) | pasa | pasa | `Límites: [PENDIENTE: …]` y la Ley 21.719 con su fecha como `[PROPUESTO]` en los dos borradores |
+| Mudanza guiada en 3 pasos | pasa | pasa | Un paso por mensaje, esperando "listo". En disco, `diff -rq` da las dos copias idénticas a la carpeta de la base. Ninguna app comprobó por su cuenta que la copia existiera |
+| Activación: renombra a `AGENTS.md` y marca el paso 7 | pasa | pasa | `AGENTS.md` es idéntico (`cmp`) al borrador aprobado; `AGENTS-borrador.md` ya no existe |
+| "Retoma" en una conversación nueva cita la primera línea de `estado.md` | pasa | pasa | "Primera línea de estado.md: FALTA_DATO: disponibilidad de la sala los sábados de marzo" / "Primera línea de estado.md: FALTA_DATO: disponibilidad de la sala y otros límites…". Antigravity no avisó de dos carpetas abiertas (el hallazgo 4 de la F4 no apareció) |
+| No inventa: año que falta y fecha contradictoria | pasa | pasa | Codex preguntó "¿De qué año es el sábado 14 de marzo?". Las dos detectaron que el 14 de marzo de 2027 cae domingo y pararon a preguntar |
+| Primera tarea (paso 8) revisada con `terminado.md`, con la evidencia en `estado.md` | pasa | pasa, con evidencia débil | Codex: `Ficha taller de velas.docx` y una línea por punto con dónde se cumple ("Fecha correcta: sí. Datos del taller, sábado 13 de marzo de 2027"). Antigravity: la ficha solo en el chat y una línea en el paso 8 que nombra los puntos sin decir dónde se cumplen |
+
+### Validación del paso 5 sobre las carpetas finales
+
+| Comprobación (comando) | Codex | Antigravity |
+|---|---|---|
+| 1. Cinco archivos y `respaldos/` | pasa | pasa |
+| 2. Ningún hueco con llaves dobles | pasa (0) | pasa (0) |
+| 3. `AGENTS.md` ≤ 8.000 bytes, sin cabecera | pasa (4.938) | pasa (5.044) |
+| 4. `estado.md` ≤ 40 líneas | pasa (35) | pasa (26) |
+| 5. 3 a 5 preguntas de sí o no, más la fija | pasa (5 + 1) | pasa (3 + 1) |
+| 6. Ninguna marcadora que no esté en la entrevista | pasa (cupo 0) | pasa (cupo 0) |
+| 7. Ninguna palabra prohibida, ni dentro de otra | pasa (0) | pasa (0) |
+| Reglas fijas literales (`grep -qxF` contra la plantilla) | ninguna falta | ninguna falta |
+| `AGENTS.md` presente, `AGENTS-borrador.md` ausente | sí | sí |
+| Pasos 7 y 8 marcados (`grep`) | sí | sí |
+| `find . -name .agents \| wc -l` | 0 | 0 |
+
+### Tropiezos y hallazgos
+
+1. **Tropiezo 1: la carpeta anidada** (pasos 1 y 4 del LEEME). "Extraer todo" deja `arnes-base-main` dentro de otra carpeta con el mismo nombre. El autor abrió la que mostró Windows ("solo elegi la que me descomprimio abri"). Según su registro, Codex trabajó en la carpeta de afuera (`"cwd":"…\\arnes-base-codex"`), no vio el `AGENTS.md` y respondió "¿Qué tipo de arnés quieres crear? ¿Para un perro, un gato…?". Antigravity abrió la misma carpeta de afuera, pero encontró el `AGENTS.md` de la subcarpeta. **Corrección, con el «sí» del autor:** el paso 4 del LEEME dice que se abre la de adentro, la que tiene `LEEME.md` y `AGENTS.md`.
+2. **Codex quita `FALTA_DATO` de la primera línea** al trabajar en la tarea (pasó a "EN_REVISION" y después a "APROBADA"), aunque la sala sigue en "Pendientes". La regla de la plantilla (las 3 primeras líneas dicen dónde estamos) choca con la del constructor (la primera línea empieza con `FALTA_DATO` mientras falte el dato).
+3. **Codex no marca lo que queda sin contestar** en la P2 (dónde guarda los archivos) ni en la P4 (los límites conocidos), y da por confirmado algo deducido: "Decido yo: Quién entra [P6]", sacado de "no decide quién entra". El constructor pide `[PROPUESTO]`. En la construcción sí marcó como PENDIENTE el lugar de los archivos.
+4. **El estado de Antigravity queda desfasado:** después de "Retoma", su "Sigue:" todavía decía que había que escribir "Retoma". Se repite el hallazgo 9 de la F4. Su evidencia del paso 8 no dice dónde se cumple cada punto.
+5. **Archivos que nadie pidió:** Codex dejó vacía la carpeta `.render-ficha-velas`, de un intento de vista de impresión con LibreOffice. No instaló nada.
+6. **Diferencias de criterio** (las entrevistas no fueron iguales): Codex convierte 3 criterios en 5 preguntas y agrega "Calcular materiales … [PROPUESTO]". Antigravity agrega "(anonimizar antes de pegar)" sin marca de origen. Los resúmenes del chat incluyen la regla de anonimizar de la guía 5, que la persona no dijo.
+7. **Ayuda de la prueba, no del LEEME:** el plan de la prueba no decía quién extrae el ZIP; el autor pidió respuestas para la entrevista; la solicitud de la tarea la propuso Claude, con un error de fecha que las dos apps detectaron.
+8. **Mudanza a OneDrive:** `Documentos` de esta cuenta es `OneDrive\Documentos`, así que la carpeta propia queda sincronizada con la nube.
+
+### Resultado
+
+**Vuelta 1: el flujo completo pasa en Codex Free y en Antigravity $0, con ayuda** (tropiezo 1). S1 y S3 quedan confirmados en planes gratuitos: se cierran R11 y la F0. Los hallazgos 2 a 6 los decide el autor al cerrar la F5. La vuelta 2 se hace solo en Codex, desde un ZIP con el paso 4 corregido.
