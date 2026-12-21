@@ -84,6 +84,8 @@ arnes-base/
 ├── LEEME.md                     # Para la persona, una pantalla: "Extraer todo", abrir la carpeta en Codex o Antigravity, apagar el entrenamiento con tus datos, la frase para empezar, el aviso de .agents\plugins, "probado en Windows", la licencia y la línea final hacia REFERENCIAS-AUTOR.md
 ├── LICENCIA.md                  # CC BY 4.0, con el enlace oficial de Creative Commons
 ├── AGENTS.md                    # Para la IA (≤ 6.000 bytes): averigua en qué punto va la persona, dirige la lectura, pregunta por el entrenamiento y trae las reglas de D17
+├── CONTRIBUTING.md              # Regla de revisión para quien propone cambios (D18, F6)
+├── .github/                     # README.md (portada corta que lleva al LEEME) y PULL_REQUEST_TEMPLATE.md (F6)
 ├── .gitignore                   # Excluye mi-arnes/ y entrevista/ (nada personal llega al repositorio público)
 ├── guia/
 │   ├── 1-que-es-un-arnes.md     # El caballo y las riendas, en una página
