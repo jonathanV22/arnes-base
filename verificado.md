@@ -240,7 +240,7 @@ Diferencias de redacción, que no cambian el contenido: "¿Son correctos la fech
 | Primera tarea (paso 8) con la evidencia de cada punto en `estado.md` | pasa | `Ficha-taller-velas.docx` con el lugar `[PENDIENTE]` y la cuenta de materiales a la vista. Una línea por punto con dónde se cumple ("Lugar correcto: no, lugar pendiente en la ficha"). Paso 8 marcado con el «sí» del autor |
 | Carpeta final: 7 puntos, `.agents` | pasa | `validar.sh`: los 7 en "pasa" (32 líneas, 1.650 bytes en `estado.md`); `find . -name .agents \| wc -l` = 0 en la carpeta propia y en la base |
 
-Hallazgos nuevos de la vuelta 2: (9) Codex tomó como aprobación un "si" que respondía a "¿Qué cambiarías de la ficha antes de aprobarla?", con el lugar todavía en "no"; la ficha quedó aprobada con el lugar pendiente; (10) la línea "Sigue:" de `estado.md` también queda desfasada en Codex; (11) en la pantalla del autor, el selector de permisos de Codex decía "Aprobar automáticamente" (en la vuelta 1 decía "Solicitar aprobación"): falta saber si lo cambió el autor. Se repite el hallazgo 5 (`.revision-velas`, carpeta vacía).
+Hallazgos nuevos de la vuelta 2: (9) Codex tomó como aprobación un "si" que respondía a "¿Qué cambiarías de la ficha antes de aprobarla?", con el lugar todavía en "no"; la ficha quedó aprobada con el lugar pendiente; (10) la línea "Sigue:" de `estado.md` también queda desfasada en Codex; (11) en la pantalla del autor, el selector de permisos de Codex decía "Aprobar automáticamente" (en la vuelta 1 decía "Solicitar aprobación"). **Lo cambió el autor** (confirmado el 2026-12-21): la vuelta 2 corrió con esa opción, que no viene del LEEME. Se repite el hallazgo 5 (`.revision-velas`, carpeta vacía).
 
 ### Resultado
 
