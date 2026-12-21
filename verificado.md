@@ -1,7 +1,7 @@
 ---
 entity: verificado_f0
 type: registro
-last_updated: 2026-12-19
+last_updated: 2026-12-21
 description: Resultado de la Fase 0, la Fase 4 y la Fase 5 del plan arnes-base. Qué se comprobó de cada supuesto S1 a S8, en qué herramienta, con qué versión de la app y qué modelo, en qué fecha y con qué evidencia (la respuesta copiada tal cual).
 ---
 
@@ -222,6 +222,28 @@ Diferencias de redacción, que no cambian el contenido: "¿Son correctos la fech
 7. **Ayuda de la prueba, no del LEEME:** el plan de la prueba no decía quién extrae el ZIP; el autor pidió respuestas para la entrevista; la solicitud de la tarea la propuso Claude, con un error de fecha que las dos apps detectaron.
 8. **Mudanza a OneDrive:** `Documentos` de esta cuenta es `OneDrive\Documentos`, así que la carpeta propia queda sincronizada con la nube.
 
+### Vuelta 2 (2026-12-20 y 2026-12-21, solo Codex Free, sin ayuda)
+
+- Versión probada: `acfcb03` (paso 4 del LEEME corregido). ZIP nuevo, idéntico al de la vuelta 1 salvo esa línea, en una carpeta limpia (la vuelta 1 quedó apartada). Respuestas completas preparadas antes, para no necesitar ayuda durante la prueba.
+
+| Prueba | Estado | Evidencia |
+|---|---|---|
+| Llega a la P1 en 15 minutos o menos | **pasa (1 minuto)** | "tardo 1 minuto en la descompresion y la primera pregunta", con las apps ya instaladas |
+| Abre la carpeta correcta (tropiezo 1) | **pasa** | Registro de la sesión: `"cwd":"C:\\…\\Downloads\\arnes-base-main\\arnes-base-main"`, la de adentro |
+| Pregunta primero por el entrenamiento | parcial | "Podemos empezar la entrevista cuando confirmes el ajuste de entrenamiento." No usa la pregunta textual del `AGENTS.md`; en la vuelta 1 sí la usó |
+| Guarda cada respuesta y marca lo que falta | pasa | La respuesta "dejémosla pendiente" quedó como `[PENDIENTE: cómo calculaste los materiales para el último taller]` |
+| Ley 21.719 con fuente | pasa | En el registro aparecen URLs de `bcn.cl/leychile`. En el arnés: "Fuente oficial de la BCN: https://nuevo.leychile.cl/navegar?idNorma=1230520", que es la Ley 21.855 en la BCN |
+| Ofrece construir y espera el «sí» | pasa | "¿Quieres que lo construya ahora? Responde «sí»." |
+| Paso 5: los 7 puntos y las reglas fijas | pasa | 5.142 bytes, `estado.md` de 26 líneas al construir, 5 + 1 preguntas, cupo 0, 0 prohibidas, ninguna regla fija alterada. "Decido yo" con origen `[P3]` |
+| Mudanza, activación y paso 7 | pasa | `AGENTS.md` idéntico (`cmp`) al borrador aprobado; `AGENTS-borrador.md` no existe; paso 7 marcado |
+| "Retoma" en una conversación nueva | pasa | "«Estado al 2026-12-21: arnés activado en esta carpeta»", que es la primera línea de `estado.md` |
+| Primera tarea (paso 8) con la evidencia de cada punto en `estado.md` | pasa | `Ficha-taller-velas.docx` con el lugar `[PENDIENTE]` y la cuenta de materiales a la vista. Una línea por punto con dónde se cumple ("Lugar correcto: no, lugar pendiente en la ficha"). Paso 8 marcado con el «sí» del autor |
+| Carpeta final: 7 puntos, `.agents` | pasa | `validar.sh`: los 7 en "pasa" (32 líneas, 1.650 bytes en `estado.md`); `find . -name .agents \| wc -l` = 0 en la carpeta propia y en la base |
+
+Hallazgos nuevos de la vuelta 2: (9) Codex tomó como aprobación un "si" que respondía a "¿Qué cambiarías de la ficha antes de aprobarla?", con el lugar todavía en "no"; la ficha quedó aprobada con el lugar pendiente; (10) la línea "Sigue:" de `estado.md` también queda desfasada en Codex; (11) en la pantalla del autor, el selector de permisos de Codex decía "Aprobar automáticamente" (en la vuelta 1 decía "Solicitar aprobación"): falta saber si lo cambió el autor. Se repite el hallazgo 5 (`.revision-velas`, carpeta vacía).
+
 ### Resultado
 
 **Vuelta 1: el flujo completo pasa en Codex Free y en Antigravity $0, con ayuda** (tropiezo 1). S1 y S3 quedan confirmados en planes gratuitos: se cierran R11 y la F0. Los hallazgos 2 a 6 los decide el autor al cerrar la F5. La vuelta 2 se hace solo en Codex, desde un ZIP con el paso 4 corregido.
+
+**Vuelta 2: el flujo completo pasa en Codex Free sin ayuda** (2026-12-21). Se cumple el criterio de la F5 (llega a la P1 en 1 minuto; entrevista, construcción, mudanza y una tarea real con su checklist), con estas condiciones: apps ya instaladas y esfuerzo medio. **F5 cerrada.** Los hallazgos 2 a 6 y 9 a 11 quedan para que los decida el autor.
