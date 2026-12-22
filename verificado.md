@@ -301,6 +301,14 @@ exit=1
 | El ZIP de "Code > Download ZIP" se descarga | pasa | 200; 34 archivos, los mismos de git (`f2325e9`) y con el mismo contenido |
 | `AGENTS.md` pregunta por el entrenamiento | pasa | Línea 7: "¿Apagaste el entrenamiento con tus datos en esta cuenta?". Que aparece al usarlo consta en la "Fase 5": textual en la vuelta 1 y con otras palabras en la vuelta 2 |
 
+### Cambios antes de difundir (2026-12-21)
+
+| Prueba | Estado | Evidencia |
+|---|---|---|
+| Mudanza con la pregunta nueva ("¿Dónde quieres guardar tu arnés?") y activación | **pendiente** | La repite el autor antes de unir el cambio |
+| Riesgos y reglas de MCP con fuente | pasa | Hoja de seguridad MCP de OWASP, leída el 2026-12-21 |
+| Herramientas de `AVANZADO.md` | leídas, **no probadas** | README de cada una en GitHub, el 2026-12-21. No se instaló ninguna |
+
 ### Pauta de observación
 
 La usa el autor, por mensaje, con cada persona. Antes de ayudar, anota en qué paso iba: desde ahí el resultado cuenta como "con ayuda". No se anotan nombres, ocupación, capturas ni el contenido de sus respuestas.

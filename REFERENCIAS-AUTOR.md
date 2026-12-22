@@ -4,6 +4,10 @@ Lecturas para quien quiera entender mejor las ideas detrás de esta guía o mant
 
 Las juzgó un consejo de tres IA el 2026-12-11; lo que dijo cada IA fue tratado como opinión, no como orden.
 
+## Para construir tus propias herramientas
+
+[AVANZADO.md](AVANZADO.md): ciclos, grafos, metodologías para crear software, herramientas de memoria y automatización, y más sobre Obsidian. Dice cuándo sirve cada cosa y cuándo no.
+
 ## Sobre qué es un arnés
 
 **Harness2** (Google Research), https://github.com/google-research/harness2
