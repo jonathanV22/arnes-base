@@ -2,7 +2,7 @@
 entity: verificado_f0
 type: registro
 last_updated: 2026-12-21
-description: Resultado de la Fase 0, la Fase 4 y la Fase 5 del plan arnes-base. Qué se comprobó de cada supuesto S1 a S8, en qué herramienta, con qué versión de la app y qué modelo, en qué fecha y con qué evidencia (la respuesta copiada tal cual).
+description: Resultado de la Fase 0, la Fase 4, la Fase 5 y la Fase 6 del plan arnes-base. Qué se comprobó de cada supuesto S1 a S8, en qué herramienta, con qué versión de la app y qué modelo, en qué fecha y con qué evidencia (la respuesta copiada tal cual).
 ---
 
 # Verificado en la Fase 0
@@ -247,3 +247,45 @@ Hallazgos nuevos de la vuelta 2: (9) Codex tomó como aprobación un "si" que re
 **Vuelta 1: el flujo completo pasa en Codex Free y en Antigravity $0, con ayuda** (tropiezo 1). S1 y S3 quedan confirmados en planes gratuitos: se cierran R11 y la F0. Los hallazgos 2 a 6 los decide el autor al cerrar la F5. La vuelta 2 se hace solo en Codex, desde un ZIP con el paso 4 corregido.
 
 **Vuelta 2: el flujo completo pasa en Codex Free sin ayuda** (2026-12-21). Se cumple el criterio de la F5 (llega a la P1 en 1 minuto; entrevista, construcción, mudanza y una tarea real con su checklist), con estas condiciones: apps ya instaladas y esfuerzo medio. **F5 cerrada.** Los hallazgos 2 a 6 y 9 a 11 quedan para que los decida el autor.
+
+## Fase 6: publicación (2026-12-20 y 2026-12-21)
+
+### Qué se publicó
+
+- Dirección: `https://github.com/jonathanV22/arnes-base`, público, creado el 2026-12-21.
+- Versión: `v1.0.0`, sobre `a3d6adb` (`https://github.com/jonathanV22/arnes-base/releases/tag/v1.0.0`). Respecto de lo que pasó la vuelta 2 de la F5 (`acfcb03`), solo cambian este archivo, el plan, `CONTRIBUTING.md` y la plantilla de pull request.
+- Los hallazgos 2 a 6 y 9 a 11 de la F5 van en las notas de la versión como conocidos (decisión 1 del autor).
+
+### Resultados
+
+| Prueba | Estado | Evidencia |
+|---|---|---|
+| Datos personales en 0, en los archivos y en el historial | pasa | Búsqueda del nombre de la cuenta de Windows y de rutas del PC en `git log -p --all` y en `git grep`: 0. El único correo es el `noreply` de GitHub. `gitleaks`: "48 commits scanned … no leaks found" |
+| Archivos en `.agents` en 0, hoy y en el historial | pasa | `git ls-files` y `git log --all --name-only`: 0 rutas. El nombre sí aparece en el texto del LEEME, `AGENTS.md`, las guías, el ejemplo, el plan y este archivo, para advertir o explicar |
+| Texto oculto en la base (comentarios HTML, caracteres invisibles) | pasa | 0 en los 33 archivos |
+| Topes | pasa | `constructor` 1.200 palabras, `ajustar` 599, `guia/1` a `guia/6` entre 534 y 599, `AGENTS.md` 5.314 bytes. LEEME: 0 palabras prohibidas |
+| Regla de rama en `main` | pasa | Regla "main protegida": solo por pull request, sin push forzado y sin borrado. Por la API: `"bypass_actors":[]`, `"current_user_can_bypass":"never"` |
+| Un push directo a `main` es rechazado | pasa | Salida copiada abajo. `main` siguió en `a3d6adb`. El push forzado y el borrado no se intentaron: consta la regla, no la prueba |
+| Plantilla activada | pasa | API sin cuenta: `"is_template": true` |
+| Se ve el botón "Use this template" | **pasa solo con sesión** | Confirmado en pantalla por el autor: sin sesión se ve la etiqueta "Public template"; con sesión, el botón. Es de GitHub: `actions/javascript-action` y `actions/typescript-action` tampoco lo muestran sin sesión |
+| El ZIP de "Code > Download ZIP" se descarga sin cuenta | pasa | `curl -IL` sin autenticación: 302 y 200, `arnes-base-main.zip`. 33 archivos, los mismos de git y con el mismo contenido |
+| El ZIP de la v1.0.0 se descarga sin cuenta | pasa | 302 y 200, `arnes-base-1.0.0.zip`. 33 archivos, los mismos de git y con el mismo contenido |
+| Regla de revisión (D18) donde la ve quien propone cambios | pasa | `CONTRIBUTING.md` y la casilla "No agrega `.agents/` ni instrucciones ocultas para la IA" en la plantilla de pull request |
+
+```
+remote: error: GH013: Repository rule violations found for refs/heads/main.
+remote: - Changes must be made through a pull request.
+ ! [remote rejected] f8d2c3ea45d619957418feae77ef469353c02f34 -> main (push declined due to repository rule violations)
+exit=1
+```
+
+### Tropiezos y hallazgos
+
+1. **La portada no mostraba el LEEME.** GitHub solo pone en portada un archivo llamado `README`; como no había, mostraba `CONTRIBUTING.md`. **Corrección, elegida por el autor:** `.github/README.md`, corto, que lleva al LEEME. El LEEME y la raíz del ZIP no cambian. Entra después de la v1.0.0, así que esa versión no lo trae.
+2. **El criterio del botón no se podía cumplir como estaba escrito** (verlo sin sesión): se corrigió en la §11 del plan.
+3. **La regla de revisión es texto, no un bloqueo:** nada impide técnicamente unir un pull request con `.agents/`. Depende de que el autor lea cada cambio.
+4. GitHub no reconoce la licencia de `LICENCIA.md` (la API da `"license": null`). La licencia vale igual; solo falta la etiqueta en la portada.
+
+### Resultado
+
+**Los criterios de la F6 se cumplen, con el del botón corregido.** Esta sección y la portada nueva entran por pull request, porque `main` ya está protegida.
