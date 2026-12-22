@@ -2,7 +2,7 @@
 entity: verificado_f0
 type: registro
 last_updated: 2026-12-21
-description: Resultado de la Fase 0, la Fase 4, la Fase 5 y la Fase 6 del plan arnes-base. Qué se comprobó de cada supuesto S1 a S8, en qué herramienta, con qué versión de la app y qué modelo, en qué fecha y con qué evidencia (la respuesta copiada tal cual).
+description: Resultado de la Fase 0, la Fase 4, la Fase 5, la Fase 6 y la Fase 7 del plan arnes-base. Qué se comprobó de cada supuesto S1 a S8, en qué herramienta, con qué versión de la app y qué modelo, en qué fecha y con qué evidencia (la respuesta copiada tal cual).
 ---
 
 # Verificado en la Fase 0
@@ -289,3 +289,28 @@ exit=1
 ### Resultado
 
 **Los criterios de la F6 se cumplen, con el del botón corregido.** Esta sección y la portada nueva entran por pull request, porque `main` ya está protegida.
+
+## Fase 7: difusión (desde el 2026-12-21)
+
+### Comprobado antes de difundir (2026-12-21, sin cuenta)
+
+| Prueba | Estado | Evidencia |
+|---|---|---|
+| El enlace y la portada abren | pasa | `curl` sin autenticación: 200, con la sección "Empieza aquí" en la página |
+| El LEEME abre | pasa | 200 |
+| El ZIP de "Code > Download ZIP" se descarga | pasa | 200; 34 archivos, los mismos de git (`f2325e9`) y con el mismo contenido |
+| `AGENTS.md` pregunta por el entrenamiento | pasa | Línea 7: "¿Apagaste el entrenamiento con tus datos en esta cuenta?". Que aparece al usarlo consta en la "Fase 5": textual en la vuelta 1 y con otras palabras en la vuelta 2 |
+
+### Pauta de observación
+
+La usa el autor, por mensaje, con cada persona. Antes de ayudar, anota en qué paso iba: desde ahí el resultado cuenta como "con ayuda". No se anotan nombres, ocupación, capturas ni el contenido de sus respuestas.
+
+1. ¿Hasta dónde llegaste? ¿Qué fue lo último que viste en pantalla?
+2. ¿En qué paso te trabaste y qué hiciste para seguir?
+3. ¿Cuánto tardaste hasta la primera pregunta de la IA? ¿Y en total?
+4. ¿Qué palabra o instrucción no entendiste?
+5. Una semana después: ¿lo volviste a usar? Si no, ¿por qué?
+
+### Resultados
+
+Sin resultados todavía.

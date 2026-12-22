@@ -2,7 +2,7 @@
 entity: plan_arnes_base
 type: plan
 last_updated: 2026-12-21
-description: Plan del repositorio público arnes-base, que explica de forma agnóstica qué es un arnés de IA y guía a cualquier IA para entrevistar a una persona que no programa y construir su propio arnés, con las versiones gratuitas de Codex y Antigravity en Windows. Sale de dos consejos de tres IA (plan y recursos recomendados) y de las decisiones del autor. Estado vivo (2026-12-21): F0 a F3 hechas, F4 con hallazgos, F5 cerrada (2026-12-21), F6 hecha (2026-12-21).
+description: Plan del repositorio público arnes-base, que explica de forma agnóstica qué es un arnés de IA y guía a cualquier IA para entrevistar a una persona que no programa y construir su propio arnés, con las versiones gratuitas de Codex y Antigravity en Windows. Sale de dos consejos de tres IA (plan y recursos recomendados) y de las decisiones del autor. Estado vivo (2026-12-21): F0 a F3 hechas, F4 con hallazgos, F5 cerrada (2026-12-21), F6 hecha (2026-12-21), F7 en curso (2026-12-21).
 ---
 
 # Plan — Repositorio `arnes-base`
@@ -301,7 +301,7 @@ Lo que lo evita está en el plan: una tarea real y útil en la primera sesión (
 
 ## 15. Preguntas abiertas
 
-1. ¿El autor estará disponible para la persona en sus dos primeras semanas? Define cuánto tiene que resolver el LEEME solo, y si conviene acompañar su primera sesión (R6).
+1. ¿El autor estará disponible para la persona en sus dos primeras semanas? Define cuánto tiene que resolver el LEEME solo, y si conviene acompañar su primera sesión (R6). **Respondida el 2026-12-21 (F7):** disponible por mensaje durante la primera sesión; no se fijó por cuánto tiempo.
 2. Si la Fase 0 refuta S4 o S5, ¿se pasa a la carpeta hermana o a "la misma carpeta, transformada"? (Las dos alternativas a D6 están en la síntesis del consejo.)
 
 ## 16. Registro de ejecución
@@ -328,4 +328,5 @@ Lo que lo evita está en el plan: una tarea real y útil en la primera sesión (
 - [x] F6. Publicación (2026-12-21): repositorio público y plantilla, `main` protegida sin excepciones (push directo rechazado, `GH013`), versión `v1.0.0` sobre `a3d6adb`, los dos ZIP descargados sin cuenta e idénticos a git, y regla de revisión en `CONTRIBUTING.md` y en la plantilla de pull request. Tropiezo corregido: la portada no mostraba el LEEME (`.github/README.md`). Detalle en `verificado.md`, "Fase 6".
   - Decisiones del autor al abrir la F6 (2026-12-20): (1) **hallazgos de la F5, opción A**: la v1 se publica sin tocar `guia/`, `plantillas/` ni `AGENTS.md`; los hallazgos 2 a 6 y 9 a 11 quedan como conocidos, para una v1.1. Corregirlos obligaría a regenerar `ejemplo/` y repetir la prueba de uso. (2) **Archivos del autor, opción A**: `PLAN_ARNES_BASE.md` y `verificado.md` se publican tal cual. (3) **Enlace de la F7, opción A**: se difunde el del repositorio y la persona usa "Code > Download ZIP", que extrae `arnes-base-main` como dice el paso 4 del LEEME; la versión v1 fija qué se publicó. Se ajustó la fila F7 de la §11.
   - Precisiones de la F6: la regla de revisión (D18) va en `CONTRIBUTING.md` y en la plantilla de pull request, para que el LEEME quede igual al que pasó la F5. La regla de rama exige pull request con 0 aprobaciones: GitHub no deja que el autor apruebe el suyo y, sin excepciones, exigir una lo dejaría sin poder unir nada. "`.agents` en 0" se mide sobre rutas de archivo, porque el LEEME, `AGENTS.md` y las guías nombran la carpeta para advertir.
-- [ ] F7. Difusión
+- [ ] F7. Difusión — **en curso** (2026-12-21). Detalle en `verificado.md`, "Fase 7".
+  - Decisiones del autor al abrir la F7 (2026-12-21): (1) **alcance, opción A**: primero dos personas que no programan, y la difusión abierta se decide después de ver cómo les va (R6). (2) **Canal**: mensaje directo del autor a cada una, con el enlace del repositorio. (3) **Acompañamiento**: lo intentan solas, con el autor disponible por el mismo chat; no se les pide cuenta de GitHub. En el repositorio no se anota quiénes son ni a qué se dedican.
