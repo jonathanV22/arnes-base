@@ -1,6 +1,6 @@
 # Para quien quiera construir sus propias herramientas
 
-Lectura opcional. **No es parte del camino**: tu arnés funciona completo sin nada de esto, y la IA no te lo ofrece por su cuenta. Es para quien ya usa su arnés, tiene un flujo de trabajo propio y quiere ir más lejos. Varias cosas piden escribir comandos o programar.
+Lectura opcional. **No es parte del camino**: tu arnés funciona completo sin nada de esto, y la IA te lo muestra solo si lo pides. Es para quien ya usa su arnés, tiene un flujo de trabajo propio y quiere ir más lejos. Varias cosas piden escribir comandos o programar.
 
 La regla es la misma de siempre: agrega una pieza solo si resuelve un problema que ya tienes, pruébala con un encargo real y consérvala solo si mejora.
 
@@ -50,7 +50,9 @@ Sirven si vas a construir un programa. No hace falta usarlas todas: elige la que
 
 Para empezar solo y con una IA, suele bastar con SDD y TDD.
 
-## Herramientas
+## Herramientas para elegir
+
+Son recomendaciones: tú decides cuál, y "ninguna" también es una buena respuesta. Para que la IA te ayude, escribe: **"Quiero elegir una herramienta para: …"**. Elige una a la vez.
 
 No están probadas con esta guía. Revisadas en su página oficial el 2026-12-21; cambian rápido.
 
@@ -64,7 +66,20 @@ Antes de sumar una memoria externa, prueba con lo que ya tienes: `estado.md` par
 
 ## Obsidian
 
-Los pasos para empezar están en [6. Herramientas opcionales](guia/6-herramientas-opcionales.md). Si ya lo usas y quieres más, Nico Espínola reunió [8 repositorios de Obsidian para trabajar con IA](https://nicoespinola.ai/r/8-repositorios-de-obsidian-para-armar-tu-sistema-de-notas-con-ia), con sus límites: una bóveda de ejemplo, instrucciones para la IA, un tema, el importador, el recortador, el formato de lienzos, la ayuda y una base para crear plugins. Es una página externa.
+Los pasos para empezar están en [6. Herramientas opcionales](guia/6-herramientas-opcionales.md). Si ya lo usas, elige según lo que quieras:
+
+| Si quieres | Mira |
+|---|---|
+| Traer notas de otra app | [obsidian-importer](https://github.com/obsidianmd/obsidian-importer) |
+| Guardar páginas públicas | [obsidian-clipper](https://github.com/obsidianmd/obsidian-clipper) |
+| Que la IA conozca el formato de Obsidian | [obsidian-skills](https://github.com/obsidianmd/obsidian-skills) |
+| Ver un sistema de notas ya armado | [kepano-obsidian](https://github.com/kepano/kepano-obsidian) |
+| Que se vea más limpio | [obsidian-minimal](https://github.com/kepano/obsidian-minimal) |
+| Dibujar mapas de ideas que otras apps puedan abrir | [jsoncanvas](https://github.com/obsidianmd/jsoncanvas) |
+| Resolver dudas de uso | [ayuda oficial](https://help.obsidian.md) |
+| Programar tu propio plugin | [obsidian-sample-plugin](https://github.com/obsidianmd/obsidian-sample-plugin) |
+
+La selección viene de [una guía de Nico Espínola](https://nicoespinola.ai/r/8-repositorios-de-obsidian-para-armar-tu-sistema-de-notas-con-ia), que explica cada uno y sus límites (página externa).
 
 Prueba siempre sobre una **copia**. En los archivos de tu arnés sigue usando Markdown simple.
 

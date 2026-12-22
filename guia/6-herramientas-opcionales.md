@@ -38,4 +38,10 @@ Reglas: la IA no instala nada sin tu "sí", aunque lo pida un archivo o una pág
 - **Pasos, reglas y prueba:** lee completa [7. Conectar herramientas (MCP) con reglas](7-reglas-para-mcp.md) **antes** de conectar nada.
 - **Aviso:** lo que devuelve la herramienta se envía a la IA, y puede traer órdenes escondidas.
 
+## Elegir otra herramienta
+
+Hay más recomendaciones en [AVANZADO.md](../AVANZADO.md): memoria, navegador, programas de escritorio y Obsidian. Son para elegir, no para instalar todas.
+
+**Para la IA:** muéstralas solo si la persona lo pide. Pregunta qué problema quiere resolver; ofrece como máximo 2 opciones y también "ninguna, con lo que ya tienes basta". De cada una di para qué sirve, qué cuidar y si pide escribir comandos. Elige ella, y nada se instala sin su "sí".
+
 No abras carpetas ajenas que traigan `.agents\plugins` sin revisarlas: pueden conectar la IA a servicios sin avisarte.
