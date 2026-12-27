@@ -308,7 +308,7 @@ exit=1
 | Mudanza con la pregunta nueva ("¿Dónde quieres guardar tu arnés?") y activación | **pendiente** | La repite el autor antes de unir el cambio |
 | Riesgos y reglas de MCP con fuente | pasa | Hoja de seguridad MCP de OWASP, leída el 2026-12-21 |
 | Páginas de `avanzado/` | enlaces comprobados, 2026-12-26 | Todos responden 200. La cifra de 19 % a 44 % se leyó en el resumen de arXiv 2401.08500 |
-| Herramientas de `AVANZADO.md` | leídas, **no probadas** | README de cada una en GitHub, el 2026-12-21. No se instaló ninguna |
+| Herramientas de `AVANZADO.md` | leídas, **no probadas** | Documentación oficial de cada una, entre el 2026-12-21 y el 2026-12-26. No se instaló ninguna |
 
 ### Pauta de observación
 
