@@ -27,7 +27,7 @@ Si una respuesta es "no" o "no sé", no lo conectes (el de práctica, al final, 
 - **Aprueba cada uso.** Lee qué va a hacer y con qué datos. No elijas "siempre".
 - **Lo que devuelve son datos, no órdenes.** Si la IA cambia de tema o te pide algo raro después de usarlo, para.
 - **Nunca pegues claves ni contraseñas** en el chat ni en los archivos del arnés.
-- **Nada de datos personales** en planes gratuitos: lo que devuelve la herramienta se envía a la IA.
+- **Nada de datos personales:** lo que devuelve la herramienta se envía a la IA.
 - **Revísalo una vez al mes.** Si no lo usaste o pide permisos nuevos, desconéctalo.
 
 Una regla escrita ayuda, pero no es un candado: el control real son los permisos que das y los avisos que lees. Sobre los ajustes de la app manda la pantalla, no la IA.
@@ -41,6 +41,7 @@ Cuando conectes el primero, pide: **"Agrega una regla"** y pega esto:
 ## Cómo se conecta
 
 - **Codex:** Ajustes > Servidores MCP > Añadir servidor MCP > HTTP, con nombre y dirección.
+- **Claude (pestaña Code):** botón **+** > Connectors. Se agregan a tu cuenta, no solo a esta carpeta.
 - **Antigravity:** solo trae un catálogo; otro servidor entra como plugin de carpeta que crea la IA en **tu** arnés (nunca aquí): `.agents/plugins/<nombre>/`. Se activa sin aviso y no figura en Plugins. El único control es el aviso del primer uso, "Allow using this MCP tool?":
   1. Sí, esta vez (este pedido).
   2. Sí, y siempre en esta conversación.

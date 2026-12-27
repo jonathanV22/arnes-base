@@ -4,7 +4,7 @@ Tu arnés empieza con pocas piezas. Cada una resuelve un problema concreto.
 
 | Pieza | Para qué sirve | Qué pasa si falta |
 |---|---|---|
-| `AGENTS.md` | Tus reglas: quién eres, cómo hablarte, qué puede hacer la IA sola y qué no. Las dos apps lo leen solas, sin configurar nada | Cada conversación parte en blanco y gastas uso gratuito repitiendo lo mismo |
+| `AGENTS.md` | Tus reglas: quién eres, cómo hablarte, qué puede hacer la IA sola y qué no. Las apps lo leen solas, sin configurar nada | Cada conversación parte en blanco y gastas uso gratuito repitiendo lo mismo |
 | `estado.md` | Dónde quedamos y qué sigue. La IA lo actualiza después de **cada** paso | Si se corta la conversación o cambias de app, explicas todo otra vez |
 | `terminado.md` | De 3 a 5 preguntas de sí o no para revisar un trabajo antes de usarlo | "Listo" pasa a significar "la IA dice que está bien" |
 | `COMO-USAR.md` | Frases listas para copiar: "Retoma", "Revisa con mi lista", "Guarda el estado y cierro" | A la tercera semana olvidas cómo se usaba y vuelves a empezar de cero |

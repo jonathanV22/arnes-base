@@ -60,6 +60,8 @@ Una pregunta tomada de ODD: **si la conversación se corta ahora, ¿alguien podr
 
 ## Ocho pasos para un programa pequeño
 
+Las frases para pedir cada paso y un ejemplo completo están en [5. Programar con tu arnés](5-programar-con-tu-arnes.md).
+
 Resumen del recorrido SDD de [hello-sdd](https://github.com/mouredev/hello-sdd), de MoureDev (en español):
 
 1. Reglas fijas del proyecto, cortas.

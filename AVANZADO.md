@@ -6,7 +6,7 @@ La regla es la misma de siempre: agrega una pieza solo si resuelve un problema q
 
 ## Ideas para mejorar tu arnés
 
-Cuatro lecturas cortas. Empieza por la que responda a tu problema:
+Seis lecturas cortas. Empieza por la que responda a tu problema:
 
 | Si quieres | Lee |
 |---|---|
@@ -14,12 +14,16 @@ Cuatro lecturas cortas. Empieza por la que responda a tu problema:
 | Que la IA corrija sola hasta cumplir, sin gastar tu cuota | [2. Ciclos y grafos](avanzado/2-ciclos-y-grafos.md) |
 | Pedir mejor lo que necesitas, o crear un programa | [3. Metodologías](avanzado/3-metodologias.md) |
 | Crear tus recetas, un equipo o tu propio MCP | [4. Recetas, equipos y MCP](avanzado/4-recetas-equipos-y-mcp.md) |
+| Programar paso a paso, con frases para copiar y un ejemplo | [5. Programar con tu arnés](avanzado/5-programar-con-tu-arnes.md) |
+| Que Claude, Codex y Antigravity trabajen juntas | [6. Varias IA con herdr](avanzado/6-varias-ia-con-herdr.md) |
 
 ## Herramientas para elegir
 
-Son recomendaciones: tú decides cuál, y "ninguna" también es una buena respuesta. Para que la IA te ayude, escribe: **"Quiero elegir una herramienta para: …"**. Elige una a la vez.
+Son recomendaciones: tú decides cuál, y "ninguna" también es una buena respuesta. Elige una a la vez.
 
-No están probadas con esta guía. Revisadas en su página oficial entre el 2026-12-21 y el 2026-12-26; cambian rápido.
+Para que la IA te ayude, abre **la carpeta de esta guía**, no la de tu arnés, y escribe: **"Quiero elegir una herramienta para: …"**. Tu arnés no trae estas páginas; ahí esa frase no sabría dónde mirar.
+
+No están probadas con esta guía; el autor usa herdr en otros trabajos. Revisadas en su página oficial entre el 2026-12-21 y el 2026-12-26; cambian rápido.
 
 | Herramienta | Para qué | Qué cuidar |
 |---|---|---|
@@ -27,6 +31,7 @@ No están probadas con esta guía. Revisadas en su página oficial entre el 2026
 | [engram](https://github.com/Gentleman-Programming/engram) | Lo mismo que agentmemory, con un solo programa y un archivo en tu PC | En Windows el programa no viene firmado. Busca versiones nuevas en internet por su cuenta y, si tienes una clave de GitHub en el PC, la usa para eso. Tampoco lo uses con datos de otras personas |
 | [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Que la IA maneje programas de escritorio con comandos | Pide Python. Instala piezas hechas por la comunidad: revisa cada una, y no dejes que la IA las busque e instale sola |
 | [agent-browser](https://github.com/vercel-labs/agent-browser) | Que la IA use un navegador | Puede conectarse a un Chrome abierto, con tu correo y tus cuentas. Usa uno aparte y sin sesiones |
+| [herdr](https://herdr.dev) | Tener varias IA abiertas y que una revise a otra | No es un espacio aislado y envía un informe diario de uso que se puede apagar. Los pasos están en [la lectura 6](avanzado/6-varias-ia-con-herdr.md) |
 
 Antes de sumar una memoria externa, prueba con lo que ya tienes: `estado.md` para lo de ahora y `reglas/` para lo que dura. Son archivos que puedes leer y corregir.
 

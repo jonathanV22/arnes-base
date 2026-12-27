@@ -23,7 +23,9 @@ Una buena receta:
 4. **Dice cuándo parar.**
 5. **Se prueba en una conversación nueva**, con un encargo real. Si tienes que explicarle algo que no está escrito, agrégalo.
 
-La base trae el molde: `plantillas/SKILL.plantilla.md`. Si la receta viene de internet, léela completa antes: puede traer órdenes que no pediste.
+6. **Queda anotada en `AGENTS.md`**: "Para …, lee `.agents/skills/<nombre>/SKILL.md`". Con esa línea la encuentran Codex, Antigravity y Claude.
+
+Esta guía trae el molde: `plantillas/SKILL.plantilla.md`. Si la receta viene de internet, léela completa antes: puede traer órdenes que no pediste.
 
 ## Crear un equipo
 

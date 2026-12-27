@@ -100,7 +100,7 @@ Guíala en 3 pasos, uno por mensaje, en el Explorador de Windows:
 
 1. En la carpeta de la base, clic derecho sobre `mi-arnes` > **Copiar**.
 2. Abre el lugar que eligió, fuera de la base, clic derecho en un espacio vacío > **Pegar**.
-3. En Codex o Antigravity, abre **solo** esa carpeta nueva y escribe: **Lee AGENTS-borrador.md y activa mi arnés**.
+3. En Codex, Antigravity o Claude, abre **solo** esa carpeta nueva y escribe: **Lee AGENTS-borrador.md y activa mi arnés**.
 
 Ahí manda la sección "Activar" de su archivo: la IA comprueba que no está en la base, lo renombra a `AGENTS.md` y pide una conversación nueva para comprobar que la primera respuesta cita la primera línea de `estado.md`.
 

@@ -305,10 +305,28 @@ exit=1
 
 | Prueba | Estado | Evidencia |
 |---|---|---|
-| Mudanza con la pregunta nueva ("¿Dónde quieres guardar tu arnés?") y activación | **pendiente** | La repite el autor antes de unir el cambio |
+| Mudanza con la pregunta nueva ("¿Dónde quieres guardar tu arnés?") y activación | **pendiente** | La repite el autor antes de unir el cambio, en Claude, Codex y Antigravity |
 | Riesgos y reglas de MCP con fuente | pasa | Hoja de seguridad MCP de OWASP, leída el 2026-12-21 |
 | Páginas de `avanzado/` | enlaces comprobados, 2026-12-26 | Todos responden 200. La cifra de 19 % a 44 % se leyó en el resumen de arXiv 2401.08500 |
-| Herramientas de `AVANZADO.md` | leídas, **no probadas** | Documentación oficial de cada una, entre el 2026-12-21 y el 2026-12-26. No se instaló ninguna |
+| Herramientas de `AVANZADO.md` | leídas, **no probadas** | Documentación oficial de cada una, entre el 2026-12-21 y el 2026-12-26. No se instaló ninguna para esta guía |
+| Ejemplo de `avanzado/5` | pasa, 2026-12-26 | Extraído de la página y corrido con `python -m unittest`: falla sin `multa.py` y pasa con él |
+| Comandos de `avanzado/6` | en parte, 2026-12-26 | `hc run`, `wait`, `read`, `ls` y `rm` corrieron en Windows con un comando inocuo. La revisión de una IA por otra **no se probó** con esas frases |
+
+### Tercera app: Claude (2026-12-26)
+
+Pruebas por línea de comandos, en Windows, con copias de la rama y datos inventados. Claude Code 2.1.356, cuenta de pago. **No reemplazan la prueba en la app de escritorio**, ni miden los planes gratuitos.
+
+| Prueba | Estado | Evidencia |
+|---|---|---|
+| Claude lee el `AGENTS.md` de la base sin agregar archivos | pasa | A "Hola" respondió: "¿Apagaste el entrenamiento con tus datos en esta cuenta?" y ofreció explicar o empezar. Su documentación lo dice desde la versión 2.1.277, si no hay un `CLAUDE.md` |
+| Activación | pasa al segundo intento | El primero se detuvo porque la prueba no daba permiso para renombrar; Claude avisó y no buscó otra vía. Con permiso: respaldó `estado.md`, renombró y marcó el paso 7 |
+| "Retoma" en una conversación nueva | pasa | Citó la primera línea de `estado.md` |
+| Receta en `.agents/skills/` | pasa | La encontró con y sin la línea en `AGENTS.md`. Su documentación solo promete `.claude/skills/`: por eso la guía pide la línea |
+| Entrevista completa y construcción con Claude | **no probado** | |
+| La misma lectura en Codex (0.169.0, línea de comandos) | en parte | Abrió con la pregunta del entrenamiento; no pudo leer más archivos por un error de su zona aislada en Windows (267) |
+| La misma lectura en Antigravity (línea de comandos) | **no probado** | Sin sesión iniciada. La app se probó en la F5, antes de estos cambios |
+
+Hallazgo corregido: Claude dudó de si leería las reglas, porque `COMO-USAR.md` nombraba solo Codex y Antigravity.
 
 ### Pauta de observación
 

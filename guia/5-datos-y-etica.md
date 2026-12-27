@@ -4,12 +4,13 @@ Esta guía informa; no es asesoría legal. Ante un caso concreto, manda la fuent
 
 ## Antes de empezar: apaga el entrenamiento
 
-En los planes gratuitos, lo que escribes puede usarse para entrenar modelos. Apágalo en **cada** cuenta:
+En las cuentas personales, gratuitas o de pago, lo que escribes puede usarse para entrenar modelos. Apágalo en **cada** una:
 
 - **ChatGPT (vale también para Codex):** Configuración > Controles de datos > "Mejorar el modelo para todos". Ojo: calificar una respuesta con el pulgar puede enviar esa conversación igual. *Fuente: Centro de ayuda de OpenAI, artículos 5722486 y 7730893, consultados el 2026-12-11.*
-- **Antigravity:** sus términos dicen que usa las interacciones para mejorar sus tecnologías y piden no enviar información confidencial; se desactiva en la configuración. Aun así, Google usa los datos para dar el servicio y por seguridad. *Fuente: antigravity.google/terms, consultada el 2026-12-11. El nombre exacto del ajuste aún no se confirmó: guíate por la pantalla.*
+- **Antigravity:** sus términos dicen que usa las interacciones para mejorar sus tecnologías y piden no enviar información confidencial; se desactiva en la configuración. Aun así, Google los usa para dar el servicio y por seguridad. *Fuente: antigravity.google/terms, consultada el 2026-12-11. El nombre exacto del ajuste aún no se confirmó: guíate por la pantalla.*
+- **Claude:** claude.ai/settings/data-privacy-controls. Vale también para Claude Code. *Fuente: code.claude.com, consultada el 2026-12-26.*
 
-Apagarlo es una capa más, no un permiso para pegar cualquier cosa.
+Apagarlo no es permiso para pegar cualquier cosa.
 
 ## Reglas de datos
 
@@ -34,7 +35,7 @@ Apagarlo es una capa más, no un permiso para pegar cualquier cosa.
 | **Proyecto de ley de IA** (boletín 16821-19), "Regula los sistemas de inteligencia artificial" | Ingresó el 2024-05-07. **Supuesto al 2026-12-12:** sigue en el Congreso y no es ley (su etapa no se pudo comprobar en fuente oficial) | Datos abiertos de la Cámara de Diputados, consultados el 2026-12-12 |
 | **Recomendación de la UNESCO sobre la ética de la IA** | Adoptada el 2021-11-23 por 193 Estados; voluntaria. Principios como privacidad, transparencia, responsabilidad y supervisión humana | unesco.org, consultada el 2026-12-12 |
 
-Las leyes cambian (la 21.719 ya se postergó una vez): antes de citar una fecha, la IA la verifica de nuevo.
+Las leyes cambian: antes de citar una fecha, la IA la verifica de nuevo.
 
 ## Si trabajas en otro país
 
