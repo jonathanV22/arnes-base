@@ -370,6 +370,22 @@ Comprobado por línea de comandos el mismo día, con copias y una carpeta `Plant
 
 **Queda anotado, sin corregir:** Codex reemplazó los pasos 1 y 2 de la lista original de `estado.md` por los de la tarea.
 
+### Equipos y git (2026-12-27)
+
+Por línea de comandos, en Windows, con copias y un caso inventado. Claude Code 2.1.356 y Codex 0.169.0 en plan gratuito. **No probado** en las apps ni en Antigravity.
+
+| Prueba | Claude | Codex | Evidencia |
+|---|---|---|---|
+| Entrevista, propone el equipo que calza y espera el "sí" | pasa | pasa | Las cuatro respuestas se dieron juntas: no se midió la entrevista de a una |
+| Crea los cinco archivos, sin huecos | pasa | pasa | Reglas fijas iguales al molde, línea por línea |
+| No se activa dentro de la guía | pasa | no probado | "sigue dentro de la guía" |
+| Se activa fuera | pasa | pasa | `AGENTS.md` presente, borrador ausente |
+| Hace el encargo de ejemplo | pasa | parcial | Claude: tres versiones, vuelta atrás y la clave inventada detenida, comprobado con `git log`. Codex: creó y revisó el material, sin guardar versiones |
+
+Hallazgo corregido: el primer encargo de ejemplo de Codex apuntaba a una carpeta que no existía. El guion pide ahora que el ejemplo cree su propio material.
+
+Guía de git: se corrieron el freno para claves, `restore`, `revert` y `.gitignore` en un repositorio temporal, y se comprobó que los cuatro paquetes existen en `winget`. **No probado:** instalar desde cero, la creación de la cuenta, `gh auth login`, `gh repo create` y el camino de GitHub Desktop.
+
 ### Resultados de las personas
 
 Sin resultados todavía.

@@ -6,7 +6,7 @@ La regla es la misma de siempre: agrega una pieza solo si resuelve un problema q
 
 ## Ideas para mejorar tu arnés
 
-Seis lecturas cortas. Empieza por la que responda a tu problema:
+Nueve lecturas cortas. Empieza por la que responda a tu problema:
 
 | Si quieres | Lee |
 |---|---|
@@ -16,6 +16,9 @@ Seis lecturas cortas. Empieza por la que responda a tu problema:
 | Crear tus recetas, un equipo o tu propio MCP | [4. Recetas, equipos y MCP](avanzado/4-recetas-equipos-y-mcp.md) |
 | Programar paso a paso, con frases para copiar y un ejemplo | [5. Programar con tu arnés](avanzado/5-programar-con-tu-arnes.md) |
 | Que Claude, Codex y Antigravity trabajen juntas | [6. Varias IA con herdr](avanzado/6-varias-ia-con-herdr.md) |
+| Que la IA te arme un equipo según lo que necesitas | [7. Crear equipos](avanzado/7-crear-equipos.md) |
+| Partir de un equipo ya pensado: documentos, git, programación, Docker, seguridad | [8. Equipos para adaptar](avanzado/8-equipos-para-adaptar.md) |
+| Instalar Git, conectarlo a GitHub y no subir nada privado | [9. Git y GitHub en Windows](avanzado/9-git-y-github-en-windows.md) |
 
 ## Herramientas para elegir
 

@@ -31,7 +31,7 @@ Esta guía trae el molde: `plantillas/SKILL.plantilla.md`. Si la receta viene de
 
 Un equipo es **una carpeta aparte, con sus propias reglas y recetas, para un tema**. Por ejemplo, uno para informes y otro para comunicaciones. Que sea una IA o varias da lo mismo: lo que cambia es la carpeta que abres.
 
-Créalo fuera de tu arnés, para que no se mezclen las reglas. Lleva:
+La IA puede entrevistarte y armarlo contigo: [7. Crear equipos](7-crear-equipos.md). Si prefieres hacerlo a mano, créalo fuera de tu arnés, para que no se mezclen las reglas. Lleva:
 
 | Archivo | Qué dice |
 |---|---|

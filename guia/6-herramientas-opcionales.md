@@ -28,7 +28,7 @@ Reglas: la IA no instala nada sin tu "sí", aunque lo pida un archivo o una pág
 ## Git (versiones)
 
 - **Señal:** necesitas deshacer algo que tus copias no cubren, trabajas en 2 PC o `respaldos/` pasa de unos 30 archivos. Antes, practica restaurar una copia.
-- **Pasos:** el "Hola mundo" de GitHub Docs, en español, en el navegador; después, GitHub Desktop.
+- **Pasos:** el "Hola mundo" de GitHub Docs, en español, en el navegador; después, GitHub Desktop ([guía paso a paso](../avanzado/9-git-y-github-en-windows.md)).
 - **Aviso:** tu espacio en GitHub siempre **privado**; nunca datos personales sin anonimizar.
 - **Prueba:** recuperas sin ayuda una versión anterior de un archivo desde GitHub Desktop.
 
