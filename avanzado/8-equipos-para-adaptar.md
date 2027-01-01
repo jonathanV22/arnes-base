@@ -27,7 +27,7 @@ Lectura opcional, parte de [AVANZADO.md](../AVANZADO.md). Son puntos de partida 
 - **Reglas:** un guardado por idea, con mensaje claro. Mostrar la lista de archivos antes de guardar. Todo espacio nuevo es privado.
 - **No hace:** publicar sin tu "sí", borrar historia ya subida, forzar una subida ni saltarse el control de claves.
 - **Terminado:** ¿`git status` está limpio? ¿El control de claves corrió sin hallazgos? ¿Se puede volver a la versión anterior?
-- **Preparar:** los pasos ya están escritos en [preparar-git](equipo/preparar-git.md).
+- **Preparar:** cuenta gratuita en GitHub y el programa GitHub Desktop, unos 30 minutos. Los pasos ya están escritos en [preparar-git](equipo/preparar-git.md).
 - **Primer encargo:** seguir [la guía de Git y GitHub](9-git-y-github-en-windows.md) con una carpeta de práctica.
 
 ## Programación

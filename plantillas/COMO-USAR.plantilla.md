@@ -10,6 +10,7 @@ Abre esta carpeta en Codex, Antigravity o Claude y escribe la frase que necesite
 | cerrar por hoy sin perder nada | Guarda el estado y cierro |
 | cambiar tus reglas | Agrega una regla: … (o: Quita la regla de …) |
 | deshacer un cambio que no sirvió | Vuelve a la versión anterior |
+| crear un equipo para un tema, como git o documentos (opcional) | Quiero crear un equipo |
 
 ## Se acabó la cuota: cómo sigo en otra app
 

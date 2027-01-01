@@ -81,3 +81,5 @@ Nada está terminado porque tú lo digas. Revisa con `terminado.md`, dime dónde
 ## 9. Qué leer según la tarea
 
 Por ahora todo está en este archivo, en `estado.md` y en `terminado.md`. Una regla que vale para un solo tipo de tarea va en `reglas/<tarea>.md`, con una línea aquí.
+
+- **"Quiero crear un equipo":** lee `{{CARPETA_BASE}}\avanzado\7-crear-equipos.md` y síguelo. Mientras tanto sí puedes mostrarme listas para elegir y proponer respuestas: no es una contradicción. Esa carpeta se lee, no se cambia. Si no está ahí, pregúntame dónde la dejé (es la que tiene `LEEME.md` y `guia`) o dime cómo bajarla otra vez: https://github.com/jonathanV22/arnes-base

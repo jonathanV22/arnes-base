@@ -4,7 +4,7 @@
 
 Si escribo "Lee AGENTS-borrador.md y activa el equipo":
 
-1. Si existe `../../guia/constructor.md`, sigo dentro de la guía: no renombres nada y dime que primero hay que mudar el equipo. Si la app no te deja mirar ahí, pregúntame si ya saqué la carpeta de la guía y sigue con mi respuesta.
+1. Si existe `../../guia/constructor.md` o `../../terminado.md`, sigo dentro de la guía o de mi arnés: no renombres nada y dime que primero hay que mudar el equipo. Si la app no te deja mirar ahí, pregúntame si ya lo mudé y sigue con mi respuesta.
 2. Si aquí ya existe un `AGENTS.md`, para y avísame.
 3. Renombra este archivo a `AGENTS.md`, anótalo en `estado.md` y pídeme abrir una conversación nueva aquí mismo y escribir "Ayúdame a prepararlo".
 

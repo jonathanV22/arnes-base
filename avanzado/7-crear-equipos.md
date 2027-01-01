@@ -4,13 +4,15 @@ Lectura opcional, parte de [AVANZADO.md](../AVANZADO.md). Un equipo es **una car
 
 **No necesitas saber del tema.** La IA te pregunta en qué quieres ayuda, te propone un equipo ya pensado y después te guía para dejarlo funcionando: qué instalar, dónde hacer clic y cómo saber si quedó bien.
 
-Abre **la carpeta de esta guía**, no la de tu arnés, en una conversación nueva, y escribe:
+Abre **tu arnés** o la carpeta de esta guía, en una conversación nueva, y escribe:
 
-> Lee avanzado/7-crear-equipos.md y ayúdame a crear un equipo
+> Quiero crear un equipo
+
+¿Tu arnés es anterior a 2027 y no encuentra la guía? Abre la carpeta de la guía y escribe lo mismo ahí.
 
 1. **Eliges** un tema de una lista. Si no sabes, cuentas qué te cuesta.
 2. **Dices "sí"** a la propuesta.
-3. **Copias una carpeta** y la abres en la app.
+3. **Mueves una carpeta** y la abres en la app.
 4. **Escribes "Ayúdame a prepararlo"** y sigues los pasos, de a uno.
 
 ## ¿Son varias IA trabajando a la vez?
@@ -41,15 +43,15 @@ mis-equipos/
 
 # Guion para la IA
 
-La persona puede no saber nada del tema. **Tú propones y ella elige**: no le pidas que diseñe el equipo. Aquí vale sugerir respuestas, aunque otra regla pida no hacerlo. Usa palabras comunes y explica cada término nuevo en una frase. Un paso o una pregunta por mensaje. Escribe solo dentro de esta carpeta y no crees `.agents`.
+La persona puede no saber nada del tema. **Tú propones y ella elige**: no le pidas que diseñe el equipo. Aquí vale sugerir respuestas, aunque otra regla pida no hacerlo. Usa palabras comunes y explica cada término nuevo en una frase. Un paso o una pregunta por mensaje. Escribe solo dentro de la carpeta abierta y no crees `.agents`.
 
 ## 1. Una sola pregunta
 
-Si la carpeta abierta no tiene `guia/constructor.md`, no es la de esta guía: pide abrirla en una conversación nueva y para, aunque puedas leer este archivo.
+**Dos carpetas.** La de la guía es la que contiene `avanzado/`, donde está este archivo: de ahí lees, y las rutas de abajo parten de ella. La carpeta abierta puede ser otra, como su arnés: ahí escribes. Si la app pide permiso para leer la guía, dile que lo acepte. Si no hay forma de leerla, que abra la carpeta de la guía y escriba la misma frase.
 
-**El entrenamiento no frena esto.** Crear un equipo usa solo ejemplos inventados. Pregunta si lo apagó una vez, en el mismo mensaje que la lista. Si no contesta o no sabe, no insistas: sigue, y déjalo como primer paso de `preparar.md`.
+**El entrenamiento no frena esto.** Crear un equipo usa solo ejemplos inventados. No lo preguntes aquí: va como paso 0 de `preparar.md`. Si ya se preguntó y no contestó, no insistas.
 
-Si ya nombró un tema, sáltate la lista. Si no:
+Si en esta conversación ya nombró un tema, sáltate la lista. Si no, muéstrala completa: no elijas por lo que diga su arnés.
 
 > ¿En qué quieres ayuda? Responde con un número, o cuéntame qué te cuesta.
 > 1. Preparar documentos o avisos
@@ -71,17 +73,25 @@ Si es una corrección que se repite, basta una regla en su arnés. Si es un solo
 
 ## 3. Proponer y esperar
 
-En 8 líneas o menos, sin términos técnicos: qué hará por ella, qué **no** hará sin su "sí", qué habrá que instalar y cuánto tendrá que hacer ella. Pregunta: "¿Lo creo? Responde «sí»".
+Escríbelo **en el chat**, no solo en un archivo, y vuelve a mostrarlo si cambia el tema. Con esta forma, sin términos técnicos:
+
+> Te propongo el equipo **<nombre>**, porque <motivo>.
+> - **Hará por ti:** …
+> - **No hará sin tu "sí":** …
+> - **Habrá que instalar:** …
+> - **Te tocará a ti:** … (y cuántos minutos)
+>
+> ¿Lo creo? Responde «sí».
 
 ## 4. Crear
 
-Con su "sí", crea `mis-equipos/<nombre>/`. El nombre va en minúsculas, con guiones y sin tildes.
+Con su "sí", crea `mis-equipos/<nombre>/` en la carpeta abierta. El nombre va en minúsculas, con guiones y sin tildes.
 
 | Archivo | Contenido |
 |---|---|
 | `AGENTS-borrador.md` | Desde `avanzado/equipo/AGENTS.plantilla.md`. Llena los huecos; el resto se copia tal cual |
 | `tarjeta.md` | Desde `avanzado/equipo/tarjeta.plantilla.md` |
-| `preparar.md` | Los pasos para dejarlo funcionando. Git: copia `avanzado/equipo/preparar-git.md` tal cual. Si el entrenamiento quedó sin confirmar, agrega antes el paso 0: dónde se apaga en su app (`guia/5-datos-y-etica.md`). Los demás: con esa misma forma, desde la línea "Preparar" de la lectura 8 |
+| `preparar.md` | Los pasos para dejarlo funcionando. Git: copia `avanzado/equipo/preparar-git.md` tal cual. En todos, agrega antes el paso 0: apagar el entrenamiento con sus datos, y dónde se hace en su app (`guia/5-datos-y-etica.md`). Los demás: con esa misma forma, desde la línea "Preparar" de la lectura 8 |
 | `terminado.md` | De 3 a 6 preguntas de sí o no que se puedan comprobar mirando o ejecutando algo |
 | `estado.md` | Tres líneas: dónde estamos, qué sigue ("preparar el equipo") y el primer encargo |
 | `encargos/ejemplo.md` | Desde `avanzado/equipo/encargo.plantilla.md`, con un caso pequeño e inventado que se pueda hacer completo ahí mismo, con material que el encargo crea en `practica/` |
@@ -94,7 +104,7 @@ Comprueba: existen todos, no quedan huecos con llaves dobles y `AGENTS-borrador.
 
 Tres pasos, **uno por mensaje**, con la ruta completa de cada carpeta. Espera su "listo" y comprueba lo que puedas.
 
-1. Copiar la carpeta `mis-equipos` de esta guía y pegarla en su carpeta de usuario: en el Explorador, escribir `%USERPROFILE%` en la barra de direcciones. Si ya tiene una ahí, copiar solo la del equipo nuevo.
+1. Mover la carpeta `mis-equipos` recién creada, **completa, no la del equipo que está dentro**: clic derecho > Cortar. Después, en el Explorador, escribir `%USERPROFILE%` en la barra de direcciones, Enter, y pegar **ahí**, en un espacio vacío. Tiene que quedar `%USERPROFILE%\mis-equipos\<nombre>`. Si ya tiene una ahí, mover solo la del equipo nuevo, dentro de ella.
 2. Abrir en la app **solo** la carpeta del equipo, `mis-equipos/<nombre>`, y escribir: **Lee AGENTS-borrador.md y activa el equipo**.
 3. En una conversación nueva, ahí mismo: **Ayúdame a prepararlo**.
 

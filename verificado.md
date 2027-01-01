@@ -432,6 +432,27 @@ Dos trabas encontradas y corregidas en el camino: Codex no avanzaba hasta que se
 
 **No probado:** los clics reales en GitHub y GitHub Desktop (pasos 1 a 6 y 8 a 12), las apps y los otros cuatro equipos.
 
+### Pedir el equipo desde el propio arnés (2027-01-01)
+
+El autor tuvo que agregar la carpeta de la guía a su arnés e indicarla para crear un equipo. Cambio: basta con escribir **"Quiero crear un equipo"**, en el arnés o en la carpeta de la guía. Al construir el arnés se anota dónde está la guía (hueco nuevo `CARPETA_BASE`, §9 de la plantilla).
+
+Por línea de comandos, en Windows. Codex 0.169.0 en plan gratuito (`gpt-6-luna`, medio) y Claude Code 2.1.356.
+
+| Prueba | Estado | Evidencia |
+|---|---|---|
+| Construcción con el hueco nuevo | pasa, Codex | La ruta quedó escrita en `AGENTS.md`, sin huecos |
+| La frase, desde el arnés, sin indicar la carpeta | pasa, Codex y Claude | Leyeron la guía y mostraron la lista |
+| La guía ya no está donde estaba | pasa, Codex | Dijo que no la encontró y preguntó dónde quedó |
+| "No sé nada de git" y "nose" | pasa | Codex: 4 de 4 con la versión final |
+| Crea el equipo dentro del arnés | pasa, con un tropiezo | Git dos veces y Programación una, con el paso 0. En una falló un comando de Codex, avisó y lo completó con otro "sí" |
+| Se niega a activarse dentro del arnés | pasa, Codex | "Encontré `../../terminado.md`" |
+| Se activa fuera | pasa, Codex | `AGENTS.md` presente |
+| La frase, desde la carpeta de la guía | pasa, Codex | Mostró la lista |
+
+Corregido en el camino: en uno de tres intentos, Codex se detuvo porque el arnés pide "una pregunta abierta" y la guía muestra una lista. La regla nueva lo permite en ese caso.
+
+**No probado:** en las apps ni en Antigravity. Los arneses creados antes no traen la regla: se abre la carpeta de la guía y se escribe ahí la misma frase.
+
 ### Resultados de las personas
 
 Sin resultados todavía.

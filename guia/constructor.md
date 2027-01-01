@@ -55,6 +55,7 @@ Copia cada plantilla en `mi-arnes/` y reemplaza **solo** los huecos: nombres en 
 | P6 | `PAIS_Y_LEY`, `INSTITUCION`, `LIMITES_ETICOS` | `AGENTS-borrador.md` §7 |
 | P7 | `CRITERIO_1` a `CRITERIO_5` | `terminado.md` |
 | P8 | `TONO`, `ME_CANSA` | `AGENTS-borrador.md` §2 |
+| Paso 1 | `CARPETA_BASE` (ruta completa de esta base) | `AGENTS-borrador.md` §9 |
 | Paso 2 | `PENDIENTES` | `estado.md`, "Pendientes" ("ninguno" si no hay) |
 
 Reglas para llenar:
