@@ -2,7 +2,7 @@
 
 Lectura opcional, parte de [AVANZADO.md](../AVANZADO.md). Un equipo es **una carpeta con reglas propias para un tema**: git, programación, documentos. Aquí la IA te entrevista y te arma el que te sirve.
 
-Abre **la carpeta de esta guía**, no la de tu arnés, y escribe:
+Abre **la carpeta de esta guía**, no la de tu arnés, en una conversación nueva. ¿No sabes qué responder? Basta con nombrar el tema, por ejemplo "git", y la IA te propone un equipo ya pensado. Escribe:
 
 > Lee avanzado/7-crear-equipos.md y ayúdame a crear un equipo
 
@@ -38,10 +38,18 @@ Escribe solo dentro de esta carpeta. No crees `.agents`. Una pregunta por mensaj
 
 ## 1. Preguntar
 
+Primero mira qué carpeta está abierta. Si no tiene `guia/constructor.md`, no es la de esta guía: pide abrirla en una conversación nueva y para. No sigas desde otra carpeta, aunque puedas leer este archivo.
+
 1. ¿Qué encargos se te repiten sobre un mismo tema? Cuéntame dos o tres recientes.
 2. ¿Qué debería entregarte, y cómo sabes que está bien hecho?
 3. ¿Qué no debe hacer nunca sin tu "sí"?
 4. ¿Con qué archivos y programas trabaja? ¿Hay claves o datos de personas?
+
+**Si dice "no sé", pide ayuda o nombra solo un tema, no repitas la pregunta.** Aquí sí puedes proponer, aunque otra regla pida no sugerir respuestas:
+
+- Elige en [los equipos ya pensados](8-equipos-para-adaptar.md) el que más se acerca y pasa al punto 3. Lo que no contestó sale de ahí, marcado `[PROPUESTO]`.
+- Si ninguno se acerca, ofrece dos ejemplos concretos y que elija.
+- Si no conoce el tema, agrega esta regla al equipo: "Explica cada paso con palabras comunes, de a uno, y espera a que te diga cómo le fue".
 
 ## 2. Decidir si hace falta
 
