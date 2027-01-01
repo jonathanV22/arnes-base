@@ -2,12 +2,12 @@
 
 Casi todo tiene arreglo, porque tu arnés guarda el avance en archivos, no en la conversación.
 
-## Se acabó el uso gratuito
+## Se acabó el uso
 
-Los planes gratuitos tienen un límite de uso que las apps no informan en cifras. Cuando se acaba:
+Todos los planes tienen un límite. Cuando se acaba:
 
 1. Si puedes, escribe **"Guarda el estado y cierro"** antes de que se corte.
-2. Abre la **misma carpeta** en la otra app (Codex o Antigravity).
+2. Abre la **misma carpeta** en otra app (Codex, Antigravity o Claude).
 3. Escribe **"Retoma"**. La IA lee `estado.md` y sigue desde el primer paso sin terminar.
 
 Si no alcanzaste a guardar, se pierde a lo más el último paso: la IA anota cada uno al terminarlo.
@@ -19,7 +19,7 @@ Igual que arriba: misma carpeta, otra app, "Retoma".
 ## La IA "no hace caso"
 
 1. **Abre una conversación nueva.** En conversaciones muy largas la IA empieza a olvidar lo del principio.
-2. Escribe: **"Lee AGENTS.md y estado.md, y dime la primera línea de estado.md"**. Si la dice bien, está leyendo tus reglas.
+2. Escribe: **"Lee AGENTS.md y estado.md, y dime la primera línea de estado.md"**. Si la dice bien, está leyendo tus reglas. En Claude, actualiza también la app: las versiones antiguas no leen `AGENTS.md`.
 3. Si sigue sin hacer caso, pide: **"Mide el tamaño de AGENTS.md"**. Si pasa de 8.000 bytes, puede que la app no lea una parte: muda reglas a archivos aparte (ver [3. Cómo crece](3-como-crece.md)).
 4. Si una regla falla una y otra vez, escríbela más corta y concreta: "Pregúntame antes de borrar cualquier archivo" funciona mejor que "ten cuidado".
 
@@ -31,7 +31,7 @@ Ojo: la IA puede describir mal su propia app (en las pruebas de esta guía, una 
 
 ## La IA escribió donde no debía
 
-En las pruebas, ninguna de las dos apps impidió que la IA creara archivos fuera de la carpeta abierta. Tu arnés lo prohíbe por escrito, pero una regla escrita puede fallar. Si pasa:
+En las pruebas, ni Codex ni Antigravity impidieron que la IA creara archivos fuera de la carpeta abierta. Tu arnés lo prohíbe por escrito, pero una regla escrita puede fallar. Si pasa:
 
 1. Pídele que te diga **exactamente** qué archivos creó o cambió, y dónde.
 2. Revisa esa carpeta en el Explorador de Windows.

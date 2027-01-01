@@ -92,15 +92,19 @@ Muestra un resumen de 10 líneas o menos: alcance (tarea y entregable), lo que l
 
 ## Paso 7. Mudar y activar
 
-Mientras `mi-arnes/` esté dentro de la base, sus reglas no rigen. Guíala en 3 pasos, uno por mensaje, en el Explorador de Windows:
+Mientras `mi-arnes/` esté dentro de la base, sus reglas no rigen.
+
+**El lugar lo elige la persona.** Pregunta: "¿Dónde quieres guardar tu arnés?". Si no sabe, propone su carpeta de usuario: se abre escribiendo `%USERPROFILE%` en la barra de direcciones del Explorador. Explícale que `Documentos` y `Escritorio` pueden copiarse solos a la nube (la ruta dice `OneDrive`), y que fuera de la nube no hay copia si el PC falla. Anota el lugar elegido en "Cambios a mis reglas" de `mi-arnes/estado.md` antes de copiar.
+
+Guíala en 3 pasos, uno por mensaje, en el Explorador de Windows:
 
 1. En la carpeta de la base, clic derecho sobre `mi-arnes` > **Copiar**.
-2. Abre `Documentos` (u otra carpeta suya fuera de la base), clic derecho en un espacio vacío > **Pegar**.
-3. En Codex o Antigravity, abre **solo** esa carpeta nueva y escribe: **Lee AGENTS-borrador.md y activa mi arnés**.
+2. Abre el lugar que eligió, fuera de la base, clic derecho en un espacio vacío > **Pegar**.
+3. En Codex, Antigravity o Claude, abre **solo** esa carpeta nueva y escribe: **Lee AGENTS-borrador.md y activa mi arnés**.
 
 Ahí manda la sección "Activar" de su archivo: la IA comprueba que no está en la base, lo renombra a `AGENTS.md` y pide una conversación nueva para comprobar que la primera respuesta cita la primera línea de `estado.md`.
 
-Cuando funcione, dile que borre la copia vieja: en la base, clic derecho sobre `mi-arnes` > **Eliminar**. Desde entonces abre solo su carpeta. Si un día baja una versión nueva de la base, su carpeta no se toca.
+Cuando funcione, dile que borre la copia vieja: en la base, clic derecho sobre `mi-arnes` > **Eliminar**. Desde entonces abre solo su carpeta. Si después la cambia de lugar, que la abra ahí y escriba: **Moví mi arnés a esta carpeta, anótalo**. Si un día baja una versión nueva de la base, su carpeta no se toca.
 
 ## Paso 8. Primera tarea real
 

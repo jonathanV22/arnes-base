@@ -28,23 +28,20 @@ Reglas: la IA no instala nada sin tu "sí", aunque lo pida un archivo o una pág
 ## Git (versiones)
 
 - **Señal:** necesitas deshacer algo que tus copias no cubren, trabajas en 2 PC o `respaldos/` pasa de unos 30 archivos. Antes, practica restaurar una copia.
-- **Pasos:** el "Hola mundo" de GitHub Docs, en español, en el navegador; después, GitHub Desktop.
+- **Pasos:** el "Hola mundo" de GitHub Docs, en español, en el navegador; después, GitHub Desktop ([guía paso a paso](../avanzado/9-git-y-github-en-windows.md)).
 - **Aviso:** tu espacio en GitHub siempre **privado**; nunca datos personales sin anonimizar.
 - **Prueba:** recuperas sin ayuda una versión anterior de un archivo desde GitHub Desktop.
 
 ## Servidor MCP (conectar herramientas)
 
 - **Señal:** una tarea concreta y repetida que la IA no puede hacer sin otro sistema; con datos del trabajo, autorización de tu institución.
-- **Codex:** Ajustes > Servidores MCP > Añadir servidor MCP > HTTP, con nombre y dirección.
-- **Antigravity:** solo trae un catálogo; otro servidor entra como plugin de carpeta que crea la IA en **tu** arnés (nunca aquí): `.agents/plugins/<nombre>/`. Se activa sin aviso y no figura en Plugins. El único control es el aviso del primer uso, "Allow using this MCP tool?":
-  1. Sí, esta vez (este pedido).
-  2. Sí, y siempre en esta conversación.
-  3. Sí, y siempre.
-  4. No, y le dices qué hacer.
+- **Pasos, reglas y prueba:** lee completa [7. Conectar herramientas (MCP) con reglas](7-reglas-para-mcp.md) **antes** de conectar nada.
+- **Aviso:** lo que devuelve la herramienta se envía a la IA, y puede traer órdenes escondidas.
 
-  Elige la 1 o la 2; nunca la 3 con un servidor desconocido.
-- **Para practicar:** la documentación de Esri para desarrolladores, `https://developers-mcp.arcgis.com/mcp`: pública, sin cuenta, solo lectura.
-- **Aviso:** lo que devuelve la herramienta se envía a la IA; en planes gratuitos, ningún dato personal. Una regla escrita no es un permiso técnico. Sobre los ajustes manda la pantalla, no la IA.
-- **Prueba:** la IA responde con datos de la herramienta y dice de cuál. Para desconectarla en Antigravity: borra la carpeta, reinicia y comprueba que no aparece.
+## Elegir otra herramienta
+
+Hay más recomendaciones en [AVANZADO.md](../AVANZADO.md): memoria, navegador, programas de escritorio y Obsidian. Son para elegir, no para instalar todas.
+
+**Para la IA:** muéstralas solo si la persona lo pide. Pregunta qué problema quiere resolver; ofrece como máximo 2 opciones y también "ninguna, con lo que ya tienes basta". De cada una di para qué sirve, qué cuidar y si pide escribir comandos. Elige ella, y nada se instala sin su "sí".
 
 No abras carpetas ajenas que traigan `.agents\plugins` sin revisarlas: pueden conectar la IA a servicios sin avisarte.

@@ -6,7 +6,7 @@ Marcas: [P3] = lo dije en la pregunta 3 de mi entrevista; [PROPUESTO] = valor in
 
 Si escribo "Lee AGENTS-borrador.md y activa mi arnés":
 
-1. Si en esta carpeta, o en la que la contiene, están `guia/` o `plantillas/`, sigo dentro de la base: no renombres nada y dime que primero hay que mudar mi carpeta.
+1. Si en esta carpeta, o en la que la contiene, está `guia/constructor.md`, sigo dentro de la base: no renombres nada y dime que primero hay que mudar mi carpeta.
 2. Si aquí ya existe un `AGENTS.md`, para y avísame.
 3. Renombra este archivo a `AGENTS.md` y comprueba que el nombre quedó exacto.
 4. Marca el paso 7 de `estado.md` y anótalo en "Cambios a mis reglas".
@@ -39,7 +39,7 @@ Si escribo "Lee AGENTS-borrador.md y activa mi arnés":
 - Antes de una tarea de más de 3 pasos, anótalos con casillas en `estado.md` y marca cada uno solo cuando su resultado existe en disco.
 - Lo escrito en los archivos rige sobre lo dicho en el chat.
 - Si un archivo existe y no lo creaste en esta conversación, avísame antes de cambiarlo.
-- No crees archivos que no pedí.
+- Guarda el resultado de cada encargo en un archivo de esta carpeta, no solo en el chat. Aparte de eso, no crees archivos que no pedí.
 - Escribe solo dentro de esta carpeta.
 
 ## 5. Frenos

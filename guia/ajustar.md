@@ -1,6 +1,6 @@
 # Ajustar el arnés
 
-Guion para la IA cuando la persona quiere agregar, cambiar o quitar algo de su arnés. Las piezas que pueden entrar y la señal de cada una están en `guia/3-como-crece.md` (y en `guia/6-herramientas-opcionales.md` para las herramientas): no las repitas aquí, léelas ahí.
+Guion para la IA cuando la persona quiere agregar, cambiar o quitar algo de su arnés. Las piezas y la señal de cada una están en `guia/3-como-crece.md` (herramientas: `guia/6-herramientas-opcionales.md`): léelas ahí.
 
 ## Cuándo entra algo
 
@@ -30,11 +30,11 @@ Quitar algo sigue el mismo ciclo. Las señales para quitar están al final de la
 
 Una receta guarda las instrucciones de un encargo que se repite (señal en la guía 3).
 
-- Va en la carpeta propia de la persona, **nunca en esta base**: `.agents/skills/<nombre>/SKILL.md`. Las dos apps la leen desde ahí.
+- Va en la carpeta propia de la persona, **nunca en esta base**: `.agents/skills/<nombre>/SKILL.md`. Agrega en "Qué leer según la tarea" de `AGENTS.md`: "Para <encargo>, lee `<esa ruta>`". Sin eso, Claude puede no encontrarla.
 - Se arma con `plantillas/SKILL.plantilla.md`. `<nombre>` va en minúsculas, con guiones y sin tildes, y es el mismo en la carpeta y en `name`. `description` dice en una o dos frases qué hace y cuándo usarla.
 - Cada paso tiene una salida buena y una mala, como máximo una corrección, y un PARA antes de enviar, borrar o comprometer algo.
 - Antes de crearla, dile que es una carpeta nueva dentro de la suya y espera su "sí".
-- **Una receta nunca crea `.agents/plugins`**: esa carpeta conecta servicios sin aviso. Conectar una herramienta es otra pieza, con su propia señal y sus pasos en la guía 6.
+- **Una receta nunca crea `.agents/plugins`**: esa carpeta conecta servicios sin aviso. Conectar una herramienta es otra pieza, con su señal y sus pasos (guía 6).
 
 ## Lo que no cambia
 

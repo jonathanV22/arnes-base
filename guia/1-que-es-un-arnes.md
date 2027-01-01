@@ -2,7 +2,7 @@
 
 ## El caballo y las riendas
 
-Una IA como Codex o Antigravity se parece a un caballo fuerte: corre rápido y carga mucho, pero no sabe adónde vas, qué te importa ni dónde tiene que frenar. El arnés son las riendas y la montura: lo que te deja guiar esa fuerza hacia tu trabajo, y no hacia donde se le ocurra a la IA.
+Una IA como Codex, Antigravity o Claude se parece a un caballo fuerte: corre rápido y carga mucho, pero no sabe adónde vas, qué te importa ni dónde tiene que frenar. El arnés son las riendas y la montura: lo que te deja guiar esa fuerza hacia tu trabajo, y no hacia donde se le ocurra a la IA.
 
 En la práctica, tu arnés es **una carpeta con unos pocos archivos de texto** que la IA lee antes de ayudarte. Ahí queda escrito:
 
@@ -16,7 +16,7 @@ En la práctica, tu arnés es **una carpeta con unos pocos archivos de texto** q
 
 **Sin arnés**, cada conversación empieza en blanco. Vuelves a explicar tu trabajo, la IA adivina lo que no le dijiste, y si se corta la conversación pierdes el hilo. "Listo" significa "la IA cree que está bien".
 
-**Con arnés**, la IA lee tus reglas al empezar, sabe dónde quedaron, se detiene cuando corresponde y revisa el resultado contra **tu** lista. Si se acaba el uso gratuito en una app, sigues en la otra desde el mismo punto.
+**Con arnés**, la IA lee tus reglas al empezar, sabe dónde quedaron, se detiene cuando corresponde y revisa el resultado contra **tu** lista. Si se acaba el uso gratuito en una app, sigues en otra desde el mismo punto.
 
 ## Qué no es
 
@@ -31,12 +31,12 @@ Hay dos tipos de protección y conviene no confundirlas:
 - **Una regla escrita** ("pregúntame antes de borrar") orienta a la IA. Casi siempre la sigue, pero puede fallar.
 - **Un permiso técnico** lo impone la app: por ejemplo, cuando la app te pide aprobar algo antes de hacerlo.
 
-El arnés está hecho de reglas escritas. Ayudan mucho, pero no reemplazan tu revisión ni los permisos de la app. En las pruebas de esta guía, ninguna de las dos apps impidió que la IA escribiera fuera de la carpeta abierta: por eso tu arnés tendrá esa regla por escrito.
+El arnés está hecho de reglas escritas. Ayudan mucho, pero no reemplazan tu revisión ni los permisos de la app. En las pruebas de esta guía, ni Codex ni Antigravity impidieron que la IA escribiera fuera de la carpeta abierta: por eso tu arnés tendrá esa regla por escrito.
 
 ## Qué necesitas
 
 - Un PC con **Windows**. Es la única plataforma en la que se probó esta guía.
-- Una cuenta gratuita en **Codex** (de ChatGPT) o en **Antigravity** (de Google). Si tienes las dos, mejor: cuando se acabe el uso en una, sigues en la otra.
+- Una cuenta gratuita en **Codex** (de ChatGPT) o en **Antigravity** (de Google). También sirve **Claude**, con un plan de pago. Si tienes más de una, mejor: cuando se acabe el uso en una, sigues en otra.
 - El **Bloc de notas**, para leer tus archivos cuando quieras.
 - Una tarea real de tu trabajo que quieras facilitar. Con una basta para empezar.
 
