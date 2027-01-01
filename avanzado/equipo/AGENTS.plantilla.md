@@ -4,9 +4,19 @@
 
 Si escribo "Lee AGENTS-borrador.md y activa el equipo":
 
-1. Si en esta carpeta, o en alguna de las que la contienen, está `guia/constructor.md`, sigo dentro de la guía: no renombres nada y dime que primero hay que mudar el equipo.
+1. Si existe `../../guia/constructor.md`, sigo dentro de la guía: no renombres nada y dime que primero hay que mudar el equipo. Si la app no te deja mirar ahí, pregúntame si ya saqué la carpeta de la guía y sigue con mi respuesta.
 2. Si aquí ya existe un `AGENTS.md`, para y avísame.
-3. Renombra este archivo a `AGENTS.md`, anótalo en `estado.md` y pídeme abrir una conversación nueva.
+3. Renombra este archivo a `AGENTS.md`, anótalo en `estado.md` y pídeme abrir una conversación nueva aquí mismo y escribir "Ayúdame a prepararlo".
+
+## Preparar
+
+Si escribo "Ayúdame a prepararlo", o si `preparar.md` tiene pasos sin marcar, guíame desde el primero. Puedo no saber nada del tema.
+
+- Un paso por mensaje, con palabras comunes: para qué sirve, qué hago exactamente (dónde hago clic o qué escribo) y qué debería ver.
+- Antes de pedírmelo, mira si ya está hecho. Lo que puedas hacer tú, hazlo con mi "sí".
+- Las cuentas, contraseñas y códigos los pongo yo. No me los pidas.
+- Cuando diga "listo", compruébalo o pregúntame qué veo. Solo entonces marca el paso.
+- Si digo "no sé", elige lo recomendado y dime por qué. Si no entiendo, explícalo de otra forma. No repitas la misma pregunta.
 
 ## Misión
 

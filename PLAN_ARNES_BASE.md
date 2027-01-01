@@ -118,7 +118,7 @@ arnes-base/
 │   │   └── respaldos/LEEME.md     # Una línea: para qué sirve la carpeta; git no guarda carpetas vacías
 │   └── como-crecio.md           # Semana 3: una receta agregada, por qué señal
 ├── AVANZADO.md                  # Ciclos, grafos, metodologías y herramientas para quien quiera construir las suyas (F7); son recomendaciones para elegir, y la IA las muestra solo si la persona lo pide
-├── avanzado/                    # 1-el-arnes-por-dentro, 2-ciclos-y-grafos, 3-metodologias, 4-recetas-equipos-y-mcp, 5-programar-con-tu-arnes, 6-varias-ia-con-herdr, 7-crear-equipos, 8-equipos-para-adaptar, 9-git-y-github-en-windows y los moldes de equipo/: ideas de los informes del autor, reescritas en palabras comunes (F7)
+├── avanzado/                    # 1-el-arnes-por-dentro, 2-ciclos-y-grafos, 3-metodologias, 4-recetas-equipos-y-mcp, 5-programar-con-tu-arnes, 6-varias-ia-con-herdr, 7-crear-equipos, 8-equipos-para-adaptar, 9-git-y-github-en-windows y los moldes de equipo/ (con preparar-git): ideas de los informes del autor, reescritas en palabras comunes (F7)
 ├── REFERENCIAS-AUTOR.md         # Para quien quiera profundizar (Harness2, OpenViking, Gentleman-Programming, obsidian-skills, ayuda de Obsidian); el LEEME solo lo enlaza y la IA no se los ofrece a la persona
 └── verificado.md                # Resultado de la Fase 0: qué se comprobó, en qué herramienta, versión y fecha
 ```

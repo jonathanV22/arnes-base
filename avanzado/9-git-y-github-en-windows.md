@@ -2,6 +2,8 @@
 
 Lectura opcional, parte de [AVANZADO.md](../AVANZADO.md).
 
+¿Prefieres que una IA te lleve de la mano? [Crea el equipo de git](7-crear-equipos.md): te guía por estos pasos, de a uno.
+
 - **Git** guarda versiones de una carpeta en tu PC: puedes volver atrás.
 - **GitHub** guarda una copia en internet: no pierdes el trabajo si el PC falla.
 

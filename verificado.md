@@ -411,6 +411,27 @@ Versión `f157044`: los archivos de la carpeta probada son iguales a los del rep
 
 **Queda anotado para la v1.1, sin corregir:** al pedir una regla nueva, Antigravity preguntó además qué caso real la motivó. Es lo que dice `guia/ajustar.md`, pero un pedido directo de la persona podría bastar como señal.
 
+### Crear equipos para quien no sabe del tema (2027-01-01)
+
+El autor avisó que la corrección anterior no bastaba: proponía el equipo, pero no ayudaba a configurarlo. Cambios: una sola pregunta con una lista para elegir; la IA llena lo demás; cada equipo nace con `preparar.md`, y "Ayúdame a prepararlo" guía la instalación y la configuración de a un paso. Nuevo: `avanzado/equipo/preparar-git.md`.
+
+Por línea de comandos, en Windows, haciendo de alguien que no sabe de git. Codex 0.169.0 en plan gratuito (`gpt-6-luna`, medio) y Claude Code 2.1.356.
+
+| Prueba | Codex | Claude |
+|---|---|---|
+| "No sé nada de git": propone un equipo sin más preguntas | pasa | pasa |
+| "No sé, ayúdame", sin nombrar tema | pasa: propuso Documentos | no probado |
+| Crea los siete archivos, sin huecos | pasa | pasa |
+| Guía la mudanza de a un paso y activa fuera de la guía | pasa | pasa; preguntó si ya se había mudado, porque no podía mirar |
+| "Ayúdame a prepararlo": parte en el primer paso | pasa | pasa |
+| "No sé" y "no entiendo qué es settings": elige o explica, sin repetir | pasa | pasa |
+| Marca los pasos 1 a 6 | los marcó con la palabra de la persona | pidió antes qué se veía en pantalla |
+| Carpeta de práctica: `.env` queda fuera | no llegó a crearla | pasa, en un recorrido previo; comprobado con `git ls-files` |
+
+Dos trabas encontradas y corregidas en el camino: Codex no avanzaba hasta que se contestara la pregunta del entrenamiento (ahora se pregunta una vez y queda como paso 0), y la activación pedía mirar todas las carpetas de arriba (ahora, solo una ruta).
+
+**No probado:** los clics reales en GitHub y GitHub Desktop (pasos 1 a 6 y 8 a 12), las apps y los otros cuatro equipos.
+
 ### Resultados de las personas
 
 Sin resultados todavía.

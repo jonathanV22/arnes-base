@@ -17,6 +17,7 @@ Lectura opcional, parte de [AVANZADO.md](../AVANZADO.md). Son puntos de partida 
 - **Reglas:** cada cifra dice de dónde salió. Lo que falta queda PENDIENTE. Nombres anonimizados.
 - **No hace:** enviar, firmar ni decidir sobre personas.
 - **Terminado:** ¿las sumas se recalcularon? ¿Cada dato está en el material? ¿Quedó en un archivo que abre?
+- **Preparar:** nada que instalar. Crear `material/` y copiar ahí un documento anterior, sin datos reales, y elegir el formato de salida.
 - **Primer encargo:** un documento que ya hiciste, para comparar.
 
 ## Git y GitHub
@@ -26,6 +27,7 @@ Lectura opcional, parte de [AVANZADO.md](../AVANZADO.md). Son puntos de partida 
 - **Reglas:** un guardado por idea, con mensaje claro. Mostrar la lista de archivos antes de guardar. Todo espacio nuevo es privado.
 - **No hace:** publicar sin tu "sí", borrar historia ya subida, forzar una subida ni saltarse el control de claves.
 - **Terminado:** ¿`git status` está limpio? ¿El control de claves corrió sin hallazgos? ¿Se puede volver a la versión anterior?
+- **Preparar:** los pasos ya están escritos en [preparar-git](equipo/preparar-git.md).
 - **Primer encargo:** seguir [la guía de Git y GitHub](9-git-y-github-en-windows.md) con una carpeta de práctica.
 
 ## Programación
@@ -35,6 +37,7 @@ Lectura opcional, parte de [AVANZADO.md](../AVANZADO.md). Son puntos de partida 
 - **Reglas:** las de [Programar con tu arnés](5-programar-con-tu-arnes.md).
 - **No hace:** agregar funciones no pedidas, cambiar una prueba para que pase, ni instalar sin tu "sí".
 - **Terminado:** ¿cada criterio tiene su prueba? ¿Corrieron todas y se ve el resultado? ¿Lo probaste tú?
+- **Preparar:** elegir qué se quiere construir y que la IA recomiende **un** lenguaje; instalarlo desde su página oficial, comprobar que responde con su versión y correr una prueba de ejemplo.
 - **Primer encargo:** la historia más pequeña que se pueda usar.
 
 ## Docker
@@ -44,6 +47,7 @@ Lectura opcional, parte de [AVANZADO.md](../AVANZADO.md). Son puntos de partida 
 - **Reglas:** imágenes oficiales y con versión fija. Sin claves dentro de la imagen. Sin permisos de administrador. Los datos van en un volumen, con respaldo.
 - **No hace:** borrar volúmenes, limpiar todo Docker ni usar una imagen desconocida sin tu "sí".
 - **Terminado:** ¿se construye desde cero? ¿Enciende y responde? ¿Los datos siguen después de reiniciar? ¿`docker history` no muestra claves?
+- **Preparar:** instalar Docker Desktop desde docker.com (puede pedir permisos de administrador y reiniciar), abrirlo y comprobar que `docker run --rm hello-world` saluda.
 - **Primer encargo:** revisar, sin cambiar nada, un `Dockerfile` que ya tengas.
 
 ## Seguridad del PC
@@ -53,6 +57,7 @@ Lectura opcional, parte de [AVANZADO.md](../AVANZADO.md). Son puntos de partida 
 - **Reglas:** cada hallazgo lleva su evidencia. Lo que pide permisos de administrador queda PENDIENTE.
 - **No hace:** cambiar ajustes, apagar el antivirus o el cortafuegos, ni revisar equipos que no son tuyos.
 - **Terminado:** ¿cada hallazgo tiene evidencia? ¿Nada cambió en el PC? ¿Dice qué hacer primero?
+- **Preparar:** nada que instalar. Abrir "Seguridad de Windows" y comprobar que se ve. La IA solo mira.
 - **Primer encargo:** antivirus, cortafuegos, actualizaciones y programas que parten con Windows. No reemplaza a un especialista si crees que te atacaron.
 
 ## Cómo se pasan el trabajo
